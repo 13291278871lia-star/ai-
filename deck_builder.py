@@ -1,4 +1,4 @@
-"""Fill the 11-page GF template into a 7-page client overview deck.
+"""Fill the editable 11-page GF client template.
 
 The mapping below was derived by diffing the blank template
 (assets/ppt-reference/gf-template.pptx) against a deck that was filled by hand
@@ -8,15 +8,12 @@ every time a slide is edited — the same box is 文字方塊 5 on one page and
 文字方塊 6 on the next. Replacing only the matched run keeps the template's
 font, size and colour.
 
-Page map (1-based template page -> output page):
-    1  概覽              -> 1
-    2  提取概覽           -> 2     (dropped when the proposal has no 現金提取舉例)
-    3-6 情景頁（傳承／兩代／教育金）-> 預設刪去
-    7  保費回贈／現金券     -> 3
-    8  預繳 1 年          -> 4
-    9  預繳 4 年          -> 5
-    10 優惠總覽           -> 6
-    11 繳費方式           -> 7
+The full template is always retained: overview, withdrawal overview, four
+editable scenario pages, promotion, prepay (one/four years), saving summary
+and payment methods.  The scenario pages deliberately require a real cash
+withdrawal illustration.  If it is absent, their sample figures are removed
+and a clear editable note is shown instead of leaking a previous client's
+example.
 
 Nothing here invents a number. Anything the proposal does not contain is left
 with the template's placeholder text so a human notices the gap.
@@ -26,16 +23,19 @@ from __future__ import annotations
 
 import copy
 import io
+import re
 
 from pptx.oxml import parse_xml
 from pptx.oxml.ns import nsdecls, qn
 
-# Template page indices carrying client-specific scenarios; dropped by default.
+# Template page indices carrying client-specific scenarios.  They are only
+# removed for an explicit legacy export; the normal client export is 11 pages.
 SCENARIO_PAGES = (2, 3, 4, 5)
 # Decorative group on page 1 that the approved deck does not carry.
 OVERVIEW_DECOR = "群組 5"
-# Any one of these being present counts as "the user actually gave us a
-# promotion"; without them the four promotion pages are dropped.
+# A promotion bundle is only considered usable when all headline parameters
+# are present.  Treating a partial form as a real campaign would turn omitted
+# values into zeroes and create a plausible-looking but false deck.
 PROMO_KEYS = ("rebatePct", "coupons", "prepay1Rate", "prepay4Rate")
 
 
@@ -96,9 +96,14 @@ def replace_runs(shape, rules):
     return shape
 
 
-def find(slide, needle, kind="text"):
-    """First shape on the slide whose text contains `needle` (tables included)."""
-    for shape in slide.shapes:
+def find(slide_or_group, needle, kind="text"):
+    """First shape whose text contains `needle` (tables included). Recurses into groups."""
+    for shape in slide_or_group.shapes:
+        if shape.shape_type == 6:  # Group - recurse
+            result = find(shape, needle, kind)
+            if result:
+                return result
+            continue
         if kind == "table":
             if shape.has_table and needle in _table_text(shape.table):
                 return shape
@@ -113,6 +118,26 @@ def _table_text(table):
         for r in range(len(table.rows))
         for c in range(len(table.columns))
     )
+
+
+def iter_shapes(container):
+    """Yield every non-group shape, including shapes nested in groups."""
+    for shape in container.shapes:
+        if shape.shape_type == 6:  # Group
+            yield from iter_shapes(shape)
+        else:
+            yield shape
+
+
+def iter_text_containers(container):
+    """Yield text boxes and table cells, including nested groups."""
+    for shape in iter_shapes(container):
+        if getattr(shape, "has_table", False):
+            for row in shape.table.rows:
+                for cell in row.cells:
+                    yield cell
+        elif getattr(shape, "has_text_frame", False):
+            yield shape
 
 
 def _para_elements(cell):
@@ -241,10 +266,16 @@ def by_pos(slide, x, y, tol=0.55, needle=None):
 
     Decorative ellipses and crosses share the grid's coordinates, so empty
     shapes are ignored and a box already carrying `needle` wins over a closer
-    empty-ish neighbour.
+    empty-ish neighbour.  `needle` may be a list; any match counts.
     """
+    if isinstance(needle, str):
+        needles = [needle]
+    elif needle:
+        needles = list(needle)
+    else:
+        needles = []
     best = None  # (head_miss, distance, shape)
-    for shape in slide.shapes:
+    for shape in iter_shapes(slide):
         if shape.left is None or shape.top is None:
             continue
         if not getattr(shape, "has_text_frame", False):
@@ -257,7 +288,7 @@ def by_pos(slide, x, y, tol=0.55, needle=None):
         d = ((cx - x) ** 2 + (cy - y) ** 2) ** 0.5
         if d > tol:
             continue
-        miss = 0 if (needle and needle in text) else 1
+        miss = 0 if (needles and any(n in text for n in needles)) else (0 if not needles else 1)
         key = (miss, d)
         if best is None or key < best[0]:
             best = (key, shape)
@@ -483,17 +514,184 @@ def mark_withdrawal_unavailable(slide, cfg, plan):
     title = cfg.get("insuredTitle") or (
         "小姐" if (cfg.get("gender") or "").startswith("女") else "先生"
     )
-    sh = find(slide, "岁 先生")
-    if sh:
-        replace_runs(sh, [
-            ("XX", str(age), 1), ("岁 先生", f"岁{title}", 1), ("/", "", 1),
-            ("=环宇盈活", f" {product}（", 1), ("5", str(years), 1),
-        ])
-    for needle in ("xx-xx岁", "岁每年提取", "选择退保或传承", "实际回报年利率", "一生合共提取"):
-        sh = find(slide, needle)
-        if sh:
-            set_lines(sh, ["资料暂未提供"])
+
+    def _process_shape(shape):
+        """Process a shape, handling groups recursively."""
+        if shape.shape_type == 6:  # Group
+            for child in shape.shapes:
+                _process_shape(child)
+            return
+        if not getattr(shape, "has_text_frame", False):
+            return
+        text = shape.text_frame.text or ""
+        if "岁 先生" in text:
+            replace_runs(shape, [
+                ("XX", str(age), 1), ("岁 先生", f"岁{title}", 1), ("/", "", 1),
+                ("=环宇盈活", f" {product}（", 1), ("5", str(years), 1),
+            ])
+        elif text.strip() == "XX岁":
+            set_lines(shape, [f"{age}岁"])
+        elif "每年基本储蓄" in text:
+            premium = plan["premium"]
+            total = plan["totalPremium"]
+            fx = plan["fx"]
+            set_lines(shape, [
+                f"每年基本储蓄 美元{premium:,.0f}（人民币{premium * fx:,.0f}）",
+                f"{years}年合共储蓄 美元{total:,.0f}（人民币{total * fx:,.0f}）",
+            ])
+        elif any(key in text for key in ("xx-xx岁", "岁每年提取", "选择退保或传承", "实际回报年利率", "一生合共提取")):
+            set_lines(shape, ["资料暂未提供"])
+        elif "环宇盈活" in text and product:
+            replace_runs(shape, [("*环宇盈活", product, 1)])
+
+    for shape in slide.shapes:
+        _process_shape(shape)
     return slide
+
+
+def fill_scenario_page(slide, cfg, plan):
+    """Populate the reusable scenario pages with the uploaded illustration.
+
+    Slides 3--6 are storytelling layouts (inheritance, two generations and
+    education), so names and relationship ages cannot be derived from a
+    proposal.  We fill every monetary / policy value that *is* sourced from
+    the proposal and leave the relationship markers as an explicit editable
+    ``待確認`` label.  This prevents the sample client's ages and amounts from
+    being sent to a new client.
+    """
+    w = plan.get("withdrawal")
+    product = cfg.get("product") or ""
+    years = plan["years"]
+    premium = plan["premium"]
+    total = plan["totalPremium"]
+    fx = plan["fx"]
+    age = plan["age"]
+    end_age = plan["endAge"]
+
+    def _iter_shapes(root):
+        """Yield all shapes, recursing into groups. Root can be a slide or a group shape."""
+        if hasattr(root, 'shapes'):
+            # It's a slide or group - iterate its children
+            for shape in root.shapes:
+                if shape.shape_type == 6:  # Group
+                    yield from _iter_shapes(shape)
+                else:
+                    yield shape
+        else:
+            # It's a regular shape - yield it
+            yield root
+
+    if not w:
+        title = cfg.get("insuredTitle") or (
+            "小姐" if (cfg.get("gender") or "").startswith("女") else "先生"
+        )
+        for shape in _iter_shapes(slide):
+            if not getattr(shape, "has_text_frame", False):
+                continue
+            text = shape.text_frame.text or ""
+            # Replace policyholder label first
+            if "XX岁先生" in text or "XX岁 先生" in text or "XX岁先生/小姐" in text:
+                set_lines(shape, [f"{age}岁{title}", f"{product}（{years}年缴费）"])
+            elif "XX岁" in text and ("小女孩" in text or "小男生" in text or "小朋友" in text):
+                replace_runs(shape, [("XX", str(age), 1)])
+                if "环宇盈活" in shape.text_frame.text:
+                    replace_runs(shape, [("*环宇盈活", product, 1)])
+            # Fill savings box with premium data (NOT withdrawal-specific)
+            elif "每年基本储蓄" in text:
+                set_lines(shape, [
+                    f"每年基本储蓄 美元{premium:,.0f}（人民币{premium * fx:,.0f}）",
+                    f"{years}年合共储蓄 美元{total:,.0f}（人民币{total * fx:,.0f}）",
+                ])
+            # Only withdrawal-specific fields get "资料暂未提供"
+            elif any(key in text for key in (
+                "每年提取", "一生合共提取", "选择退保",
+                "一次性提取", "实际回报", "提取的年利率",
+            )):
+                set_lines(shape, ["资料暂未提供"])
+            elif "环宇盈活" in text:
+                replace_runs(shape, [("*环宇盈活", product, 1)])
+                # After replacement, check for duplicate "储蓄计划" suffix
+                full_text = shape.text_frame.text
+                if product.endswith("计划") and "计划储蓄计划" in full_text:
+                    for run in _runs(shape):
+                        if "计划储蓄计划" in run.text:
+                            run.text = run.text.replace("计划储蓄计划", "计划")
+                        elif run.text.strip() == "储蓄计划":
+                            run.text = ""
+        return False
+
+    for shape in _iter_shapes(slide):
+        if not getattr(shape, "has_text_frame", False):
+            continue
+        text = shape.text_frame.text or ""
+        # Handle product name replacement - avoid duplication when product already contains similar suffix
+        if "环宇盈活储蓄计划" in text:
+            replace_runs(shape, [("*环宇盈活储蓄计划", product, 1)])
+        elif "环宇盈活" in text:
+            replace_runs(shape, [("*环宇盈活", product, 1)])
+            # After replacement, check for duplicate "储蓄计划" or "计划" suffix
+            full_text = shape.text_frame.text
+            # If product ends with "计划" and template had "储蓄计划", we might have duplicate
+            if product.endswith("计划") and "计划储蓄计划" in full_text:
+                for run in _runs(shape):
+                    if "计划储蓄计划" in run.text:
+                        run.text = run.text.replace("计划储蓄计划", "计划")
+                    elif run.text.strip() == "储蓄计划":
+                        run.text = ""
+        if "5年缴费" in text:
+            replace_runs(shape, [("*5年缴费", f"{years}年缴费", 1)])
+
+        if "每年基本储蓄" in text:
+            set_lines(shape, [
+                f"每年基本储蓄 美元{premium:,.0f}（人民币{premium * fx:,.0f}）",
+                f"{years}年合共储蓄 美元{total:,.0f}（人民币{total * fx:,.0f}）",
+            ])
+        elif "一生合共提取" in text:
+            set_lines(shape, [
+                f"{product}（{years}年缴费），一生合共提取美元{w['grandTotal']:,.0f}",
+                f"（人民币{w['grandTotal'] * fx:,.0f}），为已缴储蓄成本 {w['multiple']:.1f} 倍！",
+            ])
+        elif "每年提取" in text:
+            set_lines(shape, [
+                f"可于{w['startAge']}–{w['endAge']}岁每年提取 美元{w['annual']:,.0f}（人民币{w['annual'] * fx:,.0f}）",
+                f"{{ {w['count']}年合共提取 美元{w['totalWithdrawn']:,.0f}（人民币{w['totalWithdrawn'] * fx:,.0f}）}}",
+            ])
+        elif "选择退保" in text or "一次性提取" in text:
+            set_lines(shape, [
+                f"如{end_age}岁选择退保或传承，预计价值 美元{w['residual']:,.0f}",
+                f"（人民币{w['residual'] * fx:,.0f}）",
+            ])
+        elif "实际回报" in text or "提取的年利率" in text:
+            set_lines(shape, ["实际回报年利率", pct(w["rate"])])
+        elif text.strip() == "xx-xx岁":
+            set_lines(shape, [f"{w['startAge']}-{w['endAge']}岁"])
+        elif text.strip().startswith("x "):
+            set_lines(shape, [f"x {w['count']}年"])
+        # Relationship ages/names from the source template are examples, not
+        # proposal data.  Keep their location editable but never retain them.
+        elif re.fullmatch(r"\d{1,3}\s*-\s*\d{1,3}岁", text.strip()):
+            set_lines(shape, [f"{w['startAge']}-{w['endAge']}岁"])
+        elif text.strip().endswith("岁") and text.strip()[:-1].isdigit():
+            set_lines(shape, [str(end_age) + "岁" if text.strip() == "100岁" else "待确认"])
+
+    # The first policy-holder label is useful on every scenario page.  Do not
+    # guess a family relation or a name from the plan.
+    for shape in _iter_shapes(slide):
+        if getattr(shape, "has_text_frame", False):
+            text = shape.text_frame.text or ""
+            if "XX岁先生" in text or "XX岁 先生" in text or "XX岁先生/小姐" in text:
+                set_lines(shape, [f"{age}岁 {cfg.get('insuredTitle') or '受保人'}", f"{product}（{years}年缴费）"])
+                break
+    # Also handle "XX岁 小女孩/小男生/小朋友" patterns - replace XX with age
+    for shape in _iter_shapes(slide):
+        if getattr(shape, "has_text_frame", False):
+            text = shape.text_frame.text or ""
+            if "XX岁" in text and ("小女孩" in text or "小男生" in text or "小朋友" in text):
+                replace_runs(shape, [("XX", str(age), 1)])
+                # Also replace product name if present
+                if "环宇盈活" in shape.text_frame.text:
+                    replace_runs(shape, [("*环宇盈活", product, 1)])
+    return True
 
 
 def _coupon_sentence(cell, coupons, total, fx):
@@ -620,11 +818,16 @@ def fill_prepay(slide, cfg, plan, years, interest_key, rate_key):
 
     sh = find(slide, "推广期由")
     if sh:
-        set_lines(sh, [
-            "以上数据只供参考，详情请参阅计划书",
-            f"推广期由 {promo_cfg.get('promoStart') or ''}至 {promo_cfg.get('promoEnd') or ''}"
-            f"，优惠名额有限及先到先得，额满即止。",
-        ])
+        promo_start = promo_cfg.get("promoStart") or ""
+        promo_end = promo_cfg.get("promoEnd") or ""
+        if promo_start or promo_end:
+            set_lines(sh, [
+                "以上数据只供参考，详情请参阅计划书",
+                f"推广期由 {promo_start}至 {promo_end}"
+                f"，优惠名额有限及先到先得，额满即止。",
+            ])
+        else:
+            set_lines(sh, ["以上数据只供参考，详情请参阅计划书"])
 
     sh = find(slide, "个保单周年日", kind="table")
     if sh is not None:
@@ -656,12 +859,20 @@ def fill_summary_grid(slide, cfg, plan):
         [promo["rebate"], promo["couponTotal"], promo["prepay4Interest"], promo["withPrepay4"]],
     ]
     heads = ["保费回赠", "电子保费\n优惠劵", "预缴优惠\n利息", "合共"]
+    # Allow matching against any header keyword (handles templates where the
+    # box already shows a computed amount instead of the label).
+    head_keywords = [
+        ["保费回赠", "回赠", "保费"],
+        ["电子保费", "优惠券", "优惠劵", "电子"],
+        ["预缴优惠", "预缴", "利息", "优惠"],
+        ["合共"],
+    ]
     for r, y in enumerate(rows):
         for c, x in enumerate(cols):
             value = values[r][c]
             if value is None:
                 continue
-            sh = by_pos(slide, x, y, needle=heads[c].split("\n")[0])
+            sh = by_pos(slide, x, y, needle=head_keywords[c])
             if sh is None:
                 continue
             set_lines(sh, heads[c].split("\n") + [f"美元{value:,.0f}", f"(人民币{value * fx:,.0f})"])
@@ -669,7 +880,7 @@ def fill_summary_grid(slide, cfg, plan):
 
 # ---------------------------------------------------------------- entry point
 
-def build_overview_deck(cfg, plan, template_path, keep_scenario_pages=False):
+def build_overview_deck(cfg, plan, template_path, keep_scenario_pages=True):
     """Return the filled .pptx as bytes."""
     from pptx import Presentation
 
@@ -693,14 +904,22 @@ def build_overview_deck(cfg, plan, template_path, keep_scenario_pages=False):
     if withdrawal_index is not None and not has_withdrawal:
         mark_withdrawal_unavailable(pages[withdrawal_index], cfg, plan)
 
+    # Fill all four client-story scenario layouts before the promotion pages.
+    # The layouts remain editable; relationship details not present in the
+    # uploaded proposal are visibly marked for the adviser to complete.
+    if keep_scenario_pages:
+        for slide in pages[2:6]:
+            fill_scenario_page(slide, cfg, plan)
+
     # Promotion numbers (rebate %, coupon face value, prepaid-interest rate)
     # are set by the insurer per campaign and are never in the proposal. A
-    # proposal-only export keeps the full seven-page template. Missing campaign
+    # proposal-only export keeps the full eleven-page template. Missing campaign
     # values remain visibly unavailable rather than borrowing old figures.
     promo_cfg = cfg.get("promo") or {}
-    has_promo = any(promo_cfg.get(k) for k in PROMO_KEYS)
+    has_promo = all(promo_cfg.get(k) not in (None, "", []) for k in PROMO_KEYS)
+    promotion_start = 6 if keep_scenario_pages else 2
     if has_promo:
-        rest = pages[2:]
+        rest = pages[promotion_start:]
         if len(rest) >= 1:
             fill_promotion(rest[0], cfg, plan)
         if len(rest) >= 2:
@@ -710,12 +929,87 @@ def build_overview_deck(cfg, plan, template_path, keep_scenario_pages=False):
         if len(rest) >= 4:
             fill_summary_grid(rest[3], cfg, plan)
     else:
-        for slide in pages[2:6]:
-            for shape in slide.shapes:
-                if getattr(shape, "has_text_frame", False):
+        # No promo data: clear both placeholder text (XX/XXX) and any
+        # hardcoded promotion dates from the template.
+        product = cfg.get("product") or ""
+
+        def _replace_product_in_shape(shape):
+            """Replace product name in a shape, handling groups recursively."""
+            if hasattr(shape, "shape_type") and shape.shape_type == 6:  # Group
+                for child in shape.shapes:
+                    _replace_product_in_shape(child)
+                return
+            if not getattr(shape, "has_text_frame", False):
+                return
+            text = shape.text_frame.text or ""
+            if "环宇盈活" in text and product:
+                replace_runs(shape, [("*环宇盈活", product, 1)])
+                # After replacement, check for duplicate "储蓄计划" suffix
+                full_text = shape.text_frame.text
+                if product.endswith("计划") and "计划储蓄计划" in full_text:
                     for run in _runs(shape):
-                        if "XX" in run.text or "XXX" in run.text:
-                            run.text = run.text.replace("XXX", "资料暂未提供").replace("XX", "资料暂未提供")
+                        if "计划储蓄计划" in run.text:
+                            run.text = run.text.replace("计划储蓄计划", "计划")
+                        elif run.text.strip() == "储蓄计划":
+                            run.text = ""
+
+        for i, slide in enumerate(pages[promotion_start:promotion_start + 4]):
+            for shape in iter_shapes(slide):
+                if getattr(shape, "has_table", False):
+                    containers = [cell for row in shape.table.rows for cell in row.cells]
+                elif getattr(shape, "has_text_frame", False):
+                    containers = [shape]
+                else:
+                    continue
+                for shape in containers:
+                    _replace_product_in_shape(shape)
+                    text = shape.text_frame.text or ""
+                # Clear footer promotion dates (slides 8-9, i.e. i=1,2)
+                    if "推广期由" in text and i in (1, 2):
+                        set_lines(shape, ["以上数据只供参考，详情请参阅计划书"])
+                    # The template carries a historical coupon example in the
+                    # first promotion page.  It is campaign data, so never
+                    # leave its count or face value in a proposal-only deck.
+                    if i == 0 and "现时你的友邦账户" in text:
+                        set_lines(shape, ["资料暂未提供：请按当期优惠小册子填写电子保费现金券"])
+                # Clear "优惠利息合共" and "年缴保费" on slides 8-9 (i=1,2)
+                    if i in (1, 2):
+                        if "优惠利息合共" in text:
+                            for run in _runs(shape):
+                                if "美元" in run.text:
+                                    run.text = re.sub(r"美元[^\)]*", "美元—", run.text)
+                                if "人民币" in run.text:
+                                    run.text = re.sub(r"人民币[^\)]*", "人民币—", run.text)
+                        elif "年缴保费美元" in text:
+                            for run in _runs(shape):
+                                if "美元" in run.text and re.search(r"[\d,]+|资料暂未提供|一", run.text):
+                                    run.text = re.sub(r"(美元)[^\s,]*", r"\1—", run.text)
+                # Clear placeholder text
+                    for run in _runs(shape):
+                        if "XXX" in run.text or "XX" in run.text:
+                            run.text = run.text.replace("XXX", "—").replace("XX", "—")
+                # Clear hardcoded example amounts on slide 10 (i=3)
+                    if i == 3:
+                        paras = shape.text_frame.paragraphs
+                        for para in paras:
+                            runs = list(para.runs)
+                            for idx, run in enumerate(runs):
+                                # Handle amounts split across runs: "美元" + "2,815"
+                                if idx + 1 < len(runs):
+                                    next_run = runs[idx + 1]
+                                    if run.text.strip() in ("美元", "人民币") and re.match(r"^[\d,]+", next_run.text.strip()):
+                                        next_run.text = re.sub(r"^[\d,]+", "—", next_run.text)
+                                # Handle "美元一" or "人民币一" (em dash placeholder)
+                                if run.text.strip() in ("一", "—") and idx > 0:
+                                    prev_run = runs[idx - 1]
+                                    if prev_run.text.strip() in ("美元", "人民币"):
+                                        run.text = "—"
+                                # Handle amounts in same run
+                                if re.search(r"(美元|人民币)\s*[\d,]+", run.text):
+                                    run.text = re.sub(r"(美元|人民币)\s*[\d,]+", r"\1—", run.text)
+                                # Handle "美元一" or "人民币一" pattern
+                                if re.search(r"(美元|人民币)\s*一", run.text):
+                                    run.text = re.sub(r"(美元|人民币)\s*一", r"\1—", run.text)
 
     bio = io.BytesIO()
     prs.save(bio)

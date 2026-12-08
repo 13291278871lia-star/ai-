@@ -2,6 +2,7 @@ import {panel as insurancePanel, bind as bindInsurance} from './insurance-ppt.js
 import {panel as salesToolPanel, bind as bindSalesTool} from './sales-tool-legacy.js';
 import {compareSchema} from './compare-schema.js';
 import {panel as medicalComparePanel, bind as bindMedicalCompare} from './medical-compare.js';
+import {panel as insightsPanel, bind as bindInsights} from './insurance-insights.js';
 import {syncedMarketFiles, paymentFiles, guideFiles} from './synced-catalog-data.js';
 import {masterVideoSeries} from './training-video-data.js?v=20261013-title-slash';
 const modules = {
@@ -13,6 +14,8 @@ const modules = {
   meeting: { icon: "◎", title: "見客助手", subtitle: "3 分鐘整理會前準備", color: "teal" },
   ppt: { icon: "▣", title: "PPT 製作", subtitle: "生成可編輯演示文稿", color: "coral" },
   sop: { icon: "✓", title: "新人簽單 SOP", subtitle: "由入門到成交的學習路徑", color: "sage" },
+  signingCases: { icon: "▦", title: "簽單案例", subtitle: "按客戶畫像查找團隊實戰經驗", color: "ink" },
+  insights: { icon: "◉", title: "保險資訊與顧問知識庫", subtitle: "AIA 動態、客戶關注與跨市場對比", color: "blue" },
   learning: { icon: "▶", title: "內部學習中心", subtitle: "課程影片與內部牌照研習資料", color: "plum" },
   question: { icon: "?", title: "問題助手", subtitle: "整理日常工作思路", color: "violet" },
   practice: { icon: "◌", title: "話術訓練", subtitle: "模擬客戶，練習應對", color: "amber" },
@@ -24,6 +27,31 @@ const modules = {
 };
 
 const marketInformationFiles = syncedMarketFiles;
+const mainlandMarketInformationFiles = [
+  ["友邦人壽（中國內地）", "分紅終身壽險", "友邦_传世经典2026尊享版_分红终身寿产品说明书.pdf"],
+  ["友邦人壽（中國內地）", "分紅終身壽險", "友邦_传世经典2026_分红终身寿产品说明书.pdf"],
+  ["友邦人壽（中國內地）", "分紅終身壽險", "友邦_传世盈佳2025荣耀A款_分红终身寿条款.pdf"],
+  ["友邦人壽（中國內地）", "分紅終身壽險", "友邦_悦享恒裕2026_分红终身寿产品说明书.pdf"],
+  ["泰康人壽", "分紅終身壽險", "泰康_鑫享世家2026_分红终身寿产品说明书.pdf"],
+  ["泰康人壽", "重疾險", "泰康_乐享健康2026_重疾险产品说明书.pdf"],
+  ["泰康人壽", "分紅終身壽險", "泰康_步步高E款尊享版_分红终身寿产品说明书.pdf"],
+  ["中意人壽", "分紅終身壽險", "中意_一生中意福享版_分红终身寿条款.pdf"],
+  ["中意人壽", "分紅終身壽險", "中意_一生中意福享版_分红终身寿产品说明书.pdf"],
+  ["新華保險", "分紅終身壽險", "新华_E增福2026_分红终身寿条款1.pdf"],
+  ["新華保險", "分紅終身壽險", "新华_E增福2026_分红终身寿条款2.pdf"],
+  ["新華保險", "分紅終身壽險", "新华_E增福2026_分红终身寿条款3.pdf"],
+  ["中國平安", "年金保險", "平安_盛世金越至尊版26_年金险分红型产品说明书.pdf"],
+  ["中國平安", "年金保險", "平安_如意惠享2026_年金保险产品说明书.pdf"],
+  ["中國平安", "分紅終身壽險", "平安_盛世金越尊享版26II_分红终身寿产品说明书.pdf"],
+  ["中國平安", "分紅終身壽險", "平安_御享金越2026II_分红终身寿产品说明书.pdf"],
+  ["中國人保", "兩全保險／產品目錄", "人保_如意金两全保险分红型_条款.pdf"],
+  ["中國人保", "兩全保險／產品目錄", "人保_在售产品目录2026.pdf"],
+  ["中國人保", "兩全保險／產品目錄", "人保_互联网保险产品.pdf"],
+  ["中國太保", "分紅年金保險", "太保_蛮好的人生2026_产品说明书.pdf"],
+  ["中國太保", "分紅年金保險", "太保_蛮好的人生2026D_分红年金条款.pdf"],
+  ["中國太保", "分紅終身壽險", "太保_福有余2026B_分红终身寿产品说明书.pdf"],
+  ["中國太保", "分紅終身壽險", "太保_福有余2026B_分红终身寿条款.pdf"],
+];
 
 const discontinuedFiles = [
   ["「充裕未來」計劃 (BP)", "產品簡報.pdf"], ["「充裕未來」計劃 (BP)", "showdoc.jsp.pdf"], ["「充裕未來」計劃 2 (BP2)", "產品簡報.pdf"], ["「充裕未來」計劃 2 (BP2)", "showdoc.jsp.pdf"], ["「充裕未來」計劃 3 (BP3)", "產品簡報.pdf"], ["「充裕未來」計劃 3 (BP3)", "showdoc.jsp.pdf"], ["「充裕未來•盈尚」(BPV)", "產品簡報.pdf"], ["「充裕未來•盈尚」(BPV)", "showdoc.jsp.pdf"], ["「盈御多元貨幣計劃」(GP)", "產品簡報.pdf"], ["「盈御多元貨幣計劃」(GP)", "showdoc.jsp.pdf"], ["「盈御多元貨幣計劃2」(GP2)", " 產品簡報.pdf"], ["「盈御多元貨幣計劃2」(GP2)", "showdoc.jsp.pdf"],
@@ -407,7 +435,13 @@ function folderProduct(category, folder, library) {
   };
 }
 
-let currentModule = "home";
+const insightHashTabs = new Set(["news", "concerns", "mainland", "singapore"]);
+function moduleFromHash() {
+  const hash = (window.location.hash || "").replace(/^#/, "");
+  if (insightHashTabs.has(hash)) return "insights";
+  return Object.prototype.hasOwnProperty.call(modules, hash) ? hash : "home";
+}
+let currentModule = moduleFromHash();
 let practiceTurn = 0;
 let selectedLibraryCategory = null;
 let comparisonProductIds = [];
@@ -422,13 +456,14 @@ function escapeHtml(value = "") {
 
 function appShell(content) {
   const uiTheme = getUiTheme();
+  const themeNames = { "executive-blue": "商務藍", "executive-green": "商務綠", "executive-white": "象牙白", "classic-red": "經典紅", "navy-gold": "藏藍金", guardian: "炭灰紅", slate: "Slate", "black-gold": "黑金" };
   return `<div class="app-shell">
     <aside class="sidebar">
       <div class="brand"><div class="brand-mark">A</div><div><strong>AI 工作台</strong><small>内部 MVP · 演示版</small></div></div>
-      <nav>${navItem("home", "⌂", "首頁")}${navGroup("library", ["promotion", "market", "discontinued", "payment", "guides", "claims", "compare"])}${navItem("sop", "✓", "新人簽單 SOP")}${navItem("learning", "▶", "內部學習中心")}${navItem("ppt", "▣", "PPT 製作")}</nav>
+      <nav>${navItem("home", "⌂", "首頁")}${navGroup("library", ["promotion", "market", "discontinued", "payment", "guides", "claims", "compare"])}${navItem("sop", "✓", "新人簽單 SOP")}${navItem("signingCases", "▦", "簽單案例")}${navItem("insights", "◉", "保險資訊與顧問知識庫")}${navItem("learning", "▶", "內部學習中心")}${navItem("ppt", "▣", "PPT 製作")}</nav>
       <div class="sidebar-footer"><span class="status-dot"></span>示範模式<br><small>請勿輸入客戶個人資料</small></div>
     </aside>
-    <main class="main"><header class="topbar"><button id="menuButton" class="menu-button">☰</button><div class="notice">此為內部示範版 · 所有輸出均須人工覆核後使用</div><div class="theme-preview" style="display:flex" role="group" aria-label="配色預覽"><span class="theme-label">配色</span><button title="高端商务蓝" class="theme-choice ${uiTheme === "executive-blue" ? "active" : ""}" data-theme-choice="executive-blue">商务蓝</button><button title="高端商务绿" class="theme-choice ${uiTheme === "executive-green" ? "active" : ""}" data-theme-choice="executive-green">商务绿</button><button title="高端象牙白" class="theme-choice ${uiTheme === "executive-white" ? "active" : ""}" data-theme-choice="executive-white">象牙白</button><button title="原始红色系" class="theme-choice ${uiTheme === "classic-red" ? "active" : ""}" data-theme-choice="classic-red">經典紅</button><button title="經典藏藍－啞光金" class="theme-choice ${uiTheme === "navy-gold" ? "active" : ""}" data-theme-choice="navy-gold">藏藍金</button><button title="炭灰黑－暗酒紅－香檳金" class="theme-choice ${uiTheme === "guardian" ? "active" : ""}" data-theme-choice="guardian">炭灰紅</button><button title="現代 Slate 灰藍" class="theme-choice ${uiTheme === "slate" ? "active" : ""}" data-theme-choice="slate">Slate</button><button title="深色模式－黑金尊享" class="theme-choice ${uiTheme === "black-gold" ? "active" : ""}" data-theme-choice="black-gold">黑金</button></div><div class="avatar">演</div></header>${sectionNavigation()}${content}</main>
+    <main class="main"><header class="topbar"><button id="menuButton" class="menu-button" aria-label="開啟導覽">☰</button><div class="notice"><b>內部工作台</b><span>所有輸出須經人工覆核</span></div><details class="theme-menu"><summary>外觀 · ${themeNames[uiTheme] || "Slate"}</summary><div class="theme-preview" role="group" aria-label="配色預覽"><button class="theme-choice ${uiTheme === "executive-blue" ? "active" : ""}" data-theme-choice="executive-blue">商務藍</button><button class="theme-choice ${uiTheme === "executive-green" ? "active" : ""}" data-theme-choice="executive-green">商務綠</button><button class="theme-choice ${uiTheme === "executive-white" ? "active" : ""}" data-theme-choice="executive-white">象牙白</button><button class="theme-choice ${uiTheme === "classic-red" ? "active" : ""}" data-theme-choice="classic-red">經典紅</button><button class="theme-choice ${uiTheme === "navy-gold" ? "active" : ""}" data-theme-choice="navy-gold">藏藍金</button><button class="theme-choice ${uiTheme === "guardian" ? "active" : ""}" data-theme-choice="guardian">炭灰紅</button><button class="theme-choice ${uiTheme === "slate" ? "active" : ""}" data-theme-choice="slate">Slate</button><button class="theme-choice ${uiTheme === "black-gold" ? "active" : ""}" data-theme-choice="black-gold">黑金</button></div></details><div class="avatar">演</div></header>${sectionNavigation()}${content}</main>
   </div>`;
 }
 function navItem(id, icon, label) { return `<button class="nav-item ${currentModule === id ? "active" : ""}" data-route="${id}"><span>${icon}</span>${label}</button>`; }
@@ -447,8 +482,8 @@ function formField(label, id, options, hint = "") { return `<label class="field"
 function textField(label, id, placeholder, rows = 3) { return `<label class="field"><span>${label}</span><textarea id="${id}" rows="${rows}" placeholder="${escapeHtml(placeholder)}"></textarea></label>`; }
 
 function home() {
-  return appShell(`<section class="page hero"><div><p class="eyebrow">CHOIX · AI WORKBENCH</p><h1>讓每一次會面準備<br>更有把握。</h1><p class="lead">由客戶輪廓出發，連結已批准的保障資料，<br>生成有根據、可覆核的工作草稿。</p><button class="hero-action" data-route="meeting">開啟見客助手 <span>→</span></button></div><div class="hero-badge">2026<br><small>智選工作台</small></div></section>
-  <section class="page dashboard"><div class="section-title"><div><p class="eyebrow">快速開始</p><h2>今天想完成什麼？</h2></div><span class="live-label"><i></i> 已連接示範資料庫</span></div><div class="card-grid">${Object.entries(modules).filter(([id]) => !["compare", "salestool", "meeting"].includes(id) && !Object.values(moduleGroups).flat().includes(id)).map(([id, m]) => `<button class="module-card ${m.color}" data-route="${id}"><div class="module-icon">${m.icon}</div><h3>${m.title}</h3><p>${m.subtitle}</p><span>進入工作流程 <b>→</b></span></button>`).join("")}</div>
+  return appShell(`<section class="page home-clarity-hero"><div><p class="eyebrow">CHOIX · AI WORKBENCH</p><h1>今天想完成什麼？</h1><p>從資料查閱、實戰案例到計劃書與 PPT 製作，所有工具按工作目的集中整理。</p></div><div class="home-hero-actions"><span><i></i> 已連接本機資料庫</span><button class="primary" data-route="meeting">開啟見客助手 <b>→</b></button></div></section>
+  <section class="page dashboard"><div class="section-title"><div><p class="eyebrow">快速開始</p><h2>常用工作入口</h2></div></div><div class="card-grid">${Object.entries(modules).filter(([id]) => !["compare", "salestool", "meeting"].includes(id) && !Object.values(moduleGroups).flat().includes(id)).map(([id, m]) => `<button class="module-card ${m.color}" data-route="${id}"><div class="module-icon">${m.icon}</div><h3>${m.title}</h3><p>${m.subtitle}</p><span>進入工作流程 <b>→</b></span></button>`).join("")}</div>
   <div class="principle-grid"><div><span>01</span><h3>資料有根據</h3><p>每項建議均應連結已批准文件、版本與頁碼。</p></div><div><span>02</span><h3>人員作最後判斷</h3><p>AI 提供草稿，不取代持牌人士或主管覆核。</p></div><div><span>03</span><h3>保障私隱</h3><p>只輸入概括、已脫敏的客戶輪廓，不輸入個人資料。</p></div></div></section>`);
 }
 
@@ -634,15 +669,18 @@ function promotion() {
 }
 
 function market() {
-  const companies = new Map();
-  marketInformationFiles.forEach((entry) => {
+  const buildCompanies = (entries) => {
+    const companies = new Map();
+    entries.forEach((entry) => {
     const [company, type, ...path] = entry;
     if (!companies.has(company)) companies.set(company, { count: 0, types: new Map() });
     const companyGroup = companies.get(company);
     companyGroup.count += 1;
     if (!companyGroup.types.has(type)) companyGroup.types.set(type, []);
     companyGroup.types.get(type).push(path);
-  });
+    });
+    return companies;
+  };
 
   const buildTree = (paths) => {
     const root = { files: [], folders: new Map(), count: 0 };
@@ -659,17 +697,23 @@ function market() {
     return root;
   };
 
-  const renderTree = (node, baseParts, level = 0) => {
-    const directFiles = node.files.length ? `<div class="catalog-files market-direct-files">${node.files.map((filename) => fileLink("assets/market-info", [...baseParts, filename])).join("")}</div>` : "";
-    const folders = [...node.folders.entries()].map(([folder, child]) => `<details class="market-folder" data-level="${level}"><summary><span>${escapeHtml(folder)}</span><small>${child.count} 份</small></summary><div class="market-folder-body">${renderTree(child, [...baseParts, folder], level + 1)}</div></details>`).join("");
+  const renderTree = (node, baseParts, root, level = 0) => {
+    const directFiles = node.files.length ? `<div class="catalog-files market-direct-files">${node.files.map((filename) => fileLink(root, [...baseParts, filename])).join("")}</div>` : "";
+    const folders = [...node.folders.entries()].map(([folder, child]) => `<details class="market-folder" data-level="${level}"><summary><span>${escapeHtml(folder)}</span><small>${child.count} 份</small></summary><div class="market-folder-body">${renderTree(child, [...baseParts, folder], root, level + 1)}</div></details>`).join("");
     return `${directFiles}${folders}`;
   };
 
-  const sections = [...companies.entries()].map(([company, companyGroup]) => {
-    const types = [...companyGroup.types.entries()].map(([type, paths]) => `<details class="market-type"><summary><span>${escapeHtml(type)}</span><small>${paths.length} 份資料</small></summary><div class="market-type-body">${renderTree(buildTree(paths), [company, type])}</div></details>`).join("");
+  const renderCompanies = (entries, root) => [...buildCompanies(entries).entries()].map(([company, companyGroup]) => {
+    const types = [...companyGroup.types.entries()].map(([type, paths]) => `<details class="market-type"><summary><span>${escapeHtml(type)}</span><small>${paths.length} 份資料</small></summary><div class="market-type-body">${renderTree(buildTree(paths), [company, type], root)}</div></details>`).join("");
     return `<details class="market-company"><summary><div><span>保險公司</span><h2>${escapeHtml(company)}</h2></div><div class="market-company-meta"><b>${companyGroup.types.size}</b><span>個類別</span><b>${companyGroup.count}</b><span>份資料</span></div></summary><div class="market-company-body">${types}</div></details>`;
   }).join("");
-  return appShell(`<section class="page page-heading"><p class="eyebrow">市場資訊</p><h1>同業資料，<br>集中作市場參考。</h1><p>共 ${marketInformationFiles.length} 份資料，已按保險公司、產品類別及原始子文件夾分層整理。</p></section><section class="page catalog-notice"><b>使用範圍</b><span>只供內部市場研究及培訓參考，不可視作產品建議、銷售文件或最新條款。使用前請自行核實資料日期與來源。</span></section><section class="page market-catalog">${sections}</section>`);
+  const regions = [
+    ["香港保司產品", "香港市場的同業產品及市場參考資料", marketInformationFiles, "assets/market-info", true],
+    ["內地保司產品", "中國內地保險公司產品資料，僅供市場研究與培訓參考", mainlandMarketInformationFiles, "assets/market-info/內地保司產品", false],
+  ];
+  const sections = regions.map(([title, description, entries, root, open]) => `<details class="market-region" ${open ? "open" : ""}><summary><div><span>市場範圍</span><h2>${title}</h2><p>${description}</p></div><div class="market-region-meta"><b>${new Set(entries.map(([company]) => company)).size}</b><span>間保司</span><b>${entries.length}</b><span>份資料</span></div></summary><div class="market-region-body">${renderCompanies(entries, root)}</div></details>`).join("");
+  const total = marketInformationFiles.length + mainlandMarketInformationFiles.length;
+  return appShell(`<section class="page page-heading"><p class="eyebrow">市場資訊</p><h1>同業資料，<br>集中作市場參考。</h1><p>共 ${total} 份資料，先按香港與內地保司區分，再依保險公司、產品類別及原始子文件夾整理。</p></section><section class="page catalog-notice"><b>使用範圍</b><span>只供內部市場研究及培訓參考，不可視作產品建議、銷售文件或最新條款。使用前請自行核實資料日期、適用地區與來源。</span></section><section class="page market-catalog">${sections}</section>`);
 }
 
 function payment() {
@@ -726,14 +770,16 @@ function claims() {
   ["06", "結果跟進", "向客戶解釋處理狀態和下一步，不預先承諾賠償；需要時按正式程序查詢或覆核。"]
  ].map(([no, title, text]) => `<li><span>${no}</span><div><b>${title}</b><p>${text}</p></div></li>`).join("");
  const localClaimDocuments = claimDocumentGroups.map(([folder, title, description, files]) => `<section class="catalog-group"><div><span>理賠資料</span><h2>${escapeHtml(title)}</h2><p>${escapeHtml(description)}</p><small>${files.length} 份文件</small></div><div class="catalog-files">${files.map((filename) => fileLink("assets/claims", [folder, filename])).join("")}</div></section>`).join("");
- return appShell(`<section class="page page-heading claims-heading"><p class="eyebrow">產品資料 · 理賠</p><h1>理賠工作台</h1><p>按實際處理流程集中整理索償指南、表格、待決回覆與常見問題；原始資料來自AIA營運部內部網站。</p></section>
- <section class="page catalog-notice claims-notice"><b>使用原則</b><span>本頁為內部工作索引，不構成賠償承諾。個案要求、表格版本、時限及審批結果均以公司最新正式文件和理賠部通知為準。</span></section>
- <section class="page claims-grid"><article class="claims-panel claims-flow"><div class="panel-kicker">索償流程</div><h2>從確認保障到結果跟進</h2><ol>${steps}</ol></article><article class="claims-panel"><div class="panel-kicker">提交前檢查</div><h2>常用文件清單</h2><ul class="claims-checklist"><li>最新版本索償表格及所需簽署</li><li>保單／受保人／索償人基本資料</li><li>診斷證明、出院摘要、病理或檢查報告</li><li>正本收據、費用明細及付款證明（如適用）</li><li>意外、警方、僱主或其他第三方證明（如適用）</li><li>銀行資料、授權或受益人／遺產文件（視索償類別）</li></ul><p class="claims-tip">文件要求因產品、事故及索償類別而異；收到待決通知後，以通知逐項補交。</p></article></section>
- <section class="page claims-panel"><div class="panel-kicker">理賠類型</div><h2>按索償性質整理</h2><div class="claims-types">${claimTypes}</div></section>
- <section class="page claims-panel"><div class="panel-kicker">快速查找</div><h2>遇到這種情況，先看哪份資料</h2><div class="claims-resource-map">${resourceMap}</div></section>
- <section class="page learning-list-heading"><div><div class="panel-kicker">本機資料庫</div><h2>按理賠類型查找文件</h2><p>已將新增文件按索償性質分類；點選文件名稱即可開啟原始 PDF。</p></div><span>32 份文件</span></section><section class="page catalog-grid claims-document-grid">${localClaimDocuments}</section>
- <section class="page claims-panel"><div class="panel-kicker">內部資料入口</div><h2>已核對的AIA理賠資料與文件</h2><p class="claims-intro">下列文件名稱已按內部網站逐項整理。網站另設一般指引、AIAS全球緊急支援服務、賠償監管措施、賠償部服務承諾、表格、資料庫及個人療程管理服務等分類；開啟資料頁需要AIA內部帳戶權限。</p><div class="claims-sources">${sourceCards}</div></section>
- <section class="page claims-panel claims-practice"><div class="panel-kicker">實務提示</div><h2>處理個案時避免這些問題</h2><div><p><b>不要先承諾：</b>是否賠償及賠償金額須經正式審核。</p><p><b>不要自行推斷：</b>疾病名稱、手術名稱或住院事實不一定等同符合保單定義。</p><p><b>不要遺漏時序：</b>記錄事故、診斷、治療、提交及補件日期。</p><p><b>不要混用版本：</b>只使用公司網站上的最新表格和指引。</p></div></section>`);
+ return appShell(`<section class="page claims-workbench-page"><header class="claims-page-head"><div><p class="eyebrow">產品資料 · 理賠</p><h1>理賠工作台</h1><p>先從實戰案例了解處理方法，再按流程和理賠類型查找所需文件。</p></div><nav class="claims-page-index" aria-label="理賠頁面目錄"><a href="#claimCases">案例庫</a><a href="#claimFlow">處理流程</a><a href="#claimDocuments">文件資料</a></nav></header>
+ <aside class="claims-principle"><b>使用原則</b><span>本頁只供內部工作參考，不構成賠償承諾；個案要求、時限及審批結果以公司最新正式文件和理賠部通知為準。</span></aside>
+ <section class="claims-case-library" id="claimCases"><div class="claims-case-head"><div><div class="panel-kicker">團隊實戰案例</div><h2>理賠案例庫</h2><p>按理賠類別或關鍵字查找相近個案；展開後依次查看個案資料、首次審核、補件方法及最終結果。</p></div><div class="claims-case-links"><a href="https://jyjrz6t9dc.coze.site/" target="_blank" rel="noreferrer">填寫新案例 ↗</a><a href="https://jyjrz6t9dc.coze.site/admin" target="_blank" rel="noreferrer">問卷後台 ↗</a></div></div>
+ <div class="claims-case-controls"><div class="claims-case-tools"><label><span>案例類別</span><select id="claimCaseCategory"><option value="">全部類別</option></select></label><label><span>搜尋</span><input id="claimCaseSearch" type="search" placeholder="搜尋計劃、病況、補件方法或賠償結果"></label><button type="button" id="refreshClaimCases">同步問卷</button></div><div class="claims-case-summary" id="claimCaseSummary"><span>正在讀取正式問卷…</span></div><div id="claimCaseStatus" class="claims-case-status" role="status"></div></div>
+ <div id="claimCaseList" class="claims-case-list"><div class="claims-case-loading">正在整理案例…</div></div></section>
+ <section class="claims-section" id="claimFlow"><div class="claims-section-head"><div><div class="panel-kicker">辦理指引</div><h2>理賠處理流程</h2><p>按同一順序核對保障、準備文件和跟進結果。</p></div></div><div class="claims-grid"><article class="claims-guide-card claims-flow"><h3>從確認保障到結果跟進</h3><ol>${steps}</ol></article><article class="claims-guide-card"><h3>提交前文件清單</h3><ul class="claims-checklist"><li>最新版本索償表格及所需簽署</li><li>保單／受保人／索償人基本資料</li><li>診斷證明、出院摘要、病理或檢查報告</li><li>正本收據、費用明細及付款證明（如適用）</li><li>意外、警方、僱主或其他第三方證明（如適用）</li><li>銀行資料、授權或受益人／遺產文件（視索償類別）</li></ul><p class="claims-tip">文件要求因產品、事故及索償類別而異；收到待決通知後，以通知逐項補交。</p></article></div></section>
+ <section class="claims-section"><div class="claims-section-head"><div><div class="panel-kicker">按情況查找</div><h2>理賠類型與資料入口</h2></div></div><div class="claims-types">${claimTypes}</div><div class="claims-resource-map">${resourceMap}</div></section>
+ <section class="claims-section" id="claimDocuments"><div class="claims-section-head"><div><div class="panel-kicker">本機資料庫</div><h2>按理賠類型查找文件</h2><p>點選文件名稱即可開啟原始 PDF。</p></div><span>32 份文件</span></div><div class="catalog-grid claims-document-grid">${localClaimDocuments}</div></section>
+ <section class="claims-section"><div class="claims-section-head"><div><div class="panel-kicker">內部資料入口</div><h2>已核對的 AIA 理賠資料</h2><p>開啟資料頁需要 AIA 內部帳戶權限。</p></div></div><div class="claims-sources">${sourceCards}</div></section>
+ <section class="claims-section claims-practice"><div class="claims-section-head"><div><div class="panel-kicker">實務提示</div><h2>處理個案時避免這些問題</h2></div></div><div><p><b>不要先承諾：</b>是否賠償及賠償金額須經正式審核。</p><p><b>不要自行推斷：</b>疾病名稱、手術名稱或住院事實不一定等同符合保單定義。</p><p><b>不要遺漏時序：</b>記錄事故、診斷、治療、提交及補件日期。</p><p><b>不要混用版本：</b>只使用公司網站上的最新表格和指引。</p></div></section></section>`);
 }
 
 function discontinued() {
@@ -765,7 +811,7 @@ const sopSteps = [
 const sopShortcuts = {
   2: [["matching", "開啟會前準備"]],
   4: [["library", "開啟產品資料"], ["meeting", "開啟見客助手"], ["ppt", "開啟 PPT 製作"]],
-  9: [["practice", "開啟話術訓練"]],
+  9: [["signingCases", "查看實戰案例"], ["practice", "開啟話術訓練"]],
 };
 
 function sop() {
@@ -775,6 +821,124 @@ function sop() {
    return `<article class="sop-step ${completed.has(index) ? "done" : ""}"><div class="sop-number">${String(index + 1).padStart(2, "0")}</div><div><div class="sop-step-top"><div><h2>${escapeHtml(title)}</h2><p>${escapeHtml(purpose)}</p></div><label class="sop-check"><input type="checkbox" data-sop-step="${index}" ${completed.has(index) ? "checked" : ""}> <span>已完成</span></label></div><div class="sop-action"><b>這一步要做</b><span>${escapeHtml(action)}</span></div>${shortcuts ? `<div class="sop-shortcuts">${shortcuts}</div>` : ""}</div></article>`;
  }).join("");
  return appShell(`<section class="page page-heading"><p class="eyebrow">新人簽單 SOP</p><h1>由第一天開始，<br>走好每一次成交流程。</h1><p>這是一份新人學習路徑：先理解客戶需要，再準備方案、跟進與服務。每完成一步，可在右側勾選。</p></section><section class="page sop-reference"><div><span>學習參考</span><h2>保險銷售循環流程圖</h2><p>先閱讀完整銷售循環，再依下方 10 個步驟開始學習及實踐。</p></div><figure class="sop-reference-image"><img src="assets/training/sales/保險銷售循環流程圖_繁體.png?v=20260921-demand-analysis" alt="新人保險簽單銷售循環 SOP：尋找客戶、接洽約見、會面架構、需求分析、方案說明、顧慮與成交、申請與售後"></figure></section><section class="page sop-summary"><div><span class="tag">${completed.size} / ${sopSteps.length} 已完成</span><h2>從 0 到成交的 10 個步驟</h2></div><button class="text-button" id="resetSop">重設學習進度</button></section><section class="page sop-list">${steps}</section><section class="page sop-footer"><p><b>使用提示：</b>每个有工具协助的步骤下方，均已放上可直接点击的快捷按钮。</p></section>`);
+}
+
+function insuranceInsights() {
+ return appShell(insightsPanel());
+}
+
+function signingCases() {
+ return appShell(`<section class="page signing-cases-page"><header class="signing-case-page-head"><div><p class="eyebrow">團隊實戰經驗</p><h1>簽單案例</h1><p>按客戶畫像、產品及成交結果查找相近案例。每份案例以相同順序呈現背景、需求、異議、推進方法和復盤建議。</p></div><div class="signing-case-links"><a href="https://bn2295wybx.coze.site/" target="_blank" rel="noreferrer">填寫新案例 ↗</a><a href="https://bn2295wybx.coze.site/admin" target="_blank" rel="noreferrer">問卷後台 ↗</a></div></header>
+ <section class="signing-case-controls" aria-label="案例篩選"><div class="signing-case-tools"><label><span>產品類型</span><select id="signingCaseProduct"><option value="">全部產品</option></select></label><label><span>成交結果</span><select id="signingCaseOutcome"><option value="">全部結果</option></select></label><label><span>搜尋</span><input id="signingCaseSearch" type="search" placeholder="輸入客戶類型、來源、異議或方法"></label><button type="button" id="refreshSigningCases">同步問卷</button></div><div class="signing-case-summary" id="signingCaseSummary"><span>正在讀取正式問卷…</span></div><div id="signingCaseStatus" class="signing-case-status" role="status"></div></section>
+ <section id="signingCaseList" class="signing-case-list" aria-label="簽單案例列表"><div class="signing-case-loading">正在整理簽單案例…</div></section></section>`);
+}
+
+let signingCasesCache = [];
+
+async function fetchCaseFeed(apiUrl, fallbackUrl) {
+ const response = await fetch(apiUrl, { cache: "no-store" });
+ if (response.ok) return response.json();
+ const fallback = await fetch(fallbackUrl, { cache: "no-store" });
+ if (!fallback.ok) throw new Error(`HTTP ${response.status}`);
+ const data = await fallback.json();
+ return { ...data, cached: true };
+}
+
+function signingCaseDate(timestamp) {
+ const value = Number(timestamp);
+ if (!value) return "日期未提供";
+ return new Intl.DateTimeFormat("zh-HK", { year: "numeric", month: "short", day: "numeric" }).format(new Date(value));
+}
+
+function signingCaseCard(item) {
+ const products = Array.isArray(item.productTypes) ? item.productTypes : [];
+ const customerTypes = Array.isArray(item.customerTypes) ? item.customerTypes : [];
+ const objections = Array.isArray(item.objections) ? item.objections : [];
+ const stages = item.stages && typeof item.stages === "object" ? item.stages : {};
+ const title = customerTypes.join("、") || `${item.customerAge || "未標示"}客戶`;
+ const productLabel = products.join("／") || "產品未標示";
+ const facts = [
+   ["客戶年齡段", item.customerAge || "未提供"],
+   ["客戶類型", customerTypes.join("、") || "未提供"],
+   ["客戶來源", [item.sourceType, item.sourceDetail].filter(Boolean).join(" · ") || "未提供"],
+   ["原有保障", item.priorCoverage || "未提供"],
+   ["年繳保費", item.annualPremium || "未提供"],
+   ["成交／跟進周期", item.dealTimeline || "未提供"],
+ ].map(([label, value]) => `<div><span>${label}</span><b>${escapeHtml(value)}</b></div>`).join("");
+ const journey = [
+   ["見客前／個案來源", stages.before],
+   ["需求分析與方案切入", stages.duringNeed],
+   ["客戶異議與處理", stages.duringObjection || objections.join("、")],
+   ["推進及簽單過程", stages.duringSigning],
+   ["簽單後跟進", stages.after],
+   ["成交結果補充", stages.signResult || item.signSuccessText],
+ ].filter(([, value]) => value).map(([label, value], index) => `<article><span>${String(index + 1).padStart(2, "0")}</span><div><h4>${label}</h4><p>${escapeHtml(value)}</p></div></article>`).join("");
+ const summary = item.caseSummary && item.caseSummary !== "无" ? item.caseSummary : "案例提交者未補充總結。";
+ const advice = item.advice && item.advice !== "无" ? item.advice : "暫未提供給新人的建議。";
+ const resultClass = item.signSuccess === "成功簽單" ? "is-success" : item.signSuccess === "未簽單" ? "is-unsuccessful" : "";
+ return `<details class="signing-case-card"><summary><div class="signing-case-state"><span class="${resultClass}">${escapeHtml(item.signSuccess || "結果未標示")}</span><small>${signingCaseDate(item.submittedAt)}</small></div><div class="signing-case-main"><h3>${escapeHtml(title)}</h3><p class="signing-case-product-line">${escapeHtml(productLabel)} · ${escapeHtml(item.customerAge || "年齡未提供")}</p><p>${escapeHtml(summary)}</p></div><dl class="signing-case-result"><div><dt>年繳保費</dt><dd>${escapeHtml(item.annualPremium || "未提供")}</dd></div><div><dt>跟進周期</dt><dd>${escapeHtml(item.dealTimeline || "未提供")}</dd></div><div><dt>客戶來源</dt><dd>${escapeHtml([item.sourceType, item.sourceDetail].filter(Boolean).join(" · ") || "未提供")}</dd></div></dl></summary><div class="signing-case-body"><section><h3>客戶背景</h3><div class="signing-case-facts">${facts}</div></section><section><h3>成交過程</h3><div class="signing-case-journey">${journey || `<article><span>01</span><div><h4>個案過程</h4><p>暫未提供文字內容。</p></div></article>`}</div></section><div class="signing-case-lessons"><article><span>案例總結</span><p>${escapeHtml(summary)}</p></article><article><span>給新人的建議</span><p>${escapeHtml(advice)}</p></article></div><p class="signing-case-source">分享同事／團隊：${escapeHtml(item.contributor || "未提供")} ${item.isProxy ? "· 由同事協助代錄" : ""} · 案例只供內部培訓及經驗參考，不構成對客建議。</p></div></details>`;
+}
+
+function renderSigningCases() {
+ const list = document.querySelector("#signingCaseList");
+ const summary = document.querySelector("#signingCaseSummary");
+ if (!list || !summary) return;
+ const product = document.querySelector("#signingCaseProduct")?.value || "";
+ const outcome = document.querySelector("#signingCaseOutcome")?.value || "";
+ const query = (document.querySelector("#signingCaseSearch")?.value || "").trim().toLowerCase();
+ const visible = signingCasesCache.filter((item) => {
+   if (product && !(item.productTypes || []).includes(product)) return false;
+   if (outcome && item.signSuccess !== outcome) return false;
+   return !query || JSON.stringify(item).toLowerCase().includes(query);
+ });
+ const successCount = signingCasesCache.filter(item => item.signSuccess === "成功簽單").length;
+ const unsuccessfulCount = signingCasesCache.filter(item => item.signSuccess === "未簽單").length;
+ const productCount = new Set(signingCasesCache.flatMap(item => item.productTypes || [])).size;
+ summary.innerHTML = `<span><b>${visible.length}</b> 目前顯示</span><span>${signingCasesCache.length} 份案例</span><span>${successCount} 份成功</span><span>${unsuccessfulCount} 份未簽單</span><span>${productCount} 種產品</span>`;
+ list.innerHTML = visible.length ? visible.map(signingCaseCard).join("") : `<div class="signing-case-empty">沒有符合條件的簽單案例。</div>`;
+}
+
+async function loadSigningCases(force = false) {
+ const list = document.querySelector("#signingCaseList");
+ const status = document.querySelector("#signingCaseStatus");
+ const button = document.querySelector("#refreshSigningCases");
+ if (!list || !status) return;
+ if (button) button.disabled = true;
+ status.textContent = force ? "正在重新整理簽單案例問卷…" : "正在同步簽單案例問卷…";
+ try {
+   const data = await fetchCaseFeed(`/api/signing-cases${force ? "?refresh=1" : ""}`, "/assets/case-cache/signing-cases.json");
+   signingCasesCache = Array.isArray(data.cases) ? data.cases : [];
+   const productSelect = document.querySelector("#signingCaseProduct");
+   const outcomeSelect = document.querySelector("#signingCaseOutcome");
+   if (productSelect) {
+     const selected = productSelect.value;
+     const values = [...new Set(signingCasesCache.flatMap(item => item.productTypes || []))].sort();
+     productSelect.innerHTML = `<option value="">全部產品</option>${values.map(value => `<option value="${escapeHtml(value)}">${escapeHtml(value)}</option>`).join("")}`;
+     if (values.includes(selected)) productSelect.value = selected;
+   }
+   if (outcomeSelect) {
+     const selected = outcomeSelect.value;
+     const values = [...new Set(signingCasesCache.map(item => item.signSuccess).filter(Boolean))].sort();
+     outcomeSelect.innerHTML = `<option value="">全部結果</option>${values.map(value => `<option value="${escapeHtml(value)}">${escapeHtml(value)}</option>`).join("")}`;
+     if (values.includes(selected)) outcomeSelect.value = selected;
+   }
+   status.textContent = data.error || (data.cached ? `顯示最近同步的 ${signingCasesCache.length} 份正式簽單案例。` : `已同步 ${signingCasesCache.length} 份正式簽單案例。`);
+   renderSigningCases();
+ } catch (error) {
+   status.textContent = `暫時未能讀取簽單案例問卷：${error.message}`;
+   list.innerHTML = `<div class="signing-case-empty">案例庫暫時無法更新，簽單 SOP 仍可正常使用。</div>`;
+ } finally {
+   if (button) button.disabled = false;
+ }
+}
+
+function bindSigningCases() {
+ if (!document.querySelector("#signingCaseList")) return;
+ document.querySelector("#signingCaseProduct")?.addEventListener("change", renderSigningCases);
+ document.querySelector("#signingCaseOutcome")?.addEventListener("change", renderSigningCases);
+ document.querySelector("#signingCaseSearch")?.addEventListener("input", renderSigningCases);
+ document.querySelector("#refreshSigningCases")?.addEventListener("click", () => loadSigningCases(true));
+ loadSigningCases(false);
 }
 
 const masterBooks = [
@@ -820,9 +984,13 @@ function practice() {
 
 function render() {
  document.documentElement.dataset.theme = getUiTheme();
- const page = { home, salestool, matching, library, compare, market, promotion, discontinued, payment, guides, claims, meeting, sop, learning, ppt, question, practice }[currentModule]();
+ const page = { home, salestool, matching, library, compare, market, promotion, discontinued, payment, guides, claims, meeting, sop, signingCases, insights: insuranceInsights, learning, ppt, question, practice }[currentModule]();
  document.querySelector("#app").innerHTML = page;
- document.querySelectorAll("[data-route]").forEach(el => el.addEventListener("click", () => { currentModule = el.dataset.route; render(); }));
+ document.querySelectorAll("[data-route]").forEach(el => el.addEventListener("click", () => {
+   currentModule = el.dataset.route;
+   history.replaceState(null, "", `#${currentModule}`);
+   render();
+ }));
  document.querySelectorAll("[data-theme-choice]").forEach((button) => button.addEventListener("click", () => {
    localStorage.setItem("aia-ui-theme", button.dataset.themeChoice);
    render();
@@ -925,10 +1093,94 @@ function setMasterLanguage(language = "traditional") {
  loadMasterTranscript(transcript, title);
 }
 
+let claimCasesCache = [];
+
+function claimCaseDate(timestamp) {
+ const value = Number(timestamp);
+ if (!value) return "日期未提供";
+ return new Intl.DateTimeFormat("zh-HK", { year: "numeric", month: "short", day: "numeric" }).format(new Date(value));
+}
+
+function claimCaseCard(item) {
+ const reasons = Array.isArray(item.reasons) ? item.reasons : [];
+ const attachments = Array.isArray(item.images) ? item.images : [];
+ const facts = [
+   ["理賠時資料", [item.age ? `${item.age}歲` : "年齡未提供", item.sex || "性別未提供"].join(" · ")],
+   ["保單日期", item.policyDate || "未提供"],
+   ["保障計劃", item.plan || "未提供"],
+   ["保額／墊底費", [item.sumAssured, item.deductible].filter(Boolean).join(" ／ ") || "不適用／未提供"],
+   ["總醫療費用", item.bill || "不適用／未提供"],
+   ["最終賠償", item.paid || "未提供"],
+ ].map(([label, value]) => `<div><span>${label}</span><b>${escapeHtml(value)}</b></div>`).join("");
+ const narratives = [
+   ["個案經過", item.story], ["理賠難點／首次審核", item.issue],
+   ["補件或解決方法", item.resolution], ["賠償差額原因", item.shortfall],
+   ["同事提示", item.note],
+ ].filter(([, value]) => value).map(([title, value], index) => `<article><span>${String(index + 1).padStart(2, "0")}</span><div><h4>${title}</h4><p>${escapeHtml(value)}</p></div></article>`).join("");
+ const evidence = attachments.length ? `<section class="claims-case-evidence"><h4>案例附件（${attachments.length}）</h4><div>${attachments.map((href, index) => `<a href="${escapeHtml(href)}" target="_blank" rel="noreferrer"><img src="${escapeHtml(href)}" loading="lazy" alt="案例附件 ${index + 1}"><span>附件 ${index + 1} ↗</span></a>`).join("")}</div></section>` : "";
+ const title = item.plan || `${item.category || "其他"}理賠案例`;
+ const reasonLine = reasons.length ? reasons.join("、") : "病況／原因未提供";
+ return `<details class="claims-case-card" data-claim-category="${escapeHtml(item.category || "其他")}"><summary><div class="claims-case-state"><span>${escapeHtml(item.category || "其他")}</span><small>${claimCaseDate(item.submittedAt)}</small></div><div class="claims-case-main"><h3>${escapeHtml(title)}</h3><p class="claims-case-reason">${escapeHtml(reasonLine)}</p><p>${escapeHtml(item.story || "個案簡述未提供")}</p></div><dl class="claims-case-outcome"><div><dt>最終賠償</dt><dd>${escapeHtml(item.paid || "結果待補")}</dd></div><div><dt>醫療費用</dt><dd>${escapeHtml(item.bill || "不適用／未提供")}</dd></div><div><dt>案例附件</dt><dd>${item.imageCount || 0} 份</dd></div></dl></summary><div class="claims-case-body"><section><h3>個案資料</h3><div class="claims-case-facts">${facts}</div></section><section><h3>處理過程</h3><div class="claims-case-narratives">${narratives}</div></section>${evidence}<p class="claims-case-source">分享同事／團隊：${escapeHtml(item.contributor || "未提供")} · 案例只供內部經驗參考，實際審批以公司正式結果為準。</p></div></details>`;
+}
+
+function renderClaimCases() {
+ const list = document.querySelector("#claimCaseList");
+ const summary = document.querySelector("#claimCaseSummary");
+ if (!list || !summary) return;
+ const category = document.querySelector("#claimCaseCategory")?.value || "";
+ const query = (document.querySelector("#claimCaseSearch")?.value || "").trim().toLowerCase();
+ const visible = claimCasesCache.filter((item) => {
+   if (category && item.category !== category) return false;
+   return !query || JSON.stringify(item).toLowerCase().includes(query);
+ });
+ const categoryCount = new Set(claimCasesCache.map(item => item.category).filter(Boolean)).size;
+ const attachmentCount = claimCasesCache.reduce((sum, item) => sum + Number(item.imageCount || 0), 0);
+ summary.innerHTML = `<span><b>${visible.length}</b> 目前顯示</span><span>${claimCasesCache.length} 份案例</span><span>${categoryCount} 種理賠類別</span><span>${attachmentCount} 份附件</span>`;
+ list.innerHTML = visible.length ? visible.map(claimCaseCard).join("") : `<div class="claims-case-empty">沒有符合條件的正式案例。</div>`;
+}
+
+async function loadClaimCases(force = false) {
+ const list = document.querySelector("#claimCaseList");
+ const status = document.querySelector("#claimCaseStatus");
+ const button = document.querySelector("#refreshClaimCases");
+ if (!list || !status) return;
+ if (button) button.disabled = true;
+ status.textContent = force ? "正在重新整理正式問卷…" : "正在同步正式問卷…";
+ try {
+   const data = await fetchCaseFeed(`/api/claim-cases${force ? "?refresh=1" : ""}`, "/assets/case-cache/claim-cases.json");
+   claimCasesCache = Array.isArray(data.cases) ? data.cases : [];
+   const select = document.querySelector("#claimCaseCategory");
+   if (select) {
+     const selected = select.value;
+     const categories = [...new Set(claimCasesCache.map(item => item.category).filter(Boolean))].sort();
+     select.innerHTML = `<option value="">全部類別</option>${categories.map(value => `<option value="${escapeHtml(value)}">${escapeHtml(value)}</option>`).join("")}`;
+     if (categories.includes(selected)) select.value = selected;
+   }
+   status.textContent = data.error || (data.cached ? `顯示最近同步的 ${claimCasesCache.length} 份正式案例；Test 測試記錄已排除。` : `已同步 ${claimCasesCache.length} 份正式案例；Test 測試記錄已排除。`);
+   renderClaimCases();
+ } catch (error) {
+   status.textContent = `暫時未能讀取正式問卷：${error.message}`;
+   list.innerHTML = `<div class="claims-case-empty">案例庫暫時無法更新，理賠指引及本機文件仍可正常查閱。</div>`;
+ } finally {
+   if (button) button.disabled = false;
+ }
+}
+
+function bindClaimCases() {
+ if (!document.querySelector("#claimCaseList")) return;
+ document.querySelector("#claimCaseCategory")?.addEventListener("change", renderClaimCases);
+ document.querySelector("#claimCaseSearch")?.addEventListener("input", renderClaimCases);
+ document.querySelector("#refreshClaimCases")?.addEventListener("click", () => loadClaimCases(true));
+ loadClaimCases(false);
+}
+
 function bindPage() {
  bindInsurance();
  bindSalesTool();
  bindMasterSeekControls();
+ bindClaimCases();
+ bindSigningCases();
+ bindInsights();
  document.querySelector("#generateMeeting")?.addEventListener("click", generateMeeting);
  document.querySelector("#matchPolicies")?.addEventListener("click", matchPolicies);
  document.querySelector("#askQuestion")?.addEventListener("click", answerQuestion);
@@ -1061,4 +1313,8 @@ function sendPracticeReply() {
 }
 function finishPractice() { document.querySelector("#practiceOutput").innerHTML = `<div class="result"><span class="tag">练习复盘</span><h2>你完成了一轮模拟</h2><h3>做得好的地方</h3><p>你愿意回应客户的预算顾虑，并保持对话开放。</p><h3>下次可尝试</h3><p>先确认客户最担心的事情，例如：“我理解预算是重点；您最希望先保障哪一件事？” 再进入说明。</p><div class="warning">训练反馈仅供学习，不构成销售、合规或产品建议。</div><button class="primary secondary" id="restartPractice">再练一次</button></div>`; document.querySelector("#restartPractice").addEventListener("click", startPractice); }
 
+window.addEventListener("hashchange", () => {
+  currentModule = moduleFromHash();
+  render();
+});
 render();

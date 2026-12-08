@@ -6,6 +6,20 @@ export function rowsForPptTemplate(rows){
  if(missing.length)throw Error(`計劃書缺少PPT模版所需的第${missing.join('、')}年數值，不會自行補算`);
  return selected;
 }
+function evenlySpacedFour(rows){
+ const clean=rows.filter(row=>Array.isArray(row)&&Number.isInteger(Number(row[0]))).sort((a,b)=>Number(a[0])-Number(b[0]));
+ if(clean.length<=4)return clean;
+ const indexes=[0,Math.round((clean.length-1)/3),Math.round((clean.length-1)*2/3),clean.length-1];
+ return [...new Set(indexes)].map(i=>clean[i]);
+}
+/** Select four source rows without inventing values for a non-standard plan. */
+export function selectRowsForPptTemplate(rows){
+ const exact=PPT_TEMPLATE_YEARS.map(year=>rows.find(row=>Number(row?.[0])===year)).filter(Boolean);
+ if(exact.length===PPT_TEMPLATE_YEARS.length)return {rows:exact,years:PPT_TEMPLATE_YEARS,fallback:false};
+ const selected=evenlySpacedFour(rows);
+ if(!selected.length)throw Error('計劃書沒有可用的退保年度數值');
+ return {rows:selected,years:selected.map(row=>Number(row[0])),fallback:true};
+}
 export function bindUpload({apply,clear,get,render}){
  const host=document.querySelector('#insuranceUpload');if(!host)return;let upload=null,revision=0;
  host.innerHTML=`<div class="insurance-upload"><h3>上傳 AIA 計劃書，自動製作完整 PPT</h3><label class="field">選擇計劃書 PDF 或其他資料檔<input id="insUploadFile" type="file" accept=".pptx,.pdf,.xlsx,.csv,.tsv,.json"></label><p class="tiny">標準 AIA 計劃書 PDF 會自動解析、完成 13 項校驗並填入 GF 概覽模版；校驗失敗時不會出稿。亦支援 PPTX／Excel／CSV／JSON 手動對應，檔案只在本機工作平台處理。掃描 PDF 需先 OCR。</p><a href="/assets/ppt-reference/import-example.csv" download>下載 CSV 欄位範例</a> · <button type="button" class="text-button" id="saveInsuranceData">儲存當前方案 JSON</button><p id="insUploadStatus" role="status"></p><div id="insUploadMapping"></div></div>`;
@@ -45,12 +59,13 @@ export function bindUpload({apply,clear,get,render}){
     if(resp.ok){
      const data=await resp.json();const p=data.profile||{};
      if(data.known&&p.product&&p.age!==null&&p.age!==undefined&&p.premium){
-      const w=data.withdrawalPlan,rows=rowsForPptTemplate(data.rows||[]);
-      apply({product:p.product,age:p.age,premium:p.premium,years:p.years||1,levy:p.levy??0,fx:p.fx||6.8,source:`${file.name} · 後端自動解析（原檔${data.rowCount}個年度；模版取4個年度）`,rows,proposal:data});
-      status([`✅ 已自動辨識 AIA 計劃書；按PPT模版只套用第 ${PPT_TEMPLATE_YEARS.join('、')} 年，共 ${rows.length} 個年度數據。`,
-       w?`識別到提取方案：${w.startAge}–${w.endAge}歲每年 ${Number(w.annual).toLocaleString('en-US')} ×${w.count}年${w.residual?`，${w.residualAge}歲剩餘 ${Number(w.residual).toLocaleString('en-US')}`:''}（建議書第${(w.page||[]).join('、')}頁）。`:'計劃書沒有「現金提取舉例」，第2頁提取概覽會自動省略。',
-       '已套用計劃書數據。請核對右側結果，並在「優惠與推廣參數」填入當期資料後下載完整7頁可編輯PPTX。'].join('\n'));
-      host.querySelector('#insUploadMapping').innerHTML=`<p class="tiny">原檔已解析 ${data.rowCount} 個年度；表格、IRR折線圖及PPT按模版只使用第 ${PPT_TEMPLATE_YEARS.join('、')} 年。PPT固定輸出7頁；計劃書沒有的優惠與推廣數字不會推測，留空时會標示「資料暫未提供」。填妥优惠参数后，按右侧「下载可编辑 PPTX」。如需手動調整，<button type="button" class="text-button" id="switchManualMap">改用瀏覽器手動對應</button>。</p>`;
+      const w=data.withdrawalPlan,selection=selectRowsForPptTemplate(data.rows||[]),rows=selection.rows;
+      apply({product:p.product,age:p.age,premium:p.premium,years:p.years||1,levy:p.levy??0,fx:p.fx||6.8,source:`${file.name} · 後端自動解析（原檔${data.rowCount}個年度；PPT取第${selection.years.join('、')}年）`,rows,showYears:selection.years,proposal:data});
+      status([`✅ 已自動辨識 AIA 計劃書；PPT 使用 ${selection.fallback?'原檔可用年度的四個代表點':'模版指定的四個年度'}：第 ${selection.years.join('、')} 年，共 ${rows.length} 個年度數據。`,
+       selection.fallback?'⚠️ 原檔沒有完整的 20／30／40／50 年組合，平台沒有補算，改用原檔實際存在的代表年度。':'',
+       w?`識別到提取方案：${w.startAge}–${w.endAge}歲每年 ${Number(w.annual).toLocaleString('en-US')} ×${w.count}年${w.residual?`，${w.residualAge}歲剩餘 ${Number(w.residual).toLocaleString('en-US')}`:''}（建議書第${(w.page||[]).join('、')}頁）。`:'計劃書沒有「現金提取舉例」；提取概覽及四頁情景會保留，並標示資料暫未提供。',
+       '已套用計劃書數據。請核對右側結果，並在「優惠與推廣參數」填入當期資料後下載完整11頁可編輯PPTX。'].filter(Boolean).join('\n'));
+      host.querySelector('#insUploadMapping').innerHTML=`<p class="tiny">原檔已解析 ${data.rowCount} 個年度；表格、IRR折線圖及PPT使用第 ${selection.years.join('、')} 年。PPT固定輸出11頁；計劃書沒有的提取、優惠與推廣數字不會推測，留空時會標示「資料暫未提供」。填妥優惠參數後，按右側「下載可編輯 PPTX」。如需手動調整，<button type="button" class="text-button" id="switchManualMap">改用瀏覽器手動對應</button>。</p>`;
       host.querySelector('#switchManualMap').onclick=()=>{status('改用手動對應，請稍候…');manualRead(file,current);};
       return;
      }

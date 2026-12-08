@@ -59,7 +59,7 @@
 .mc-root .mc-source-file i {font-style:normal;font-size:10px;color:var(--mc-brand);white-space:nowrap;}
 .mc-root .mc-empty-note {margin:0;color:var(--mc-ink-3);font-size:13px;}
 .mc-root .mc-case-content[hidden],.mc-root #legacyCompare[hidden] {display:none!important;}
-@media(max-width:720px){.mc-root .mc-case-grid{grid-template-columns:1fr}.mc-root .mc-case-series button{min-width:0;flex:1}.mc-root .mc-case-heading h2{font-size:20px}.mc-root .mc-source-file{grid-template-columns:36px 1fr}.mc-root .mc-source-file i{grid-column:2}.mc-root .mc-case-files>a{max-width:100%;width:100%;}}
+@media(max-width:720px){.mc-root .mc-case-grid{grid-template-columns:1fr}.mc-root .mc-case-series,.mc-root .mc-case-picker{flex-wrap:nowrap;overflow-x:auto;padding-bottom:7px;scroll-snap-type:x proximity}.mc-root .mc-case-series button{flex:0 0 180px;min-width:180px;min-height:68px;padding:12px 14px;scroll-snap-align:start}.mc-root .mc-case-picker button{flex:0 0 auto;min-width:150px;border-radius:3px;scroll-snap-align:start}.mc-root .mc-case-heading h2{font-size:20px}.mc-root .mc-source-file{grid-template-columns:36px 1fr}.mc-root .mc-source-file i{grid-column:2}.mc-root .mc-case-files>a{max-width:100%;width:100%;}}
 
 
 .mc-root .view {display: none;}

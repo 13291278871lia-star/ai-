@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import {csvRows,makeTable,mapTable,pdfLines,pdfTable,pdfMeta,numeric,readUpload} from '../src/insurance-import.js';
 import {calculate,example} from '../src/insurance-ppt.js';
 import {chartScale,chartSvg} from '../src/insurance-chart.js';
-import {PPT_TEMPLATE_YEARS,rowsForPptTemplate} from '../src/insurance-upload-ui.js';
+import {PPT_TEMPLATE_YEARS,rowsForPptTemplate,selectRowsForPptTemplate} from '../src/insurance-upload-ui.js';
 const raw=csvRows(fs.readFileSync('assets/ppt-reference/import-example.csv','utf8'));
 const table=makeTable('sample',raw),c=table.columns;
 assert.equal(table.meta.premium,20000);assert.equal(table.meta.age,35);
@@ -28,4 +28,6 @@ const pr=mapTable(pt,{...pt.columns,mode:'split',age:meta.age}).rows;assert.deep
 assert.deepEqual(PPT_TEMPLATE_YEARS,[20,30,40,50]);
 assert.deepEqual(rowsForPptTemplate(pr).map(r=>r[0]),PPT_TEMPLATE_YEARS);
 assert.throws(()=>rowsForPptTemplate(pr.filter(r=>r[0]!==40)),/第40年/);
+const fallback=selectRowsForPptTemplate([[5,1,2],[10,1,2],[15,1,2],[20,1,2],[25,1,2],[30,1,2],[35,1,2],[40,1,2]]);
+assert.equal(fallback.fallback,true);assert.deepEqual(fallback.years,[5,15,30,40]);
 await pdf.destroy();console.log('PASS: CSV quoting, metadata, totals-only, age/year mapping, conflicts, missing values, negative IRR, nonuniform years, JSON, PDF extraction');

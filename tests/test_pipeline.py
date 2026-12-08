@@ -125,6 +125,18 @@ def t_build_plan_keeps_only_parsed_years():
     eq([r["year"] for r in plan["table"]], [20], "只顯示計劃書有的年度")
 
 
+def t_build_plan_honors_selected_source_years():
+    """The years selected by the upload UI must be the years in the deck."""
+    detail = {str(y): {"year": y, "age": 40 + y, "guaranteed": y * 100,
+                       "reversionary": y * 10, "terminal": 0.0,
+                       "total": y * 110, "page": 2} for y in (5, 15, 30, 40)}
+    plan = irr_model.build_plan({
+        "product": "非標準年度", "premium": 100, "years": 1, "age": 40,
+        "fx": 6.8, "detail": detail, "showYears": [5, 15, 30, 40], "promo": {},
+    })
+    eq([r["year"] for r in plan["table"]], [5, 15, 30, 40], "沿用上傳頁面選出的年度")
+
+
 # ------------------------------------------------------------- deck structure
 
 def _pages(data):
@@ -142,12 +154,16 @@ def _cfg(**over):
     return cfg
 
 
-def t_deck_drops_withdrawal_page():
+def t_deck_keeps_complete_template_without_withdrawal():
     if not TEMPLATE.is_file():
         raise AssertionError("缺少模版 assets/ppt-reference/gf-template.pptx")
     plan = irr_model.build_plan(_cfg())
     data = deck_builder.build_overview_deck(_cfg(), plan, TEMPLATE)
-    eq(len(_pages(data)), 7, "沒有提取方案及推廣資料時仍應輸出完整7頁")
+    pages = _pages(data)
+    eq(len(pages), 11, "沒有提取方案及推廣資料時仍應輸出完整11頁")
+    text = "\n".join(sh.text_frame.text for page in pages for sh in page.shapes
+                     if getattr(sh, "has_text_frame", False))
+    assert "资料暂未提供" in text, "缺少提取資料時必須清楚標示，不能保留範例數字"
 
 
 def t_deck_keeps_withdrawal_page():
@@ -157,21 +173,37 @@ def t_deck_keeps_withdrawal_page():
                   "byYear": {}, "residualYear": 85, "residual": 1097542, "residualAge": 100}
     plan = irr_model.build_plan(_cfg(withdrawal=withdrawal))
     data = deck_builder.build_overview_deck(_cfg(withdrawal=withdrawal), plan, TEMPLATE)
-    eq(len(_pages(data)), 7, "有提取方案但沒有推廣資料時仍應為7頁")
+    eq(len(_pages(data)), 11, "有提取方案但沒有推廣資料時仍應為完整11頁")
     assert plan["withdrawal"]["count"] == 65
 
 
 def t_deck_marks_promotion_without_promo():
-    """No campaign input -> keep all seven pages and mark missing values."""
+    """No campaign input -> keep all eleven pages and mark missing values."""
     if not TEMPLATE.is_file():
         raise AssertionError("缺少模版")
     plan = irr_model.build_plan(_cfg())
     data = deck_builder.build_overview_deck(_cfg(), plan, TEMPLATE)
     pages = _pages(data)
-    eq(len(pages), 7, "缺少優惠資料時仍應保留完整模板")
+    eq(len(pages), 11, "缺少優惠資料時仍應保留完整模板")
     text = "\n".join(sh.text_frame.text for page in pages for sh in page.shapes
                      if getattr(sh, "has_text_frame", False))
     assert "资料暂未提供" in text, "缺少優惠資料時應明確標示"
+
+
+def t_partial_promo_never_becomes_zero_campaign():
+    """A partially filled campaign must not be rendered as zero-value benefits."""
+    if not TEMPLATE.is_file():
+        raise AssertionError("缺少模版")
+    cfg = _cfg(promo={"rebatePct": 26})
+    plan = irr_model.build_plan(cfg)
+    data = deck_builder.build_overview_deck(cfg, plan, TEMPLATE)
+    text = "\n".join(
+        sh.text_frame.text
+        for page in _pages(data) for sh in page.shapes
+        if getattr(sh, "has_text_frame", False)
+    )
+    assert "资料暂未提供" in text, "優惠資料不完整時應標示待補資料"
+    assert "0.0%" not in text and "美元0" not in text, "不可把缺失優惠當成零值輸出"
 
 
 def t_deck_fills_promo():
@@ -200,7 +232,7 @@ def t_deck_leaves_template_placeholder_alone():
         raise AssertionError("缺少模版")
     plan = irr_model.build_plan(_cfg())
     data = deck_builder.build_overview_deck(_cfg(), plan, TEMPLATE)
-    eq(len(_pages(data)), 7)
+    eq(len(_pages(data)), 11)
 
 
 # ------------------------------------------------------------------- proposal

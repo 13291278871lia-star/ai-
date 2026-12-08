@@ -1,0 +1,63 @@
+{
+  "cases": [
+    {
+      "id": "cmwd22p1jvm9jma",
+      "submittedAt": 1794458192244,
+      "category": "危疾",
+      "contributor": "ARNOLD LAI",
+      "age": "46",
+      "sex": "男",
+      "policyDate": "2016-05-13",
+      "plan": "加裕倍安保(加強版)",
+      "sumAssured": "美元200,000",
+      "deductible": "",
+      "reasons": ["心臟不適"],
+      "story": "2025年7月因 心口不舒服 到港怡醫院求醫\n檢查後需要做 血管造影+冠狀動脈介入治療手術",
+      "issue": "沒有",
+      "resolution": "沒有",
+      "bill": "沒有",
+      "paid": "早期賠償(保額20%)=美元40,000",
+      "shortfall": "沒有",
+      "note": "保單原有保額：美元200,000\n\n因病況符合保單條款定義, 所以公司就早期危疾賠償了保額的20% = 美元40,000\n\n現時客戶保單剩餘保額是美元160,000",
+      "attachmentTypes": [],
+      "images": [
+        "https://jyjrz6t9dc.coze.site/api/recordings?key=lipei-cases%2Fassets%2Fcmwd22p1jvm9jma%2Fimg_0_5bcfcd12.jpg",
+        "https://jyjrz6t9dc.coze.site/api/recordings?key=lipei-cases%2Fassets%2Fcmwd22p1jvm9jma%2Fimg_1_c94c0525.jpg",
+        "https://jyjrz6t9dc.coze.site/api/recordings?key=lipei-cases%2Fassets%2Fcmwd22p1jvm9jma%2Fimg_2_00b0aed8.jpg",
+        "https://jyjrz6t9dc.coze.site/api/recordings?key=lipei-cases%2Fassets%2Fcmwd22p1jvm9jma%2Fimg_3_01c0bdea.jpg",
+        "https://jyjrz6t9dc.coze.site/api/recordings?key=lipei-cases%2Fassets%2Fcmwd22p1jvm9jma%2Fimg_4_d773eb88.jpg",
+        "https://jyjrz6t9dc.coze.site/api/recordings?key=lipei-cases%2Fassets%2Fcmwd22p1jvm9jma%2Fimg_5_90e3c8e1.jpg"
+      ],
+      "imageCount": 6,
+      "audioCount": 0
+    },
+    {
+      "id": "cmwd1a212iiyup7",
+      "submittedAt": 1794456859658,
+      "category": "醫療",
+      "contributor": "ARNOLD LAI",
+      "age": "70",
+      "sex": "男",
+      "policyDate": "2019-09-05",
+      "plan": "AIA自願醫保尊尚計劃",
+      "sumAssured": "",
+      "deductible": "25,000港元",
+      "reasons": ["頭暈、肌肉無力"],
+      "story": "客戶因頭暈及肌肉無力到養和醫院檢查，住院2天",
+      "issue": "公司第一次只賠償2次MRI費用 HKD 26,186\n\n原因：相關檢查可於日間中心完成，因此住院期間所有費用是沒有醫療所需。",
+      "resolution": "客戶提供醫生信，解釋是由於受保人有幽閉恐懼症，因此相關檢查需要在全身麻醉的情況下完成；\n雖然病人不需要使用呼吸機，能自主呼吸，但病人是完全沒有知覺的，屬監察麻醉，因此是有住院的必要性\n公司理解客戶情況，在審核後，仍按醫療計劃保障範圍作出賠償。",
+      "bill": "HKD 65,053",
+      "paid": "HKD 63,653",
+      "shortfall": "客戶25年11月27-28日入院\n索償時遞交了2張入院前門診收據 (HKD 1,400 & HKD 2,000)\n\n由於計劃只保障入院前一次門診，\n因此只理賠較近入院日期(HKD2,000)的那次",
+      "note": "",
+      "attachmentTypes": ["Reject Letter", "其他"],
+      "images": [
+        "https://jyjrz6t9dc.coze.site/api/recordings?key=lipei-cases%2Fassets%2Fcmwd1a212iiyup7%2Fimg_0_154b589f.jpg",
+        "https://jyjrz6t9dc.coze.site/api/recordings?key=lipei-cases%2Fassets%2Fcmwd1a212iiyup7%2Fimg_1_b0207d5f.jpg",
+        "https://jyjrz6t9dc.coze.site/api/recordings?key=lipei-cases%2Fassets%2Fcmwd1a212iiyup7%2Fimg_2_6f75c908.jpg"
+      ],
+      "imageCount": 3,
+      "audioCount": 0
+    }
+  ]
+}

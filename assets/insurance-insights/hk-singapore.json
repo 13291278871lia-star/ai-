@@ -1,0 +1,227 @@
+{
+  "updatedAt": "2026-12-04",
+  "title": "香港保險 vs 新加坡保險",
+  "subtitle": "兩地都是成熟市場；分別在於貨幣、產品結構、保障安排與客戶可及性。",
+  "disclaimer": "本頁只作內部市場研究及培訓參考，不構成產品建議、法律或稅務意見。兩地市場統計口徑不同，數字不可直接相加或比較。",
+  "aia": {
+    "eyebrow": "AIA 在香港的位置",
+    "title": "先講清楚香港市場的位置，再談兩地差異",
+    "points": [
+      { "label": "市場地位", "text": "按保監局 2026 年上半年臨時統計，友邦香港新造保單數目連續 12 年第一，有效保單數目連續 25 年第一。", "source": "AIA 新聞稿 · 2026-11-03" },
+      { "label": "本地根基", "text": "友邦保險自 1931 年開始經營香港業務；截至 2026-09-30，友邦香港及澳門有超過 19,000 名財務策劃顧問及超過 380 萬名客戶。", "source": "AIA 新聞稿 · 2026-11-03" },
+      { "label": "醫療協作", "text": "2026 年推出「全方位醫療夥伴」，與香港中文大學醫院及港怡醫院合作，改善治療路徑、資訊透明度及費用可預測性。", "source": "AIA 新聞稿 · 2026-11-21" },
+      { "label": "香港產品與服務生態", "text": "AIA 香港的公開產品及服務涵蓋人壽、危疾、醫療、自願醫保、儲蓄、退休及團體保障；具體選擇仍須按客戶需要、風險承受能力和正式產品資料評估。", "source": "AIA 香港 · 產品及客戶支援" },
+      { "label": "數碼保單服務", "text": "AIA+ 提供保單賬戶查閱、續期保費及徵費網上繳付，以及部分醫療網絡查詢與預約功能；可用功能視保單及服務資格而定。", "source": "AIA 香港 · AIA+" },
+      { "label": "理賠支援", "text": "AIA 香港官網按索償類型提供文件清單及常見問題，並列明一般索償遞交時限；個案賠償仍以保單條款、醫療證明及理賠審核為準。", "source": "AIA 香港 · 常見賠償查詢" }
+    ],
+    "note": "以上為公司公布資料；對客引用時要說明統計口徑及日期。市場排名不等於產品回報或服務一定最好。"
+  },
+  "verdicts": [
+    { "label": "監管", "hk": "保險業監管局（IA）；RBC 資本制度（2024-07）、GL16／GL34 披露與管治。", "other": "新加坡金融管理局（MAS）；RBC 2 資本制度及嚴格的操守監管。", "note": "兩地都達國際監管標準，但制度細節及投訴途徑不同。" },
+    { "label": "產品結構", "hk": "以分紅終身壽／儲蓄為主；2026 年首季分紅業務佔新造保單保費約 89%。", "other": "投連險（ILP）佔加權新單保費約 43%（2025 年第三季）；定期壽險、醫療及 IP 亦重要。", "note": "香港偏長期儲蓄，新加坡偏 ILP 及保障；風險與費用結構不同。" },
+    { "label": "貨幣", "hk": "港元與美元掛鈎；美元、港元、人民幣及多貨幣產品。", "other": "新加坡元採用管理浮動；美元產品亦常見。", "note": "按客戶未來負債的貨幣選擇，不要只看回報。" },
+    { "label": "安全網", "hk": "保單持有人保障計劃仍在立法，未生效；現有審慎監管及清盤／轉讓安排。", "other": "Policy Owners' Protection Scheme（PPF）：保證利益 100%，設 S$500,000 保額及 S$100,000 退保價值上限。", "note": "新加坡有明確法定上限；香港目前沒有已生效的法定賠償上限。" },
+    { "label": "適合誰", "hk": "大灣區／內地背景、美元或港元負債、需要分紅儲蓄及中文服務、可來港簽單。", "other": "東南亞或新加坡元負債、接受 ILP 風險、英語環境、重視法定 PPF 上限保障。", "note": "不是「誰更好」，而是誰更適合客戶的所在地、貨幣及風險承受能力。" }
+  ],
+  "groups": [
+    {
+      "label": "市場與監管",
+      "rows": [
+        {
+          "topic": "監管機構",
+          "hk": "保險業監管局（IA），獨立於政府，直接規管保險公司及持牌中介。",
+          "other": "新加坡金融管理局（MAS），同時負責貨幣政策、銀行及保險監管。",
+          "takeaway": "兩地都是國際級監管，但 MAS 同時掌管貨幣政策，角色較廣。",
+          "source": "IA／MAS 官方網站"
+        },
+        {
+          "topic": "資本制度",
+          "hk": "風險為本資本制度（RBC）於 2024-07-01 實施。",
+          "other": "風險為本資本制度（RBC 2），與國際保險資本標準接軌。",
+          "takeaway": "兩地都按風險資本監管，計算方法及披露不同。",
+          "source": "IA 2024-07-01 新聞稿；MAS"
+        },
+        {
+          "topic": "市場規模",
+          "hk": "2026 年上半年長期業務新造保單保費 HK$2,752 億（約 US$350 億），按年 +58.4%。",
+          "other": "2025 年加權新單保費 S$6.53 billion（約 US$48 億），按年 +11.3%。",
+          "takeaway": "統計口徑不同（香港含大額整付及內地訪客），不可直接比較大小或增速。",
+          "source": "IA 2026-10-23；LIA Singapore 2026-02-11"
+        },
+        {
+          "topic": "產品主導",
+          "hk": "分紅儲蓄主導；2026 年首季分紅業務佔新造保單保費約 89%。",
+          "other": "ILP 佔加權新單保費約 43%（2025 年第三季）；醫療 IP 及定期壽險重要。",
+          "takeaway": "香港客戶多為長期儲蓄；新加坡客戶較多承擔投資市場風險。",
+          "source": "IA；LIA Singapore"
+        },
+        {
+          "topic": "銷售與操守",
+          "hk": "持牌中介制度、冷靜期 21 日、佣金新規、GL16／GL34 披露。",
+          "other": "MAS 操守指引、財務顧問制度、產品摘要及費用披露要求。",
+          "takeaway": "兩地都重視披露，但文件格式及比較方法不同。",
+          "source": "IA／MAS 公開指引"
+        }
+      ]
+    },
+    {
+      "label": "產品與回報",
+      "rows": [
+        {
+          "topic": "主流產品",
+          "hk": "分紅終身壽、儲蓄壽險、萬用壽險、ILP、高端醫療、定期壽險。",
+          "other": "ILP、定期壽險、終身壽險、Integrated Shield Plans（IP）、年金。",
+          "takeaway": "香港分紅產品較深；新加坡 ILP 及醫療 IP 生態較成熟。",
+          "source": "兩地市場公開資料"
+        },
+        {
+          "topic": "回報結構",
+          "hk": "保證現金價值 + 非保證紅利；演示上限 6%（港元）／6.5%（非港元）。",
+          "other": "ILP 回報與基金表現掛鈎，可升可跌；分紅保單亦有保證與非保證部分。",
+          "takeaway": "ILP 的投資風險由客戶承擔，與香港分紅保單的平滑機制不同。",
+          "source": "IA；LIA Singapore"
+        },
+        {
+          "topic": "費用透明度",
+          "hk": "利益說明文件、分紅實現率、保單費用披露。",
+          "other": "ILP 產品摘要披露費用及分銷成本；保單費用較詳細。",
+          "takeaway": "比較時要看總費用及長期淨回報，不要只看首年保費。",
+          "source": "IA／MAS 消费者資料"
+        },
+        {
+          "topic": "醫療保障",
+          "hk": "自願醫保（VHIS）、高端醫療、危疾；全球保障視產品。",
+          "other": "Integrated Shield Plans（IP）配合 MediShield Life；另有全球醫療產品。",
+          "takeaway": "新加坡 IP 與公營醫療體系掛鈎；香港 VHIS 與私營醫療體系配合。",
+          "source": "香港醫務衞生局；新加坡 MOH"
+        }
+      ]
+    },
+    {
+      "label": "貨幣與稅務",
+      "rows": [
+        {
+          "topic": "貨幣制度",
+          "hk": "港元與美元掛鈎（聯繫匯率制度）；美元產品普遍。",
+          "other": "新加坡元採用管理浮動，兌美元會波動；美元產品亦常見。",
+          "takeaway": "港元資產的美元風險較低；新加坡元資產的匯率風險較獨立。",
+          "source": "HKMA；MAS"
+        },
+        {
+          "topic": "資本利得稅",
+          "hk": "不徵資本利得稅。",
+          "other": "不徵資本利得稅。",
+          "takeaway": "兩地都不徵資本利得稅，但個人稅務居民規則不同。",
+          "source": "香港稅務局；IRAS"
+        },
+        {
+          "topic": "遺產稅",
+          "hk": "2006 年起取消遺產稅。",
+          "other": "2008 年起取消遺產稅。",
+          "takeaway": "兩地都沒有遺產稅；不要誇大為「避稅工具」。",
+          "source": "香港稅務局；IRAS"
+        },
+        {
+          "topic": "保單賠償",
+          "hk": "一般情況下不計入香港薪俸稅或利得稅（視具體情況）。",
+          "other": "保單賠償一般不在新加坡所得稅範圍（視具體情況）。",
+          "takeaway": "個案須按客戶的稅務居民身份判斷，前線不應給稅務結論。",
+          "source": "香港稅務局；IRAS"
+        }
+      ]
+    },
+    {
+      "label": "安全網",
+      "rows": [
+        {
+          "topic": "法定保障計劃",
+          "hk": "保單持有人保障計劃仍在立法階段，未生效；賠償上限及範圍待立法公布。",
+          "other": "Policy Owners' Protection Scheme（PPF）已運作，由 SDIC 管理。",
+          "takeaway": "新加坡有已生效的法定保障；香港目前沒有。",
+          "source": "IA；LIA Singapore"
+        },
+        {
+          "topic": "保障上限",
+          "hk": "未生效，不能引用具體上限。",
+          "other": "個人壽險及自願團體壽險：每名受保人每間公司保證保額上限 S$500,000；保證退保價值上限 S$100,000。",
+          "takeaway": "高額保單不能假設全部受 PPF 保障；要看上限及公司財務實力。",
+          "source": "LIA Singapore PPF FAQ"
+        },
+        {
+          "topic": "不保範圍",
+          "hk": "待立法確定。",
+          "other": "ILP 的投資部分、部分團體保單及非新加坡註冊保單通常不屬 PPF 保障。",
+          "takeaway": "ILP 的市場風險及投資部分不由 PPF 保證。",
+          "source": "LIA Singapore"
+        },
+        {
+          "topic": "倒閉處理",
+          "hk": "清盤／保單轉讓安排；監管機構會介入。",
+          "other": "MAS 可決定啟動 PPF、轉讓業務或清盤；保單持有人按上限獲保障。",
+          "takeaway": "兩地都有處理機制，但保障程度及法律基礎不同。",
+          "source": "IA；MAS／SDIC"
+        }
+      ]
+    },
+    {
+      "label": "客戶可及性與服務",
+      "rows": [
+        {
+          "topic": "地理與語言",
+          "hk": "大灣區地理接近；粵語、普通話、英語。",
+          "other": "東南亞樞紐；英語為主，華語亦通用。",
+          "takeaway": "客戶長期居住地及語言，直接影響售後服務體驗。",
+          "source": "市場觀察"
+        },
+        {
+          "topic": "簽單與旅遊",
+          "hk": "內地訪客須親身到港；港澳通行證／護照。",
+          "other": "海外客戶須符合新加坡入境及簽證要求；部分程序可遙距處理（視產品及監管）。",
+          "takeaway": "跨境簽單的合規要求不同，不能假設可以全程遙距。",
+          "source": "IA／MAS 公開資料"
+        },
+        {
+          "topic": "理賠與服務",
+          "hk": "代理／客戶服務／線上提交；醫療需認可醫院。",
+          "other": "保險公司及財務顧問服務；IP 與本地醫療網絡掛鈎。",
+          "takeaway": "跨境理賠的文件及時間，要在銷售時說清楚。",
+          "source": "各公司理賠指引"
+        },
+        {
+          "topic": "監管投訴",
+          "hk": "保險投訴局（ICB）、保監局、消費者委員會。",
+          "other": "MAS、金融業爭議調解中心（FIDReC）。",
+          "takeaway": "兩地都有獨立爭議機制，但適用範圍及程序不同。",
+          "source": "IA／ICB；MAS／FIDReC"
+        }
+      ]
+    }
+  ],
+  "advantages": [
+    { "title": "香港：與內地及大灣區的連結", "text": "地理接近、粵語／普通話服務、跨境醫療及理賠生態較成熟，對內地背景客戶較方便。", "source": "市場觀察" },
+    { "title": "香港：分紅儲蓄產品較深", "text": "分紅終身壽、多貨幣儲蓄及傳承功能選擇較多；GL16／GL34 提供分紅實現率及管治披露。", "source": "IA 指引" },
+    { "title": "香港：美元／港元配置", "text": "港元與美元掛鈎，美元保單可配合美元負債；但客戶仍要承受美元與人民幣之間的匯率風險。", "source": "HKMA" },
+    { "title": "新加坡：法定 PPF 保障", "text": "PPF 對保證利益提供 100% 保障，設有明確上限；對重視法定安全網的客戶較有吸引力。", "source": "LIA Singapore" },
+    { "title": "新加坡：ILP 與費用披露", "text": "ILP 市場成熟，產品摘要及分銷成本披露較詳細；適合能承受市場風險、追求基金配置的客戶。", "source": "MAS／LIA" },
+    { "title": "新加坡：新加坡元與東南亞", "text": "新加坡元資產可匹配東南亞生活及教育支出；英語環境及區域樞紐地位是優勢。", "source": "MAS" }
+  ],
+  "cautions": [
+    "兩地市場統計口徑不同，不可直接把香港保費與新加坡保費比較。",
+    "香港保單持有人保障計劃未生效；新加坡 PPF 有上限，ILP 投資部分不保。",
+    "ILP 回報可升可跌，費用及風險由客戶承擔，不可與分紅保單混為一談。",
+    "港元與美元掛鈎、新加坡元管理浮動，匯率風險不同。",
+    "兩地都取消遺產稅及不徵資本利得稅，但稅務居民申報義務不同。",
+    "跨境銷售及遙距簽單的合規要求不同，須按當地法規及公司政策處理。"
+  ],
+  "sources": [
+    { "name": "保險業監管局：2026 年上半年臨時統計數字", "url": "https://www.ia.org.hk/tc/infocenter/press_releases/20261023.html", "date": "2026-10-23" },
+    { "name": "LIA Singapore：2025 年行業表現", "url": "https://www.lia.org.sg/news-room/industry-performance/2025/singapore-s-life-insurance-sector-achieves-113-growth-for-2025-with-s-653-billion-total-weighted-new-business-premiums/", "date": "2026-02-11" },
+    { "name": "LIA Singapore：Policy Owners' Protection Scheme FAQ", "url": "https://www.lia.org.sg/tools-and-resources/faq/policy-owners-protection/", "date": "2026-12-03" },
+    { "name": "香港金融管理局：聯繫匯率制度", "url": "https://www.hkma.gov.hk/chi/key-functions/monetary-stability/linked-exchange-rate-system/", "date": "2026-12-03" },
+    { "name": "MAS：Insurance regulation", "url": "https://www.mas.gov.sg/regulation/insurance", "date": "2026-12-03" },
+    { "name": "IRAS：Individual income tax", "url": "https://www.iras.gov.sg/taxes/individual-income-tax", "date": "2026-12-04" },
+    { "name": "AIA 香港：2026 年上半年市場地位", "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases/2026/aia-press-release-20261103", "date": "2026-11-03" },
+    { "name": "AIA 香港：新聞中心", "url": "https://www.aia.com.hk/zh-hk/about-aia/about-us/media-centre/press-releases", "date": "2026-12-04" },
+    { "name": "AIA 香港：常見賠償查詢", "url": "https://www.aia.com.hk/zh-hk/help-and-support/health-care-and-claims/how-to-file-a-claim/claims-faq", "date": "2026-12-04" }
+  ]
+}
