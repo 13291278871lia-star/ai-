@@ -1,0 +1,16 @@
+services:
+  aia-workbench:
+    build: .
+    container_name: aia-ai-workbench
+    restart: unless-stopped
+    ports:
+      - "4175:4175"
+    environment:
+      HOST: 0.0.0.0
+      PORT: 4175
+      # 如需更换问卷来源，在服务器环境文件中覆盖以下变量。
+      # CLAIMS_CASES_URL: https://...
+      # SIGNING_CASES_URL: https://...
+    volumes:
+      - ./assets:/app/assets:ro
+      - ./logs:/app/logs

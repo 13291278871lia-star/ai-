@@ -25,3 +25,5 @@ tmp_*.py
 assets/**/*.mov
 assets/**/*.mp4
 assets/**/*.m4v
+assets/case-cache/*.json
+assets/insurance-insights/news-draft.json
