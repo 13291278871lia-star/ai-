@@ -866,13 +866,14 @@ function signingCaseCard(item) {
    ["成交／跟進周期", item.dealTimeline || "未提供"],
  ].map(([label, value]) => `<div><span>${label}</span><b>${escapeHtml(value)}</b></div>`).join("");
  const journey = [
-   ["見客前／個案來源", stages.before],
-   ["需求分析與方案切入", stages.duringNeed],
-   ["客戶異議與處理", stages.duringObjection || objections.join("、")],
-   ["推進及簽單過程", stages.duringSigning],
-   ["簽單後跟進", stages.after],
-   ["成交結果補充", stages.signResult || item.signSuccessText],
- ].filter(([, value]) => value).map(([label, value], index) => `<article><span>${String(index + 1).padStart(2, "0")}</span><div><h4>${label}</h4><p>${escapeHtml(value)}</p></div></article>`).join("");
+   ["before", "見客前／個案來源", stages.before],
+   ["during-need", "需求分析與方案切入", stages.duringNeed],
+   ["during-objection", "客戶異議與處理", stages.duringObjection || objections.join("、")],
+   ["during-signing", "推進及簽單過程", stages.duringSigning],
+   ["after", "簽單後跟進", stages.after],
+   ["sign-result", "成交結果補充", stages.signResult || item.signSuccessText],
+ ].filter(([, , value]) => value)
+   .map(([key, label, value], index) => `<article><span>${String(index + 1).padStart(2, "0")}</span><div><h4>${label}</h4><p>${escapeHtml(value)}</p></div></article>`).join("");
  const summary = item.caseSummary && item.caseSummary !== "无" ? item.caseSummary : "案例提交者未補充總結。";
  const advice = item.advice && item.advice !== "无" ? item.advice : "暫未提供給新人的建議。";
  const resultClass = item.signSuccess === "成功簽單" ? "is-success" : item.signSuccess === "未簽單" ? "is-unsuccessful" : "";

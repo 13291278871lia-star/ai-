@@ -1,0 +1,4840 @@
+{
+  "generatedAt": "2026-12-09",
+  "model": "PDF逐条校订稿 + 本机录音索引",
+  "languagePolicy": "zh；保留普通話／粵語原音轉寫，不對缺失音頻內容作補寫。",
+  "reviewNotice": "工作平台只展示去重后的 42 份案例及其 122 段对应录音；重复提交的 6 段录音不再重复展示。展示文本以 PDF 校订稿为准，未录制或无有效内容会明确标注。",
+  "count": 122,
+  "autoTranscribedCount": 0,
+  "fallbackCount": 0,
+  "recordings": [
+    {
+      "caseId": "case_1796717791500_b5w72",
+      "advisor": "may shi",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 33,
+      "localPath": "assets/case-recordings/01_见客前/001_may-shi_case_1796717791500_b5w72_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/001_may-shi_case_1796717791500_b5w72_before.webm",
+      "language": "zh",
+      "text": "客户是去美容院做美容时认识的，是他们美容院的一个老师。因为美容院老板娘也在香港这边配置了， 老板娘就跟他说了他的小孩、他的保险都是在香港这边找谁买的，然后就进入主题。",
+      "segments": [
+        {
+          "start": 1.1,
+          "end": 30.62,
+          "text": "客戶是去美容院,然後做美容的時候認識的是他們美容院的一個老師,然後老闆娘,因為美容院老闆娘也在香港這裡配置了,所以老闆娘就有和她說了一下,她的小孩啊,她的保險都是在香港這邊找了誰買的,然後就直接進入主題。",
+          "avg_logprob": -0.1392,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 32.35,
+          "end": 33.51,
+          "text": "差不多吧",
+          "avg_logprob": -0.7284,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796717791500_b5w72",
+      "advisor": "may shi",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 35,
+      "localPath": "assets/case-recordings/02_需求挖掘/001_may-shi_case_1796717791500_b5w72_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/001_may-shi_case_1796717791500_b5w72_during-need.webm",
+      "language": "zh",
+      "text": "因為客戶本身就有小孩,而且大人小孩都沒有配置,當他聽到美容院老闆娘為自己跟家人都配置好的時候,其實自己一早已經有這個想法,只是沒找到合適的人去問,所以就當聽到有認識靠譜的人介紹的時候,就很相信的,想著怎麼去做。去做一个配置",
+      "segments": [
+        {
+          "start": 2.34,
+          "end": 29.98,
+          "text": "因為客戶本身就有小孩,而且大人小孩都沒有配置,當他聽到美容院老闆娘為自己跟家人都配置好的時候,其實自己一早已經有這個想法,只是沒找到合適的人去問,所以就當聽到有認識靠譜的人介紹的時候,就很相信的,想著怎麼去做。",
+          "avg_logprob": -0.1598,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 30.0,
+          "end": 30.82,
+          "text": "去做一个配置",
+          "avg_logprob": -0.6539,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796717791500_b5w72",
+      "advisor": "may shi",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 49,
+      "localPath": "assets/case-recordings/03_异议处理/001_may-shi_case_1796717791500_b5w72_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/001_may-shi_case_1796717791500_b5w72_during-objection.webm",
+      "language": "zh",
+      "text": "其實客戶就是對香港保險的不認識,還有對怎麼配置或者給小孩或者給自己怎麼配置還不夠認識,擔心香港保險理賠麻煩,或者到時候怎麼去簽單這些都不夠了解。然后当听到这个能不能不用呢我等会儿可以想一下然后当他听到他的朋友是怎么样一个配置怎么样的香港保险的一个优势之后就没了这个顾虑",
+      "segments": [
+        {
+          "start": 0.14,
+          "end": 21.84,
+          "text": "其實客戶就是對香港保險的不認識,還有對怎麼配置或者給小孩或者給自己怎麼配置還不夠認識,擔心香港保險理賠麻煩,或者到時候怎麼去簽單這些都不夠了解。",
+          "avg_logprob": -0.1771,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 22.74,
+          "end": 25.74,
+          "text": "然后当听到",
+          "avg_logprob": -0.2303,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 27.1,
+          "end": 28.66,
+          "text": "这个能不能不用呢",
+          "avg_logprob": -0.2303,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 29.32,
+          "end": 31.64,
+          "text": "我等会儿可以想一下",
+          "avg_logprob": -0.2303,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 36.84,
+          "end": 40.36,
+          "text": "然后当他听到他的朋友",
+          "avg_logprob": -0.2303,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 40.36,
+          "end": 42.06,
+          "text": "是怎么样一个配置",
+          "avg_logprob": -0.2303,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 42.06,
+          "end": 45.4,
+          "text": "怎么样的香港保险的一个优势之后",
+          "avg_logprob": -0.2303,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 45.4,
+          "end": 47.12,
+          "text": "就没了这个顾虑",
+          "avg_logprob": -0.2303,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796717791500_b5w72",
+      "advisor": "may shi",
+      "section": "during-signing",
+      "sectionLabel": "推進及簽單過程",
+      "recordingNo": 3,
+      "durationSeconds": 1,
+      "localPath": "assets/case-recordings/04_签单过程/001_may-shi_case_1796717791500_b5w72_during-signing.webm",
+      "audioUrl": "/assets/case-recordings/04_签单过程/001_may-shi_case_1796717791500_b5w72_during-signing.webm",
+      "language": "zh",
+      "text": "就這兩個都可以。",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 0.94,
+          "text": "就這兩個都可以。",
+          "avg_logprob": -0.6534,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796717791500_b5w72",
+      "advisor": "may shi",
+      "section": "sign-result",
+      "sectionLabel": "成交結果補充",
+      "recordingNo": 4,
+      "durationSeconds": 2,
+      "localPath": "assets/case-recordings/06_签单结果/001_may-shi_case_1796717791500_b5w72_sign-result.webm",
+      "audioUrl": "/assets/case-recordings/06_签单结果/001_may-shi_case_1796717791500_b5w72_sign-result.webm",
+      "language": "zh",
+      "text": "還沒有簽單",
+      "segments": [
+        {
+          "start": 0.11,
+          "end": 1.71,
+          "text": "還沒有簽單",
+          "avg_logprob": -0.308,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796717272174_fh5vf",
+      "advisor": "may shi",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 38,
+      "localPath": "assets/case-recordings/01_见客前/002_may-shi_case_1796717272174_fh5vf_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/002_may-shi_case_1796717272174_fh5vf_before.webm",
+      "language": "zh",
+      "text": "周年给客户做保单回顾时，在交流中知道客户有一笔钱准备去炒股。我就跟着这个话题给他做保单回顾 ——他之前已经买了公司的理财储蓄。做回顾时，客户会发现储蓄和股票的区别，促使他本来想把这笔 钱拿去炒股，后来还是想着安稳地放在保险公司做配置。",
+      "segments": [
+        {
+          "start": 1.1,
+          "end": 26.72,
+          "text": "就是周年給客戶做保單回顧的時候在交流中直到客戶有一筆錢準備去炒股然後就跟著這個話題給他做了保單回顧他之前已經買了公司的理財儲蓄然後在做保單回顧的時候客戶會發現就是儲蓄跟股票的一個區別",
+          "avg_logprob": -0.1045,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 27.16,
+          "end": 30.62,
+          "text": "促使他本来是想着把这个钱拿去炒股",
+          "avg_logprob": -0.0841,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 30.62,
+          "end": 35.84,
+          "text": "后来还是想着安稳的放在保险公司做一个配置",
+          "avg_logprob": -0.0841,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796717272174_fh5vf",
+      "advisor": "may shi",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 47,
+      "localPath": "assets/case-recordings/02_需求挖掘/002_may-shi_case_1796717272174_fh5vf_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/002_may-shi_case_1796717272174_fh5vf_during-need.webm",
+      "language": "zh",
+      "text": "客戶的錢本來是想炒股賺多一點額外的但是當交流之中發現客戶對炒股一點都不了解在這個情況之下對炒股對炒股的知識一點都不了解然后就再给他大概讲了一下之后客户发现其实想稳的话呢还是放在保险的户口里面比放股票里面更好所以就选择了本来要炒股的钱放在储蓄里面",
+      "segments": [
+        {
+          "start": 0.02,
+          "end": 25.44,
+          "text": "客戶的錢本來是想炒股賺多一點額外的但是當交流之中發現客戶對炒股一點都不了解在這個情況之下對炒股對炒股的知識一點都不了解",
+          "avg_logprob": -0.1594,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 25.44,
+          "end": 30.64,
+          "text": "然后就再给他大概讲了一下之后",
+          "avg_logprob": -0.1448,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 30.64,
+          "end": 34.24,
+          "text": "客户发现其实想稳的话呢",
+          "avg_logprob": -0.1448,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 34.24,
+          "end": 36.18,
+          "text": "还是放在保险的户口里面",
+          "avg_logprob": -0.1448,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 36.18,
+          "end": 38.44,
+          "text": "比放股票里面更好",
+          "avg_logprob": -0.1448,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 38.44,
+          "end": 40.4,
+          "text": "所以就选择了",
+          "avg_logprob": -0.1448,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 41.52,
+          "end": 44.6,
+          "text": "本来要炒股的钱放在储蓄里面",
+          "avg_logprob": -0.1448,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796717272174_fh5vf",
+      "advisor": "may shi",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 2,
+      "durationSeconds": 42,
+      "localPath": "assets/case-recordings/05_签单后跟进/002_may-shi_case_1796717272174_fh5vf_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/002_may-shi_case_1796717272174_fh5vf_after.webm",
+      "language": "zh",
+      "text": "客户签单之后发现新的这一份和旧的那一份的退保价值——之前那一份会更好，所以有一些疑问。但真 正坐下来跟客户讲解之后，客户非常认可，也看到了我们产品的好处，所以不只是信任，还会考虑把房 子卖了再加单。",
+      "segments": [
+        {
+          "start": 0.02,
+          "end": 30.0,
+          "text": "就是客戶簽單之後發現他新的這一份跟舊的那一份的退保價值之前的那一份會更好,所以就會有一些疑問,但當真正坐下來跟客戶去講解了之後,客戶也非常認可,而且客戶也看到了我們產品的一個好處。",
+          "avg_logprob": -0.2,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 30.02,
+          "end": 33.34,
+          "text": "所以不只是信任",
+          "avg_logprob": -0.3061,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 33.34,
+          "end": 39.58,
+          "text": "还会考虑就是会把房子卖了再加单",
+          "avg_logprob": -0.3061,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796716914661_1h8ug",
+      "advisor": "may shi",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 24,
+      "localPath": "assets/case-recordings/01_见客前/003_may-shi_case_1796716914661_1h8ug_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/003_may-shi_case_1796716914661_1h8ug_before.webm",
+      "language": "zh",
+      "text": "大概两年前去英国旅游，在旅游团里面认识的。（录音中说话者中途有自我纠正）",
+      "segments": [
+        {
+          "start": 0.69,
+          "end": 23.43,
+          "text": "大概是兩年前,去英國旅遊時,然後去英國旅遊,這個不對,然後在旅遊團裡面認識的,然後呢。",
+          "avg_logprob": -0.3289,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796715912301_zj0id",
+      "advisor": "helen Ho",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 39,
+      "localPath": "assets/case-recordings/01_见客前/004_helen-Ho_case_1796715912301_zj0id_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/004_helen-Ho_case_1796715912301_zj0id_before.webm",
+      "language": "zh",
+      "text": "这个客户是当时来香港旅行时朋友介绍的，大家挺谈得来，很快就做了一次回访，去了他公司认识，是 安徽人。现在他公司也做得很好，我给他推了一下我们公司的产品，当时挺有兴趣。但可能我不够积 极，搞到现在一两年了，结果好像没怎么推进，每次都是在看、在考虑，但具体为什么也没回我，始终 没问到问题的主要。",
+      "segments": [
+        {
+          "start": 0.76,
+          "end": 29.16,
+          "text": "這個科夫是當時來香港旅行的時候,朋友介紹,大家就是挺談的來的,然後很快就做了一個回訪,去到他公司,認識安徽人,然後見到他公司也做得很好,然後就給他推了一下我們公司,當時挺有興趣的,但是可能我不積極吧,然後搞到現在都一年一年年了,結果好像沒有怎麼",
+          "avg_logprob": -0.2246,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 30.18,
+          "end": 32.9,
+          "text": "每一次都是在看在考虑",
+          "avg_logprob": -0.2176,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 32.9,
+          "end": 35.18,
+          "text": "但是具体的为什么也没有回我",
+          "avg_logprob": -0.2176,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 35.66,
+          "end": 38.04,
+          "text": "就是始终没有问到问题的主要",
+          "avg_logprob": -0.2176,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796715912301_zj0id",
+      "advisor": "helen Ho",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 42,
+      "localPath": "assets/case-recordings/02_需求挖掘/004_helen-Ho_case_1796715912301_zj0id_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/004_helen-Ho_case_1796715912301_zj0id_during-need.webm",
+      "language": "zh",
+      "text": "因為這個客戶他賣的房子其實手裡面是有現金的,就覺得你放在銀行也是存,那你拿一部分存在香港,就是不如當一的拿著一個人力幣,他這些東西他也是認同的,後來他就反正一直就這個最後這個簽訂單這個動作一直沒有搞成,那後來我就發現,上一次我發現原來他是買了美股,可能前兩年美股,他赚了不少钱所以他觉得比起保险这么慢所以我估计的问题在这里他觉得美股可能赚钱快一点",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 29.92,
+          "text": "因為這個客戶他賣的房子其實手裡面是有現金的,就覺得你放在銀行也是存,那你拿一部分存在香港,就是不如當一的拿著一個人力幣,他這些東西他也是認同的,後來他就反正一直就這個最後這個簽訂單這個動作一直沒有搞成,那後來我就發現,上一次我發現原來他是買了美股,可能前兩年美股,",
+          "avg_logprob": -0.2305,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 30.56,
+          "end": 31.92,
+          "text": "他赚了不少钱",
+          "avg_logprob": -0.1236,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 31.92,
+          "end": 34.92,
+          "text": "所以他觉得比起保险这么慢",
+          "avg_logprob": -0.1236,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 34.92,
+          "end": 37.12,
+          "text": "所以我估计的问题在这里",
+          "avg_logprob": -0.1236,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 37.12,
+          "end": 40.28,
+          "text": "他觉得美股可能赚钱快一点",
+          "avg_logprob": -0.1236,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796715912301_zj0id",
+      "advisor": "helen Ho",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 41,
+      "localPath": "assets/case-recordings/03_异议处理/004_helen-Ho_case_1796715912301_zj0id_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/004_helen-Ho_case_1796715912301_zj0id_during-objection.webm",
+      "language": "zh",
+      "text": "其實我也跟他講了,我說這個股票的東西可以是成比例的,可以賺很多,也可能會虧很多,但是你這個保險的東西它慢一點,但是它達到一定的回報,它有一天總會實現的,但是股票真的是短期的,那你賺的錢就應該拿一點出來,但是好像近段時間好像美股也跌了,我覺得可能我自己也沒好意思問他。所以自己不好意思问他是不是亏钱反正他也没有主动说要买我也没有问他",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 29.72,
+          "text": "其實我也跟他講了,我說這個股票的東西可以是成比例的,可以賺很多,也可能會虧很多,但是你這個保險的東西它慢一點,但是它達到一定的回報,它有一天總會實現的,但是股票真的是短期的,那你賺的錢就應該拿一點出來,但是好像近段時間好像美股也跌了,我覺得可能我自己也沒好意思問他。",
+          "avg_logprob": -0.1275,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 30.0,
+          "end": 35.0,
+          "text": "所以自己不好意思问他是不是亏钱",
+          "avg_logprob": -0.2439,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 35.0,
+          "end": 39.34,
+          "text": "反正他也没有主动说要买",
+          "avg_logprob": -0.2439,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 39.34,
+          "end": 40.5,
+          "text": "我也没有问他",
+          "avg_logprob": -0.2439,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796715450535_fu3ji",
+      "advisor": "helen Ho",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 64,
+      "localPath": "assets/case-recordings/01_见客前/005_helen-Ho_case_1796715450535_fu3ji_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/005_helen-Ho_case_1796715450535_fu3ji_before.webm",
+      "language": "zh",
+      "text": "这个客户的单是朋友介绍的，当时还比较简单。见面时了解到——介绍人跟我讲，她手上有笔钱，是因 为她先生突然间得病离开了。她在内地的友邦买了人寿保险，有赔偿。当时见她这种情况下：先生留下 了一个企业、一个工厂，还有妻儿，即太太和女儿。见面之后我跟她讲：先生这样突然（离开），你有 这笔钱，就要为你的养老、女儿的教育和婚嫁做规划。她听了有兴趣，就给她做了份计划。",
+      "segments": [
+        {
+          "start": 0.11,
+          "end": 26.95,
+          "text": "其實這個客戶的單是朋友介紹的,當時還比較簡單,當時見面的時候就了解到,我介紹的人就跟我講了,他手裡面有一筆錢是因為他的先生突然間得病了,然後也離開了,那他在國內的友邦是買了保,人設保險,就有個賠償。",
+          "avg_logprob": -0.217,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 27.75,
+          "end": 30.13,
+          "text": "那么当时见到他这种情况下",
+          "avg_logprob": -0.1684,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 30.13,
+          "end": 32.57,
+          "text": "老先生留下了一个企业",
+          "avg_logprob": -0.1684,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 32.57,
+          "end": 34.85,
+          "text": "一个工厂和一个孩子",
+          "avg_logprob": -0.1684,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 34.85,
+          "end": 35.79,
+          "text": "叫妻儿",
+          "avg_logprob": -0.1684,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 36.45,
+          "end": 38.39,
+          "text": "就是太太和女儿了",
+          "avg_logprob": -0.1684,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 38.39,
+          "end": 39.97,
+          "text": "那这种情况下",
+          "avg_logprob": -0.1684,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 39.97,
+          "end": 41.75,
+          "text": "当时见了面以后",
+          "avg_logprob": -0.1684,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 41.75,
+          "end": 42.97,
+          "text": "我就给他讲了",
+          "avg_logprob": -0.1684,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 42.97,
+          "end": 48.15,
+          "text": "就是先生的这种突然",
+          "avg_logprob": -0.1684,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 48.85,
+          "end": 50.03,
+          "text": "那么有笔钱",
+          "avg_logprob": -0.1684,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 51.33,
+          "end": 56.17,
+          "text": "你就要为你的养老和女儿的教育和婚假",
+          "avg_logprob": -0.1684,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 56.17,
+          "end": 59.39,
+          "text": "和他的养老做一个规划了",
+          "avg_logprob": -0.2011,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 60.11,
+          "end": 61.77,
+          "text": "所以他听到有兴趣",
+          "avg_logprob": -0.2011,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 61.77,
+          "end": 63.21,
+          "text": "就给他做了一本计划",
+          "avg_logprob": -0.2011,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796715450535_fu3ji",
+      "advisor": "helen Ho",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 11,
+      "localPath": "assets/case-recordings/02_需求挖掘/005_helen-Ho_case_1796715450535_fu3ji_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/005_helen-Ho_case_1796715450535_fu3ji_during-need.webm",
+      "language": "zh",
+      "text": "其實他這個真正的需要就是意外太突然了,讓他也很詫異,所以風險意識提高了。",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 8.62,
+          "text": "其實他這個真正的需要就是意外太突然了,讓他也很詫異,所以風險意識提高了。",
+          "avg_logprob": -0.2708,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796715450535_fu3ji",
+      "advisor": "helen Ho",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 69,
+      "localPath": "assets/case-recordings/03_异议处理/005_helen-Ho_case_1796715450535_fu3ji_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/005_helen-Ho_case_1796715450535_fu3ji_during-objection.webm",
+      "language": "zh",
+      "text": "好,這個就是我們給他做了一個5萬美金的,告訴他,他的孩子當時才8歲嘛,就告訴他,你這筆單,你現在很年輕,有能力賺錢,那麼你的女兒還小,大概10年以後,她差不多上大學的時候,你現在做一個存錢,這10年都不要動她,到她上大學,她就可以領教一金。然后她开始大学读完以后那么你可以自己可能退休了就牵涉养老那你又可以领养老金你领了以后那女儿可能一直领这个钱当然你这个过程如果还继续赚钱来那么这个单一直放在那里让她一直给你滚钱一直帮你有一个被动的收入帮你和孩子一直存钱也就是说你两母女你的养老也有了女儿的教育婚嫁女儿的养老也有了所以是一个把你手里的现金变成了现金流了",
+      "segments": [
+        {
+          "start": 0.24,
+          "end": 25.26,
+          "text": "好,這個就是我們給他做了一個5萬美金的,告訴他,他的孩子當時才8歲嘛,就告訴他,你這筆單,你現在很年輕,有能力賺錢,那麼你的女兒還小,大概10年以後,她差不多上大學的時候,你現在做一個存錢,這10年都不要動她,到她上大學,她就可以領教一金。",
+          "avg_logprob": -0.1745,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 25.26,
+          "end": 29.32,
+          "text": "然后她开始大学读完以后",
+          "avg_logprob": -0.1658,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 32.12,
+          "end": 35.46,
+          "text": "那么你可以自己可能退休了",
+          "avg_logprob": -0.1658,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 35.46,
+          "end": 37.22,
+          "text": "就牵涉养老",
+          "avg_logprob": -0.1658,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 37.22,
+          "end": 39.84,
+          "text": "那你又可以领养老金",
+          "avg_logprob": -0.1658,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 39.84,
+          "end": 41.5,
+          "text": "你领了以后",
+          "avg_logprob": -0.1658,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 41.5,
+          "end": 44.64,
+          "text": "那女儿可能一直领这个钱",
+          "avg_logprob": -0.1658,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 44.64,
+          "end": 45.84,
+          "text": "当然你这个过程",
+          "avg_logprob": -0.1658,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 46.68,
+          "end": 48.42,
+          "text": "如果还继续赚钱来",
+          "avg_logprob": -0.1658,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 48.42,
+          "end": 50.18,
+          "text": "那么这个单一直放在那里",
+          "avg_logprob": -0.1658,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 50.18,
+          "end": 51.5,
+          "text": "让她一直给你滚钱",
+          "avg_logprob": -0.1658,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 51.5,
+          "end": 52.2,
+          "text": "一直帮你",
+          "avg_logprob": -0.1658,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 52.64,
+          "end": 54.04,
+          "text": "有一个被动的收入",
+          "avg_logprob": -0.1658,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 54.04,
+          "end": 55.62,
+          "text": "帮你和孩子一直存钱",
+          "avg_logprob": -0.135,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 55.62,
+          "end": 57.18,
+          "text": "也就是说你两母女",
+          "avg_logprob": -0.135,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 58.54,
+          "end": 59.96,
+          "text": "你的养老也有了",
+          "avg_logprob": -0.135,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 59.96,
+          "end": 61.56,
+          "text": "女儿的教育婚嫁",
+          "avg_logprob": -0.135,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 61.56,
+          "end": 62.9,
+          "text": "女儿的养老也有了",
+          "avg_logprob": -0.135,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 62.9,
+          "end": 65.76,
+          "text": "所以是一个把你手里的现金",
+          "avg_logprob": -0.135,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 65.76,
+          "end": 67.14,
+          "text": "变成了现金流了",
+          "avg_logprob": -0.135,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796715121853_z0yu0",
+      "advisor": "helen Ho",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 42,
+      "localPath": "assets/case-recordings/01_见客前/006_helen-Ho_case_1796715121853_z0yu0_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/006_helen-Ho_case_1796715121853_z0yu0_before.webm",
+      "language": "zh",
+      "text": "这位客户是一位 30 多岁的女性，她有一个非常有钱的先生，挺能赚钱。去年 12 月已经谈好做 5 万美 金，准备圣诞过来签单。但后来她先生说以后会给小孩子做信托，不需要这个，就把事情搁置了。",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 29.14,
+          "text": "這個客戶是一位30多歲的女性,她有一個非常有錢的先生,挺能賺錢的,之前在去年的12月份已經談好了一個5萬美金,準備也是聖誕過來簽單,但後面她因為老公先生說,我們以後會給小孩子做信託,不需要這個。",
+          "avg_logprob": -0.2309,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 30.08,
+          "end": 32.08,
+          "text": "就把这个事情搁置了",
+          "avg_logprob": -0.3095,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 34.24,
+          "end": 36.84,
+          "text": "所以他老公就是说要做信托",
+          "avg_logprob": -0.3095,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 36.84,
+          "end": 39.34,
+          "text": "所以就没有选我们这个",
+          "avg_logprob": -0.3095,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 39.34,
+          "end": 40.92,
+          "text": "当时就这样子的",
+          "avg_logprob": -0.3095,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796715121853_z0yu0",
+      "advisor": "helen Ho",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 34,
+      "localPath": "assets/case-recordings/02_需求挖掘/006_helen-Ho_case_1796715121853_z0yu0_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/006_helen-Ho_case_1796715121853_z0yu0_during-need.webm",
+      "language": "zh",
+      "text": "因為這個客不然當時是覺得他們都體能賺錢的還有他身邊的朋友已經是給孩子買個大概想買我就是別人都有那你的孩子",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1796715121853_z0yu0",
+      "advisor": "helen Ho",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 62,
+      "localPath": "assets/case-recordings/03_异议处理/006_helen-Ho_case_1796715121853_z0yu0_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/006_helen-Ho_case_1796715121853_z0yu0_during-objection.webm",
+      "language": "zh",
+      "text": "最好啦其實這個客人不是因為三年沒有好了以後過來過來但是他的買好漂亮好了13號天中發現原來他所謂的先生全是跟他並沒有做這個結婚的動作所以不就是當時他先是反對嗎所以我將這個就轉接的讓他自己你他目前這個情況讓他自己為小孩子來才",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1796715121853_z0yu0",
+      "advisor": "helen Ho",
+      "section": "sign-result",
+      "sectionLabel": "成交結果補充",
+      "recordingNo": 3,
+      "durationSeconds": 1,
+      "localPath": "assets/case-recordings/06_签单结果/006_helen-Ho_case_1796715121853_z0yu0_sign-result.webm",
+      "audioUrl": "/assets/case-recordings/06_签单结果/006_helen-Ho_case_1796715121853_z0yu0_sign-result.webm",
+      "language": "zh",
+      "text": "",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1796714749182_lp60v",
+      "advisor": "helen Ho",
+      "section": "sign-result",
+      "sectionLabel": "成交結果補充",
+      "recordingNo": 0,
+      "durationSeconds": 2,
+      "localPath": "assets/case-recordings/06_签单结果/007_helen-Ho_case_1796714749182_lp60v_sign-result.webm",
+      "audioUrl": "/assets/case-recordings/06_签单结果/007_helen-Ho_case_1796714749182_lp60v_sign-result.webm",
+      "language": "zh",
+      "text": "",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1796714302583_kkh9r",
+      "advisor": "chuk ping",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 17,
+      "localPath": "assets/case-recordings/01_见客前/009_chuk-ping_case_1796714302583_kkh9r_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/009_chuk-ping_case_1796714302583_kkh9r_before.webm",
+      "language": "zh",
+      "text": "去内地时一个朋友说没单，让他们有朋友就介绍过来。朋友就积极推荐他朋友，然后带到香港来。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796714302583_kkh9r",
+      "advisor": "chuk ping",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 16,
+      "localPath": "assets/case-recordings/02_需求挖掘/009_chuk-ping_case_1796714302583_kkh9r_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/009_chuk-ping_case_1796714302583_kkh9r_during-need.webm",
+      "language": "zh",
+      "text": "",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1796714302583_kkh9r",
+      "advisor": "chuk ping",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 23,
+      "localPath": "assets/case-recordings/03_异议处理/009_chuk-ping_case_1796714302583_kkh9r_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/009_chuk-ping_case_1796714302583_kkh9r_during-objection.webm",
+      "language": "zh",
+      "text": "",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1796714302583_kkh9r",
+      "advisor": "chuk ping",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 3,
+      "durationSeconds": 31,
+      "localPath": "assets/case-recordings/05_签单后跟进/009_chuk-ping_case_1796714302583_kkh9r_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/009_chuk-ping_case_1796714302583_kkh9r_after.webm",
+      "language": "zh",
+      "text": "大概四五个月之后，她老公说听说香港保险怎么怎么样不好，听他说完之后想退保。我说你这都过了 21 天冷静期、这几个月了，退了都没钱。然后又找另外一个朋友去说服她，最后也没退，就 OK 了。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796714010223_afzud",
+      "advisor": "chuk ping",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 32,
+      "localPath": "assets/case-recordings/01_见客前/010_chuk-ping_case_1796714010223_afzud_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/010_chuk-ping_case_1796714010223_afzud_before.webm",
+      "language": "zh",
+      "text": "一个朋友过来签单，带另外一个朋友过来，我说请他们吃寿司。另外一个朋友跟着过来，看着我朋友签 完单之后就有点心动，我就笑他——因为他是单身，整天花钱也大手大脚，就让他赶快给自己存点钱养 老。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796714010223_afzud",
+      "advisor": "chuk ping",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 33,
+      "localPath": "assets/case-recordings/02_需求挖掘/010_chuk-ping_case_1796714010223_afzud_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/010_chuk-ping_case_1796714010223_afzud_during-need.webm",
+      "language": "zh",
+      "text": "",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1796714010223_afzud",
+      "advisor": "chuk ping",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 30,
+      "localPath": "assets/case-recordings/03_异议处理/010_chuk-ping_case_1796714010223_afzud_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/010_chuk-ping_case_1796714010223_afzud_during-objection.webm",
+      "language": "zh",
+      "text": "",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1796714010223_afzud",
+      "advisor": "chuk ping",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 3,
+      "durationSeconds": 0,
+      "localPath": "assets/case-recordings/05_签单后跟进/010_chuk-ping_case_1796714010223_afzud_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/010_chuk-ping_case_1796714010223_afzud_after.webm",
+      "language": "zh",
+      "text": "（该段录音只有「再见」二字，无有效内容）",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796713370498_021nx",
+      "advisor": "chuk ping",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 24,
+      "localPath": "assets/case-recordings/01_见客前/011_chuk-ping_case_1796713370498_021nx_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/011_chuk-ping_case_1796713370498_021nx_before.webm",
+      "language": "zh",
+      "text": "客户是我朋友的（朋友），之前在其他公司也是我帮他签的单。他觉得保单回报还行，就让我朋友把他 带到我这里来。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796713370498_021nx",
+      "advisor": "chuk ping",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 13,
+      "localPath": "assets/case-recordings/02_需求挖掘/011_chuk-ping_case_1796713370498_021nx_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/011_chuk-ping_case_1796713370498_021nx_during-need.webm",
+      "language": "zh",
+      "text": "因為他也是比較會花錢的人,不存錢。我就說他逼自己一把,讓自己存錢每年存錢。就這樣子給他分析。",
+      "segments": [
+        {
+          "start": 1.22,
+          "end": 11.58,
+          "text": "因為他也是比較會花錢的人,不存錢。我就說他逼自己一把,讓自己存錢每年存錢。就這樣子給他分析。",
+          "avg_logprob": -0.2765,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796713370498_021nx",
+      "advisor": "chuk ping",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 24,
+      "localPath": "assets/case-recordings/03_异议处理/011_chuk-ping_case_1796713370498_021nx_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/011_chuk-ping_case_1796713370498_021nx_during-objection.webm",
+      "language": "zh",
+      "text": "當時就是她女兒那個戶口是台灣的,保費比我們香港本土人要貴一點,當時我就分析給她聽,比台灣的保費其實差不多,比較貨,然後她就OK了。",
+      "segments": [
+        {
+          "start": 4.03,
+          "end": 23.69,
+          "text": "當時就是她女兒那個戶口是台灣的,保費比我們香港本土人要貴一點,當時我就分析給她聽,比台灣的保費其實差不多,比較貨,然後她就OK了。",
+          "avg_logprob": -0.3128,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796712855097_bfbcw",
+      "advisor": "Helen Lui",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 69,
+      "localPath": "assets/case-recordings/01_见客前/012_Helen-Lui_case_1796712855097_bfbcw_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/012_Helen-Lui_case_1796712855097_bfbcw_before.webm",
+      "language": "zh",
+      "text": "我有个客户全家移民去了加拿大，但他的危疾还在我这里，妇女保也在我这。所以我每年都会在 WhatsApp 打电话和他 review。他有三个小朋友，三个都在加拿大读书，一直只是 review。直到这一两 年继续聊那边怎样，他们其实已经是 PR 了，就打算趁小朋友大一点，反而有回流的打算——和小朋友回 香港读书、工作。于是我开始跟他说：如果回香港读书，就要准备 medical，因为香港和加拿大的 system 很不同。他也知道，我们就开始聊 medical 这件事，也聊儿子的事。",
+      "segments": [
+        {
+          "start": 1.14,
+          "end": 5.56,
+          "text": "我這個客人其實是移民了去加拿大的全家人",
+          "avg_logprob": -0.4592,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 5.56,
+          "end": 8.98,
+          "text": "但是他的危疾還在我身上",
+          "avg_logprob": -0.4592,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 8.98,
+          "end": 11.4,
+          "text": "還有婦女寶也在我身上",
+          "avg_logprob": -0.4592,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 11.4,
+          "end": 17.82,
+          "text": "所以我每年都會和他在WhatsApp電話評價",
+          "avg_logprob": -0.4592,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 18.36,
+          "end": 21.7,
+          "text": "因為他有三個小朋友",
+          "avg_logprob": -0.4592,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 21.7,
+          "end": 24.02,
+          "text": "三個都在加拿大讀書",
+          "avg_logprob": -0.4592,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 26.04,
+          "end": 27.74,
+          "text": "我們只不過是評價",
+          "avg_logprob": -0.4592,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 27.74,
+          "end": 31.44,
+          "text": "接著直到近一兩年",
+          "avg_logprob": -0.4912,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 31.44,
+          "end": 34.12,
+          "text": "就繼續談那邊點",
+          "avg_logprob": -0.4912,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 34.12,
+          "end": 36.56,
+          "text": "他們其實已經是PR了",
+          "avg_logprob": -0.4912,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 36.56,
+          "end": 40.5,
+          "text": "打算是否講小朋友大一點的情況",
+          "avg_logprob": -0.4912,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 41.3,
+          "end": 45.44,
+          "text": "反而是一個打算回流的打算",
+          "avg_logprob": -0.4912,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 45.44,
+          "end": 48.4,
+          "text": "就和小朋友回來香港讀書和工作",
+          "avg_logprob": -0.4912,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 48.76,
+          "end": 52.78,
+          "text": "接著我就開始跟他說",
+          "avg_logprob": -0.4912,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 52.78,
+          "end": 56.14,
+          "text": "其實如果回到香港去讀書的話",
+          "avg_logprob": -0.4912,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 56.14,
+          "end": 57.36,
+          "text": "就要準備medical了",
+          "avg_logprob": -0.4912,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 57.36,
+          "end": 61.46,
+          "text": "因為香港和加拿大的系統是很有分別的",
+          "avg_logprob": -0.5461,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 62.6,
+          "end": 66.68,
+          "text": "他都知道 我們就開始去談醫療這件事",
+          "avg_logprob": -0.5461,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 66.68,
+          "end": 68.36,
+          "text": "以及危機這件事了",
+          "avg_logprob": -0.5461,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796712855097_bfbcw",
+      "advisor": "Helen Lui",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 136,
+      "localPath": "assets/case-recordings/02_需求挖掘/012_Helen-Lui_case_1796712855097_bfbcw_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/012_Helen-Lui_case_1796712855097_bfbcw_during-need.webm",
+      "language": "zh",
+      "text": "因為其實她有三個子女 三個子女當然很疼愛 反而最熱烈的就是不是用什麼好的醫療而在香港其實不能選擇 如果小朋友萬一不舒服的話 都是必定去私家醫院如果不是小朋友要去政府醫院 都會很辛苦而三個小朋友來說 都要去私家醫院萬一有些什麼 他的負擔就很重這個他也是擔心的但是後來他回到香港了他也都在香港找到工作了因為香港公司的Medical是包了他們兩夫妻和小朋友的他們兩夫妻的公司的Medical都包了他們她就開始想 其實她們小朋友有兩份醫療都不需要去買醫療的了所以我聽到她的關心之後雖然說自己有一份醫療是重要的但是以她的家庭狀況來說我也同意她說可以暫時用著她自己和她丈夫公司提供的醫療給她們所以我就直接打烧了他买医疗的念头我就直接叫他正是Focus去买艾疾保险因为艾疾保险是保中生一来供一定年期就已经供完还有他的小朋友年龄小的话其实是可以用个便宜的价钱去买可以做一个grounder 定个底帮小朋友将来将来都可以用或者过多几年你觉得再有需要帮他们買大一點才再加大一點可能讓他們大一點 學費沒那麼貴又或者是遲些出來做事叫他們自己供回的時候再加大那個利益都可以但是現在就起碼可以買了一個基本那它就好巴這件事的",
+      "segments": [
+        {
+          "start": 0.98,
+          "end": 13.64,
+          "text": "因為其實她有三個子女 三個子女當然很疼愛 反而最熱烈的就是不是用什麼好的醫療",
+          "avg_logprob": -0.4021,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 13.64,
+          "end": 22.92,
+          "text": "而在香港其實不能選擇 如果小朋友萬一不舒服的話 都是必定去私家醫院",
+          "avg_logprob": -0.4021,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 22.92,
+          "end": 25.8,
+          "text": "如果不是小朋友要去政府醫院 都會很辛苦",
+          "avg_logprob": -0.4021,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 27.76,
+          "end": 31.26,
+          "text": "而三個小朋友來說 都要去私家醫院",
+          "avg_logprob": -0.4003,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 31.26,
+          "end": 33.86,
+          "text": "萬一有些什麼 他的負擔就很重",
+          "avg_logprob": -0.4003,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 33.86,
+          "end": 36.12,
+          "text": "這個他也是擔心的",
+          "avg_logprob": -0.4003,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 36.12,
+          "end": 39.4,
+          "text": "但是後來他回到香港了",
+          "avg_logprob": -0.4003,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 39.4,
+          "end": 43.4,
+          "text": "他也都在香港找到工作了",
+          "avg_logprob": -0.4003,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 45.0,
+          "end": 47.28,
+          "text": "因為香港公司的Medical",
+          "avg_logprob": -0.4003,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 47.28,
+          "end": 51.78,
+          "text": "是包了他們兩夫妻和小朋友的",
+          "avg_logprob": -0.4003,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 51.78,
+          "end": 54.6,
+          "text": "他們兩夫妻的公司的Medical都包了他們",
+          "avg_logprob": -0.4003,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 54.6,
+          "end": 57.76,
+          "text": "她就開始想 其實她們小朋友有兩份醫療",
+          "avg_logprob": -0.407,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 57.76,
+          "end": 60.66,
+          "text": "都不需要去買醫療的了",
+          "avg_logprob": -0.407,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 60.66,
+          "end": 63.22,
+          "text": "所以我聽到她的關心之後",
+          "avg_logprob": -0.407,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 64.1,
+          "end": 68.44,
+          "text": "雖然說自己有一份醫療是重要的",
+          "avg_logprob": -0.407,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 68.44,
+          "end": 73.64,
+          "text": "但是以她的家庭狀況來說",
+          "avg_logprob": -0.407,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 75.28,
+          "end": 77.18,
+          "text": "我也同意她說",
+          "avg_logprob": -0.407,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 77.18,
+          "end": 81.18,
+          "text": "可以暫時用著她自己和她丈夫公司",
+          "avg_logprob": -0.407,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 81.18,
+          "end": 83.4,
+          "text": "提供的醫療給她們",
+          "avg_logprob": -0.407,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 84.04,
+          "end": 89.34,
+          "text": "所以我就直接打烧了他买医疗的念头",
+          "avg_logprob": -0.4071,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 89.34,
+          "end": 92.48,
+          "text": "我就直接叫他正是Focus去买艾疾保险",
+          "avg_logprob": -0.4071,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 92.48,
+          "end": 95.54,
+          "text": "因为艾疾保险是保中生",
+          "avg_logprob": -0.4071,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 95.54,
+          "end": 98.42,
+          "text": "一来供一定年期就已经供完",
+          "avg_logprob": -0.4071,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 98.42,
+          "end": 101.4,
+          "text": "还有他的小朋友年龄小的话",
+          "avg_logprob": -0.4071,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 101.4,
+          "end": 104.98,
+          "text": "其实是可以用个便宜的价钱去买",
+          "avg_logprob": -0.4071,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 104.98,
+          "end": 107.3,
+          "text": "可以做一个grounder 定个底",
+          "avg_logprob": -0.4071,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 107.3,
+          "end": 108.3,
+          "text": "帮小朋友",
+          "avg_logprob": -0.4071,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 108.3,
+          "end": 110.3,
+          "text": "将来将来都可以用",
+          "avg_logprob": -0.4071,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 110.3,
+          "end": 113.28,
+          "text": "或者过多几年你觉得再有需要帮他们",
+          "avg_logprob": -0.4071,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 113.28,
+          "end": 114.98,
+          "text": "買大一點才再加大一點",
+          "avg_logprob": -0.584,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 115.66,
+          "end": 120.22,
+          "text": "可能讓他們大一點 學費沒那麼貴",
+          "avg_logprob": -0.584,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 120.72,
+          "end": 126.54,
+          "text": "又或者是遲些出來做事",
+          "avg_logprob": -0.584,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 126.54,
+          "end": 127.9,
+          "text": "叫他們自己供回的時候",
+          "avg_logprob": -0.584,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 127.9,
+          "end": 130.1,
+          "text": "再加大那個利益都可以",
+          "avg_logprob": -0.584,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 130.1,
+          "end": 132.1,
+          "text": "但是現在就起碼可以買了一個基本",
+          "avg_logprob": -0.584,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 132.52,
+          "end": 134.3,
+          "text": "那它就好巴這件事的",
+          "avg_logprob": -0.584,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796712855097_bfbcw",
+      "advisor": "Helen Lui",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 64,
+      "localPath": "assets/case-recordings/03_异议处理/012_Helen-Lui_case_1796712855097_bfbcw_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/012_Helen-Lui_case_1796712855097_bfbcw_during-objection.webm",
+      "language": "zh",
+      "text": "其實他的意義和顧慮都是說危疾是有大病先賠一個金額他也覺得那個金額不足以應付醫療費用其實他自己覺得是有一點不知道買來做什麼的覺得有一點不是很實用的但是我也有跟他解釋其實危疾真的不是用來去避免你們的醫藥費因為現在今時今日的醫藥費是真的不是一個危險你會買得足夠額去遮蓋得到因為醫療費用可以多貴都可以的但是這個危險就正正可以保障著有些什麼事的時候就算你們不是身邊你的小朋友的生活保障就是生活所需的費用的保障這樣東西反而是來保護你小朋友這些東西inside of那些醫藥費聽起來覺得很舒服還有覺得應該要幫小朋友準備",
+      "segments": [
+        {
+          "start": 0.5,
+          "end": 9.16,
+          "text": "其實他的意義和顧慮都是說危疾是有大病先賠一個金額",
+          "avg_logprob": -0.4012,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 9.16,
+          "end": 13.74,
+          "text": "他也覺得那個金額不足以應付醫療費用",
+          "avg_logprob": -0.4012,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 13.74,
+          "end": 18.1,
+          "text": "其實他自己覺得是有一點不知道買來做什麼的",
+          "avg_logprob": -0.4012,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 18.1,
+          "end": 20.8,
+          "text": "覺得有一點不是很實用的",
+          "avg_logprob": -0.4012,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 21.36,
+          "end": 27.06,
+          "text": "但是我也有跟他解釋其實危疾真的不是用來去避免你們的醫藥費",
+          "avg_logprob": -0.4012,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 27.06,
+          "end": 29.5,
+          "text": "因為現在今時今日的醫藥費",
+          "avg_logprob": -0.4606,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 29.5,
+          "end": 31.24,
+          "text": "是真的不是一個危險",
+          "avg_logprob": -0.4606,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 31.24,
+          "end": 34.84,
+          "text": "你會買得足夠額去遮蓋得到",
+          "avg_logprob": -0.4606,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 34.84,
+          "end": 36.88,
+          "text": "因為醫療費用可以多貴都可以的",
+          "avg_logprob": -0.4606,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 36.88,
+          "end": 40.64,
+          "text": "但是這個危險就正正可以保障著",
+          "avg_logprob": -0.4606,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 40.64,
+          "end": 42.5,
+          "text": "有些什麼事的時候",
+          "avg_logprob": -0.4606,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 43.1,
+          "end": 44.8,
+          "text": "就算你們不是身邊",
+          "avg_logprob": -0.4606,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 44.8,
+          "end": 47.88,
+          "text": "你的小朋友的生活保障",
+          "avg_logprob": -0.4606,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 47.88,
+          "end": 50.6,
+          "text": "就是生活所需的費用的保障",
+          "avg_logprob": -0.4606,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 50.6,
+          "end": 53.52,
+          "text": "這樣東西反而是來保護你小朋友",
+          "avg_logprob": -0.4606,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 53.52,
+          "end": 56.28,
+          "text": "這些東西inside of那些醫藥費",
+          "avg_logprob": -0.4606,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 58.8,
+          "end": 60.88,
+          "text": "聽起來覺得很舒服",
+          "avg_logprob": -0.6205,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 60.88,
+          "end": 63.64,
+          "text": "還有覺得應該要幫小朋友準備",
+          "avg_logprob": -0.6205,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796712301401_e6ojo",
+      "advisor": "Helen Luih",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 12,
+      "localPath": "assets/case-recordings/01_见客前/014_Helen-Luih_case_1796712301401_e6ojo_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/014_Helen-Luih_case_1796712301401_e6ojo_before.webm",
+      "language": "zh",
+      "text": "其实就是因为想加单，当然也因为公司出了新计划叫「启护理」，觉得很适合这个客户。",
+      "segments": [
+        {
+          "start": 1.46,
+          "end": 10.76,
+          "text": "其實就是因為想加單,當然,還有就是因為公司出了一個新計劃,叫做啟護理,就覺得很適合這個客人。",
+          "avg_logprob": -0.4369,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796712301401_e6ojo",
+      "advisor": "Helen Luih",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 81,
+      "localPath": "assets/case-recordings/02_需求挖掘/014_Helen-Luih_case_1796712301401_e6ojo_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/014_Helen-Luih_case_1796712301401_e6ojo_during-need.webm",
+      "language": "zh",
+      "text": "因為其實客戶自己很喜歡做投資 所以他經常覺得一些消費性的保險很浪費例如他原本有個醫療 做過手術之後他覺得自己幾年都沒有做身體檢查又很健康 他就減掉醫療因為他覺得這些錢每年去買medical就不如拿去投資所以之後他買了危機的但是之後其它消費性的保險他不是很賣所以我跟他review的時候我也有提過這件事提過他 其實醫療缺口也很大而且現在其實政府醫院都很好的但是始終最大的費用就是癌症藥物的洗費就是因為譬如如果心臟病通波仔那你的薄血院都是有限錢你換了腎要吃抗赤積藥都是頭兩年貴之後你都可以吃政府的藥但是唯獨是cancer就是要自費才可以用到好的藥物去打開這個話題",
+      "segments": [
+        {
+          "start": 0.53,
+          "end": 9.77,
+          "text": "因為其實客戶自己很喜歡做投資 所以他經常覺得一些消費性的保險很浪費",
+          "avg_logprob": -0.4313,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 10.32,
+          "end": 17.35,
+          "text": "例如他原本有個醫療 做過手術之後他覺得自己幾年都沒有",
+          "avg_logprob": -0.4313,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 17.35,
+          "end": 22.79,
+          "text": "做身體檢查又很健康 他就減掉醫療",
+          "avg_logprob": -0.4313,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 22.79,
+          "end": 28.31,
+          "text": "因為他覺得這些錢每年去買medical",
+          "avg_logprob": -0.5639,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 28.77,
+          "end": 30.23,
+          "text": "就不如拿去投資",
+          "avg_logprob": -0.5639,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 31.45,
+          "end": 34.11,
+          "text": "所以之後他買了危機的",
+          "avg_logprob": -0.5639,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 34.11,
+          "end": 36.59,
+          "text": "但是之後其它消費性的保險",
+          "avg_logprob": -0.5639,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 36.59,
+          "end": 40.63,
+          "text": "他不是很賣",
+          "avg_logprob": -0.5639,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 40.63,
+          "end": 43.29,
+          "text": "所以我跟他review的時候",
+          "avg_logprob": -0.5639,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 43.29,
+          "end": 45.61,
+          "text": "我也有提過這件事",
+          "avg_logprob": -0.5639,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 45.61,
+          "end": 49.07,
+          "text": "提過他 其實醫療缺口也很大",
+          "avg_logprob": -0.5639,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 49.07,
+          "end": 53.47,
+          "text": "而且現在其實政府醫院都很好的",
+          "avg_logprob": -0.4518,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 53.47,
+          "end": 59.79,
+          "text": "但是始終最大的費用就是癌症藥物的洗費",
+          "avg_logprob": -0.4518,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 59.79,
+          "end": 63.31,
+          "text": "就是因為譬如如果心臟病通波仔",
+          "avg_logprob": -0.4518,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 63.31,
+          "end": 65.05,
+          "text": "那你的薄血院都是有限錢",
+          "avg_logprob": -0.4518,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 66.21,
+          "end": 68.61,
+          "text": "你換了腎要吃抗赤積藥",
+          "avg_logprob": -0.4518,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 68.61,
+          "end": 72.53,
+          "text": "都是頭兩年貴之後你都可以吃政府的藥",
+          "avg_logprob": -0.4518,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 73.73,
+          "end": 78.09,
+          "text": "但是唯獨是cancer就是要自費",
+          "avg_logprob": -0.4518,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 78.09,
+          "end": 79.59,
+          "text": "才可以用到好的藥物",
+          "avg_logprob": -0.454,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 79.59,
+          "end": 81.13,
+          "text": "去打開這個話題",
+          "avg_logprob": -0.454,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796712301401_e6ojo",
+      "advisor": "Helen Luih",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 78,
+      "localPath": "assets/case-recordings/03_异议处理/014_Helen-Luih_case_1796712301401_e6ojo_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/014_Helen-Luih_case_1796712301401_e6ojo_during-objection.webm",
+      "language": "zh",
+      "text": "是的 因為其實啟護理這個計劃實在太便宜了還有對於他那些超級喜歡投資和覺得自己投資很厲害的人來說他也有提過 也是消費性的保險 我也跟他說我說其實這個計劃是說以你的年紀幾百元一個月幾千元成年就補你五百萬終生你拿幾千元去投資怎麼都不會變成五百萬所以基本上都可以不需要有這樣的顧慮我說你給了幾千元去投資你怎麼投影那個回報都不會有這個保障那麼大然後就幸好你簽了還有我也有提到她的老公因為她老公有三高的所以其實什麼保險都買不到我就提議他去幫他老公做這件事因為如果不是到時候將來家人有什麼事的話你投資賺了多少錢你都是用來揭替醫藥費的那就順利closing了兩個人了",
+      "segments": [
+        {
+          "start": 0.77,
+          "end": 6.49,
+          "text": "是的 因為其實啟護理這個計劃實在太便宜了",
+          "avg_logprob": -0.3798,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 6.49,
+          "end": 15.51,
+          "text": "還有對於他那些超級喜歡投資和覺得自己投資很厲害的人來說",
+          "avg_logprob": -0.3798,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 16.97,
+          "end": 22.19,
+          "text": "他也有提過 也是消費性的保險 我也跟他說",
+          "avg_logprob": -0.3798,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 22.19,
+          "end": 27.61,
+          "text": "我說其實這個計劃是說以你的年紀幾百元一個月",
+          "avg_logprob": -0.3798,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 27.61,
+          "end": 30.95,
+          "text": "幾千元成年就補你五百萬終生",
+          "avg_logprob": -0.3773,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 30.95,
+          "end": 33.21,
+          "text": "你拿幾千元去投資",
+          "avg_logprob": -0.3773,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 33.21,
+          "end": 34.77,
+          "text": "怎麼都不會變成五百萬",
+          "avg_logprob": -0.3773,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 34.77,
+          "end": 38.59,
+          "text": "所以基本上都可以不需要有這樣的顧慮",
+          "avg_logprob": -0.3773,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 38.59,
+          "end": 42.21,
+          "text": "我說你給了幾千元去投資",
+          "avg_logprob": -0.3773,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 42.21,
+          "end": 47.41,
+          "text": "你怎麼投影那個回報都不會有這個保障那麼大",
+          "avg_logprob": -0.3773,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 47.41,
+          "end": 49.35,
+          "text": "然後就幸好你簽了",
+          "avg_logprob": -0.3773,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 49.35,
+          "end": 52.39,
+          "text": "還有我也有提到她的老公",
+          "avg_logprob": -0.3773,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 52.39,
+          "end": 56.25,
+          "text": "因為她老公有三高的",
+          "avg_logprob": -0.3773,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 56.25,
+          "end": 58.35,
+          "text": "所以其實什麼保險都買不到",
+          "avg_logprob": -0.3421,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 58.35,
+          "end": 62.85,
+          "text": "我就提議他去幫他老公做這件事",
+          "avg_logprob": -0.3421,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 64.33,
+          "end": 65.67,
+          "text": "因為如果不是到時候",
+          "avg_logprob": -0.3421,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 65.67,
+          "end": 68.43,
+          "text": "將來家人有什麼事的話",
+          "avg_logprob": -0.3421,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 68.43,
+          "end": 69.91,
+          "text": "你投資賺了多少錢",
+          "avg_logprob": -0.3421,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 69.91,
+          "end": 73.15,
+          "text": "你都是用來揭替醫藥費的",
+          "avg_logprob": -0.3421,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 73.15,
+          "end": 76.73,
+          "text": "那就順利closing了兩個人了",
+          "avg_logprob": -0.3421,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796373142680_du5n8",
+      "advisor": "lukas",
+      "section": "sign-result",
+      "sectionLabel": "成交結果補充",
+      "recordingNo": 0,
+      "durationSeconds": 0,
+      "localPath": "assets/case-recordings/06_签单结果/015_lukas_case_1796373142680_du5n8_sign-result.webm",
+      "audioUrl": "/assets/case-recordings/06_签单结果/015_lukas_case_1796373142680_du5n8_sign-result.webm",
+      "language": "zh",
+      "text": "",
+      "segments": [],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796372835368_pdm00",
+      "advisor": "lukas",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 10,
+      "localPath": "assets/case-recordings/01_见客前/016_lukas_case_1796372835368_pdm00_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/016_lukas_case_1796372835368_pdm00_before.webm",
+      "language": "zh",
+      "text": "年轻女生自己觉得有需求，就促成她签了单。",
+      "segments": [
+        {
+          "start": 0.4,
+          "end": 8.54,
+          "text": "年輕女生自己覺得自己有需求強迫她簽單了",
+          "avg_logprob": -0.1968,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796372835368_pdm00",
+      "advisor": "lukas",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 13,
+      "localPath": "assets/case-recordings/02_需求挖掘/016_lukas_case_1796372835368_pdm00_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/016_lukas_case_1796372835368_pdm00_during-need.webm",
+      "language": "zh",
+      "text": "如果沒有保險你有病那怎麼辦?客戶都擔心自己。",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 10.46,
+          "text": "如果沒有保險你有病那怎麼辦?客戶都擔心自己。",
+          "avg_logprob": -0.2452,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796372835368_pdm00",
+      "advisor": "lukas",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 7,
+      "localPath": "assets/case-recordings/03_异议处理/016_lukas_case_1796372835368_pdm00_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/016_lukas_case_1796372835368_pdm00_during-objection.webm",
+      "language": "zh",
+      "text": "客戶只是有拖延性沒有意義。",
+      "segments": [
+        {
+          "start": 1.04,
+          "end": 6.22,
+          "text": "客戶只是有拖延性沒有意義。",
+          "avg_logprob": -0.542,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796372407312_tn862",
+      "advisor": "lukas",
+      "section": "sign-result",
+      "sectionLabel": "成交結果補充",
+      "recordingNo": 0,
+      "durationSeconds": 2,
+      "localPath": "assets/case-recordings/06_签单结果/017_lukas_case_1796372407312_tn862_sign-result.webm",
+      "audioUrl": "/assets/case-recordings/06_签单结果/017_lukas_case_1796372407312_tn862_sign-result.webm",
+      "language": "zh",
+      "text": "成功!",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 1.18,
+          "text": "成功!",
+          "avg_logprob": -0.4089,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796113631860_q4cjz",
+      "advisor": "ka ka",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 41,
+      "localPath": "assets/case-recordings/01_见客前/018_ka-ka_case_1796113631860_q4cjz_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/018_ka-ka_case_1796113631860_q4cjz_before.webm",
+      "language": "zh",
+      "text": "客户背景是企业老板，通过朋友介绍。第一次见面在饭桌上，总共见了三次。第一、二次我都没提保 险，但介绍的朋友跟他们说过我是做保险的。第三次我约他去打球。他自己对保险有需求，加上可能我 比较真诚，他也想跟我成交。",
+      "segments": [
+        {
+          "start": 0.0,
+          "end": 23.66,
+          "text": "客戶背景就是他是一個企業的老闆,然後是通過朋友介紹的,然後第一次見面就是在飯桌上,然後總共見了三次,第二次我都沒有提取過保險,但是我的介紹的朋友他有跟他們說我是做保險的,對。",
+          "avg_logprob": -0.2095,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 25.44,
+          "end": 29.52,
+          "text": "然后第三次我就约他去打球",
+          "avg_logprob": -0.1281,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 29.52,
+          "end": 31.78,
+          "text": "然后他真的",
+          "avg_logprob": -0.1281,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 31.78,
+          "end": 34.52,
+          "text": "其实他自己对保险有需求",
+          "avg_logprob": -0.1281,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 34.52,
+          "end": 37.26,
+          "text": "加上可能我比较真诚吧",
+          "avg_logprob": -0.1281,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 37.26,
+          "end": 40.26,
+          "text": "他也想跟我有成交这样子",
+          "avg_logprob": -0.1281,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796113631860_q4cjz",
+      "advisor": "ka ka",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 31,
+      "localPath": "assets/case-recordings/02_需求挖掘/018_ka-ka_case_1796113631860_q4cjz_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/018_ka-ka_case_1796113631860_q4cjz_during-need.webm",
+      "language": "zh",
+      "text": "因為我從他們的聊天之中,我能感覺到就是女生的安全感不是很足,因為她老公是二婚,她是一婚嘛,然後她生了兩個兒子,然後就是她老公有兩個女兒,然後她怕他們一起奮鬥的財產,然後都給,就是給女兒那邊了,所以她想存多一點錢,有安全感吧。OK",
+      "segments": [
+        {
+          "start": 0.3,
+          "end": 29.32,
+          "text": "因為我從他們的聊天之中,我能感覺到就是女生的安全感不是很足,因為她老公是二婚,她是一婚嘛,然後她生了兩個兒子,然後就是她老公有兩個女兒,然後她怕他們一起奮鬥的財產,然後都給,就是給女兒那邊了,所以她想存多一點錢,有安全感吧。",
+          "avg_logprob": -0.124,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 30.3,
+          "end": 30.58,
+          "text": "OK",
+          "avg_logprob": -0.7659,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1796113631860_q4cjz",
+      "advisor": "ka ka",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 44,
+      "localPath": "assets/case-recordings/03_异议处理/018_ka-ka_case_1796113631860_q4cjz_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/018_ka-ka_case_1796113631860_q4cjz_during-objection.webm",
+      "language": "zh",
+      "text": "喝了酒的時候聽到了這一個消息暫時情況下我是假裝不知道的我覺得因為64的在想加單嗎然後我在想找一個合適的時間就是在家那個我都保就是那個",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1796113631860_q4cjz",
+      "advisor": "ka ka",
+      "section": "during-signing",
+      "sectionLabel": "推進及簽單過程",
+      "recordingNo": 3,
+      "durationSeconds": 18,
+      "localPath": "assets/case-recordings/04_签单过程/018_ka-ka_case_1796113631860_q4cjz_during-signing.webm",
+      "audioUrl": "/assets/case-recordings/04_签单过程/018_ka-ka_case_1796113631860_q4cjz_during-signing.webm",
+      "language": "zh",
+      "text": "簽單的過程其實有了覺得我們香港保險的優勢跟他之前站不同的所以他我感覺到他們是更新了我們這個港险",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1796113631860_q4cjz",
+      "advisor": "ka ka",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 4,
+      "durationSeconds": 48,
+      "localPath": "assets/case-recordings/05_签单后跟进/018_ka-ka_case_1796113631860_q4cjz_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/018_ka-ka_case_1796113631860_q4cjz_after.webm",
+      "language": "zh",
+      "text": "他们每次来香港，我都会陪他们一起了解香港、一起玩。她身边的朋友应该有介绍，因为我那朋友蛮喜 欢分享，买完第一次保险就已经马上分享给朋友。虽然暂时还没有朋友方面的收获，但我觉得以后会有 的，毕竟认识还不是很长时间。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796111242909_no2bw",
+      "advisor": "Ronald",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 8,
+      "localPath": "assets/case-recordings/01_见客前/019_Ronald_case_1796111242909_no2bw_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/019_Ronald_case_1796111242909_no2bw_before.webm",
+      "language": "zh",
+      "text": "朋友介绍，主动加我微信，主动和我聊我们公司产品的问题。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796111242909_no2bw",
+      "advisor": "Ronald",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 14,
+      "localPath": "assets/case-recordings/02_需求挖掘/019_Ronald_case_1796111242909_no2bw_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/019_Ronald_case_1796111242909_no2bw_during-need.webm",
+      "language": "zh",
+      "text": "傾咗好耐但係客人其實對保障冇乜概念最後都係睇回報率因為係好鍾意炒股票",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1796111242909_no2bw",
+      "advisor": "Ronald",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 12,
+      "localPath": "assets/case-recordings/03_异议处理/019_Ronald_case_1796111242909_no2bw_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/019_Ronald_case_1796111242909_no2bw_during-objection.webm",
+      "language": "zh",
+      "text": "解決唔到因為啱啱入行都唔係好識點去說服客人客人到最後都係嗰度回報率唔掂對保障冇概念",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1796111242909_no2bw",
+      "advisor": "Ronald",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 3,
+      "durationSeconds": 10,
+      "localPath": "assets/case-recordings/05_签单后跟进/019_Ronald_case_1796111242909_no2bw_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/019_Ronald_case_1796111242909_no2bw_after.webm",
+      "language": "zh",
+      "text": "签不到。我仍继续找他，过年过节都有问候、送小礼物，但客人都没回复。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796110966215_ktra7",
+      "advisor": "Ronald",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 5,
+      "localPath": "assets/case-recordings/01_见客前/020_Ronald_case_1796110966215_ktra7_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/020_Ronald_case_1796110966215_ktra7_before.webm",
+      "language": "zh",
+      "text": "是一位很好的朋友介绍的。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796110966215_ktra7",
+      "advisor": "Ronald",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 6,
+      "localPath": "assets/case-recordings/02_需求挖掘/020_Ronald_case_1796110966215_ktra7_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/020_Ronald_case_1796110966215_ktra7_during-need.webm",
+      "language": "zh",
+      "text": "客人本身有需要所以就搵其他朋友嚟介紹保險經紀",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1796110966215_ktra7",
+      "advisor": "Ronald",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 14,
+      "localPath": "assets/case-recordings/03_异议处理/020_Ronald_case_1796110966215_ktra7_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/020_Ronald_case_1796110966215_ktra7_during-objection.webm",
+      "language": "zh",
+      "text": "因為佢啲錢係國內佢問咗我好多關於點轉錢嚟香港同時我哋嘅公司嘅產品嘅一些問題",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1796110966215_ktra7",
+      "advisor": "Ronald",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 3,
+      "durationSeconds": 12,
+      "localPath": "assets/case-recordings/05_签单后跟进/020_Ronald_case_1796110966215_ktra7_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/020_Ronald_case_1796110966215_ktra7_after.webm",
+      "language": "zh",
+      "text": "因为是好朋友介绍，本以为这张单签得到，但跟进三个月之后，客人联络不上。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796110771297_floc6",
+      "advisor": "Ronald Yick",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 9,
+      "localPath": "assets/case-recordings/01_见客前/021_Ronald-Yick_case_1796110771297_floc6_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/021_Ronald-Yick_case_1796110771297_floc6_before.webm",
+      "language": "zh",
+      "text": "本身是认识很久的朋友，入行之后就主动找他。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1796110771297_floc6",
+      "advisor": "Ronald Yick",
+      "section": "during-signing",
+      "sectionLabel": "推進及簽單過程",
+      "recordingNo": 1,
+      "durationSeconds": 23,
+      "localPath": "assets/case-recordings/04_签单过程/021_Ronald-Yick_case_1796110771297_floc6_during-signing.webm",
+      "audioUrl": "/assets/case-recordings/04_签单过程/021_Ronald-Yick_case_1796110771297_floc6_during-signing.webm",
+      "language": "zh",
+      "text": "本身以為簽單號順利嚟到香港之後發覺原來屋企人喺另外間公司買個保險之後客人有諗咗幾日之後好彩我哋公司嘅產品好之後客人到決定埋我哋嘅公司嘅產品",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1796110771297_floc6",
+      "advisor": "Ronald Yick",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 2,
+      "durationSeconds": 12,
+      "localPath": "assets/case-recordings/05_签单后跟进/021_Ronald-Yick_case_1796110771297_floc6_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/021_Ronald-Yick_case_1796110771297_floc6_after.webm",
+      "language": "zh",
+      "text": "因为客人的钱在内地，之后用了半个月时间帮他把钱转到香港，再帮他交保费。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795590453395_7soj2",
+      "advisor": "Victor Yuen",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 99,
+      "localPath": "assets/case-recordings/01_见客前/022_Victor-Yuen_case_1795590453395_7soj2_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/022_Victor-Yuen_case_1795590453395_7soj2_before.webm",
+      "language": "zh",
+      "text": "这位客人是疫情期间 cold call 回来认识的。他是香港一间中式企业的老板。最初认识他时，他已有许多 保单在 AIA，但 9 个 agent 很少和他接触。这次有机会见到他，和他 review 完所有保单后，他把所有保 单转到我名下跟进。因为他买的保单比较多，很多要买的都买了。当时和他聊，他说想帮公司同事买保 单，最后介绍了全公司同事给我认识。其中两个同事需要买医疗和重疾，我当时已帮他及时处理完。这 个客户到现在一直有跟进。去年我再和他 review 保单时，他帮侄女加多一张储蓄保单；今年他准备再加 单，因为公司出了大额人寿保单计划，而且可以在香港做保单按揭，现在正在处理中。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795590453395_7soj2",
+      "advisor": "Victor Yuen",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 76,
+      "localPath": "assets/case-recordings/02_需求挖掘/022_Victor-Yuen_case_1795590453395_7soj2_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/022_Victor-Yuen_case_1795590453395_7soj2_during-need.webm",
+      "language": "zh",
+      "text": "咁客戶最關心嘅問題就係服務嘅問題啦因為其實佢都有喺其他部欠公司有買個保單嘅咁樣咁所以一日好多agent接觸佢之後咁都可能買完單之後有冇做呀衛生邊啲朋友做咗之後幫佢買完單就冇做咁所以佢都擔心呢一樣嘢嘅咁同埋因為佢始終做生意啦咁有時需要嗰個現金流畀我多咁好多時佢想知道啲保單如果即係需要用錢嘅時候可以點樣去做咁跟住帶佢都擔心一樣嘢因為佢係結咗婚啦但係冇小朋友嘅咁但係因為佢始終屋企嗰個生意呢其實都主要係佢負責嘅咁佢都會將所有嘅資產呢將來睇下點樣分配畀佢啲屋企人呀同埋啲姪女嗰啲咁所以佢就睇下咩方案可以幫到佢可以啲資產可以平均分到畀佢哋",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795576389878_l58fa",
+      "advisor": "Victor Yuen",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 44,
+      "localPath": "assets/case-recordings/01_见客前/023_Victor-Yuen_case_1795576389878_l58fa_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/023_Victor-Yuen_case_1795576389878_l58fa_before.webm",
+      "language": "zh",
+      "text": "（该份问卷只录了 44 秒，内容是整段讲解的收尾部分）人寿生效后，其实已帮他两个小朋友留下一笔挺 不错的资产；因为他们两公婆同时投保，对整个家庭有比较大的保障。他所有资产如果将来税务更重， 我跟他讲：你已准备好这么一大笔资产给小朋友，现有资产就可以随便用，不需要再担心将来能留多少 给小朋友。最后客人决定来香港投保这份保单。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795505110625_ztb1l",
+      "advisor": "Kelley",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 68,
+      "localPath": "assets/case-recordings/01_见客前/024_Kelley_case_1795505110625_ztb1l_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/024_Kelley_case_1795505110625_ztb1l_before.webm",
+      "language": "zh",
+      "text": "这位客人是大学时认识的，之后一直没再联系。但我知道他在香港生活，所以主动接触他。一开始只是 想着叙旧约见面，聊起来发现他保险意识很强，就问他配置了什么保险，发现他储蓄、医疗都做了，但 意外没做。当时我觉得他潜力比较大，就先帮他把缺口补上。",
+      "segments": [
+        {
+          "start": 0.86,
+          "end": 27.22,
+          "text": "這位客人是以前大學時認識的,一直之後都沒有再聯繫,但因為我知道他在香港生活,所以我主動去接觸他,其實一開始都是想著醉舊,若見面,豆豪,但是,",
+          "avg_logprob": -0.3739,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 27.22,
+          "end": 32.1,
+          "text": "在談起床時發現他的保險意識都很強",
+          "avg_logprob": -0.3206,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 32.98,
+          "end": 35.58,
+          "text": "就問他配置了什麼保險",
+          "avg_logprob": -0.3206,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 36.16,
+          "end": 40.62,
+          "text": "發現其實他儲蓄醫療方面都有做",
+          "avg_logprob": -0.3206,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 41.22,
+          "end": 43.4,
+          "text": "但是意外是沒有做的",
+          "avg_logprob": -0.3206,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 43.4,
+          "end": 54.44,
+          "text": "還有當時我覺得他可以先成為我的客人",
+          "avg_logprob": -0.3206,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 58.02,
+          "end": 61.24,
+          "text": "我認為她的潛力都比較大",
+          "avg_logprob": -0.5032,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 62.22,
+          "end": 68.14,
+          "text": "所以就先將她的缺口補上了",
+          "avg_logprob": -0.5032,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795505110625_ztb1l",
+      "advisor": "Kelley",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 47,
+      "localPath": "assets/case-recordings/02_需求挖掘/024_Kelley_case_1795505110625_ztb1l_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/024_Kelley_case_1795505110625_ztb1l_during-need.webm",
+      "language": "zh",
+      "text": "其實這位客戶我最關鍵的是,首先跟她分享了我的近況,她認為我的生活都覺得很好,所以因為有一段時間實在是沒有接觸了,其實我感覺到她對我的信任或者信心一開始是不足的,後來我跟她說了我的生活上的轉變,最關鍵是問了她保險方面有什麼配置,她說完之後,我就意識到她有意外險上的缺口所以就可以幫她所以就可以one time closing",
+      "segments": [
+        {
+          "start": 0.94,
+          "end": 30.54,
+          "text": "其實這位客戶我最關鍵的是,首先跟她分享了我的近況,她認為我的生活都覺得很好,所以因為有一段時間實在是沒有接觸了,其實我感覺到她對我的信任或者信心一開始是不足的,後來我跟她說了我的生活上的轉變,最關鍵是問了她保險方面有什麼配置,",
+          "avg_logprob": -0.2298,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 30.94,
+          "end": 37.86,
+          "text": "她說完之後,我就意識到她有意外險上的缺口",
+          "avg_logprob": -0.5257,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 38.6,
+          "end": 40.5,
+          "text": "所以就可以幫她",
+          "avg_logprob": -0.5257,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 42.71,
+          "end": 45.19,
+          "text": "所以就可以one time closing",
+          "avg_logprob": -0.5257,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1795505110625_ztb1l",
+      "advisor": "Kelley",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 45,
+      "localPath": "assets/case-recordings/03_异议处理/024_Kelley_case_1795505110625_ztb1l_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/024_Kelley_case_1795505110625_ztb1l_during-objection.webm",
+      "language": "zh",
+      "text": "其實他主要的顧慮就是擔心我會不會做一下就離開。但當我說出我為什麼要入行和選擇AIA的時候,他都被我打動了。和他本身自己都有賣AIA的產品所以他對這間公司都是比較有信心的我對著他就比較真誠的態度我覺得真誠是最重要的一步",
+      "segments": [
+        {
+          "start": 1.78,
+          "end": 10.04,
+          "text": "其實他主要的顧慮就是擔心我會不會做一下就離開。",
+          "avg_logprob": -0.254,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 11.4,
+          "end": 21.8,
+          "text": "但當我說出我為什麼要入行和選擇AIA的時候,他都被我打動了。",
+          "avg_logprob": -0.254,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 22.84,
+          "end": 28.3,
+          "text": "和他本身自己都有賣AIA的產品",
+          "avg_logprob": -0.2672,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 28.3,
+          "end": 32.28,
+          "text": "所以他對這間公司都是比較有信心的",
+          "avg_logprob": -0.2672,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 32.28,
+          "end": 36.38,
+          "text": "我對著他就比較真誠的態度",
+          "avg_logprob": -0.2672,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 37.84,
+          "end": 42.2,
+          "text": "我覺得真誠是最重要的一步",
+          "avg_logprob": -0.2672,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1795505110625_ztb1l",
+      "advisor": "Kelley",
+      "section": "during-signing",
+      "sectionLabel": "推進及簽單過程",
+      "recordingNo": 3,
+      "durationSeconds": 18,
+      "localPath": "assets/case-recordings/04_签单过程/024_Kelley_case_1795505110625_ztb1l_during-signing.webm",
+      "audioUrl": "/assets/case-recordings/04_签单过程/024_Kelley_case_1795505110625_ztb1l_during-signing.webm",
+      "language": "zh",
+      "text": "本身見面的時候是沒有想過會成交,但我認為她已經提及保險禍,她已經跟我說她有缺口,所以是即場簽單。",
+      "segments": [
+        {
+          "start": 1.14,
+          "end": 16.56,
+          "text": "本身見面的時候是沒有想過會成交,但我認為她已經提及保險禍,她已經跟我說她有缺口,所以是即場簽單。",
+          "avg_logprob": -0.2336,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1795505110625_ztb1l",
+      "advisor": "Kelley",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 4,
+      "durationSeconds": 30,
+      "localPath": "assets/case-recordings/05_签单后跟进/024_Kelley_case_1795505110625_ztb1l_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/024_Kelley_case_1795505110625_ztb1l_after.webm",
+      "language": "zh",
+      "text": "保单签发后约过再见面和讲解，他之后有什么疑问我都很及时解答。虽然暂时没有转介绍，但我相信他 之后会在业绩方面加码。",
+      "segments": [
+        {
+          "start": 2.06,
+          "end": 12.7,
+          "text": "保單簽法後,都有約過再見面和講解。",
+          "avg_logprob": -0.3462,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 14.82,
+          "end": 20.42,
+          "text": "她之後有什麼疑問,我還是很急時去解答的。",
+          "avg_logprob": -0.3462,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 20.74,
+          "end": 27.76,
+          "text": "雖然暫時沒有轉介紹,但我相信她之後會在危疾方面會加暴。",
+          "avg_logprob": -0.3462,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795504672621_6bmhg",
+      "advisor": "Kelley",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 62,
+      "localPath": "assets/case-recordings/01_见客前/025_Kelley_case_1795504672621_6bmhg_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/025_Kelley_case_1795504672621_6bmhg_before.webm",
+      "language": "zh",
+      "text": "这位客人是旧客户，我朋友的弟弟。多年前他父亲在香港友邦已替他投保一份储蓄险，所以有保险意 识，但健康保障方面之前没有。所以第一次来投保时，就已经完善了自己的健康保障。今年有新生命诞 生——他结婚并生小孩，这是一个转折点。他生完小孩后我联系他，叫他为小孩做好保障。",
+      "segments": [
+        {
+          "start": 1.26,
+          "end": 33.7,
+          "text": "這位客人是舊客戶,他是我朋友的弟弟,因為多年前,他父親在香港友邦,已經跟他投保了一份儲蓄險,所以他們是有保險意識的,但是在健康保障方面,之前是沒有的,所以在第一次上年來投保的時候,",
+          "avg_logprob": -0.2845,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 33.7,
+          "end": 38.52,
+          "text": "就已經完善了自己的健康保障",
+          "avg_logprob": -0.3181,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 40.98,
+          "end": 45.94,
+          "text": "今年有新的生命誕生",
+          "avg_logprob": -0.3181,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 45.94,
+          "end": 48.42,
+          "text": "因為她結婚和生小朋友",
+          "avg_logprob": -0.3181,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 48.42,
+          "end": 50.12,
+          "text": "這是一個轉接點",
+          "avg_logprob": -0.3181,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 50.12,
+          "end": 52.18,
+          "text": "她生完小朋友之後",
+          "avg_logprob": -0.3181,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 52.18,
+          "end": 54.14,
+          "text": "我就和她取得聯繫",
+          "avg_logprob": -0.3181,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 55.72,
+          "end": 59.88,
+          "text": "叫她為小朋友投號保障",
+          "avg_logprob": -0.3181,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795504672621_6bmhg",
+      "advisor": "Kelley",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 38,
+      "localPath": "assets/case-recordings/02_需求挖掘/025_Kelley_case_1795504672621_6bmhg_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/025_Kelley_case_1795504672621_6bmhg_during-need.webm",
+      "language": "zh",
+      "text": "其實在她自己過來,為自己健康保障方面投保的時候,我已經埋下了種子,跟她說將來她小朋友出生的時候,應該需要馬上配置一些什麼保障,所以客人都很清晰,小朋友出生之後,她下一個動作就是要來香港,幫她去投保一些健康保障。風險保障的產品要跟他儲一筆教育金",
+      "segments": [
+        {
+          "start": 1.52,
+          "end": 31.5,
+          "text": "其實在她自己過來,為自己健康保障方面投保的時候,我已經埋下了種子,跟她說將來她小朋友出生的時候,應該需要馬上配置一些什麼保障,所以客人都很清晰,小朋友出生之後,她下一個動作就是要來香港,幫她去投保一些健康保障。",
+          "avg_logprob": -0.2225,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 31.52,
+          "end": 33.0,
+          "text": "風險保障的產品",
+          "avg_logprob": -0.6073,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 33.56,
+          "end": 36.04,
+          "text": "要跟他儲一筆教育金",
+          "avg_logprob": -0.6073,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1795504672621_6bmhg",
+      "advisor": "Kelley",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 7,
+      "localPath": "assets/case-recordings/03_异议处理/025_Kelley_case_1795504672621_6bmhg_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/025_Kelley_case_1795504672621_6bmhg_during-objection.webm",
+      "language": "zh",
+      "text": "猛顧慮啊。",
+      "segments": [
+        {
+          "start": 3.34,
+          "end": 4.48,
+          "text": "猛顧慮啊。",
+          "avg_logprob": -0.8467,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1795504672621_6bmhg",
+      "advisor": "Kelley",
+      "section": "during-signing",
+      "sectionLabel": "推進及簽單過程",
+      "recordingNo": 3,
+      "durationSeconds": 42,
+      "localPath": "assets/case-recordings/04_签单过程/025_Kelley_case_1795504672621_6bmhg_during-signing.webm",
+      "audioUrl": "/assets/case-recordings/04_签单过程/025_Kelley_case_1795504672621_6bmhg_during-signing.webm",
+      "language": "zh",
+      "text": "客人直接詢問他小朋友合適的產品是什麼?有沒有更新或者有沒有新產品?我直接跟他說其實是可以跟他當時投保的產品一樣的,他都很順利去決定。以及它回去用了一個星期的時間就可以給我一個預算那整個簽單的過程都比較順利",
+      "segments": [
+        {
+          "start": 0.62,
+          "end": 13.32,
+          "text": "客人直接詢問他小朋友合適的產品是什麼?有沒有更新或者有沒有新產品?",
+          "avg_logprob": -0.3083,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 13.62,
+          "end": 22.12,
+          "text": "我直接跟他說其實是可以跟他當時投保的產品一樣的,他都很順利去決定。",
+          "avg_logprob": -0.3083,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 24.34,
+          "end": 30.3,
+          "text": "以及它回去用了一個星期的時間",
+          "avg_logprob": -0.4281,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 31.56,
+          "end": 33.3,
+          "text": "就可以給我一個預算",
+          "avg_logprob": -0.4281,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 35.4,
+          "end": 39.76,
+          "text": "那整個簽單的過程都比較順利",
+          "avg_logprob": -0.4281,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1795504672621_6bmhg",
+      "advisor": "Kelley",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 4,
+      "durationSeconds": 46,
+      "localPath": "assets/case-recordings/05_签单后跟进/025_Kelley_case_1795504672621_6bmhg_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/025_Kelley_case_1795504672621_6bmhg_after.webm",
+      "language": "zh",
+      "text": "签单时有提前告知签单流程，因为客人一次过来要签六张保单。提前告知流程很重要，让他对时间有概 念。因为行程安排得比较好，他回去后跟身边朋友讲这次签单体验很好，之后的转介绍都给我这边。",
+      "segments": [
+        {
+          "start": 1.1,
+          "end": 26.56,
+          "text": "簽單的時候,因為有提前告知我們簽單的流程是怎樣,因為客人他一次過來都要簽六個保單,提前告知客人的交付簽單流程是很重要的,因為等他有一個對時間的概念。",
+          "avg_logprob": -0.2459,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 27.9,
+          "end": 32.52,
+          "text": "然後因為簽單的行程安排得比較好",
+          "avg_logprob": -0.4093,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 33.16,
+          "end": 40.6,
+          "text": "他回到很多跟身邊的朋友說他今次簽單的體驗感是很好的",
+          "avg_logprob": -0.4093,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 41.76,
+          "end": 45.3,
+          "text": "之後有口續的轉介紹也會給我這邊",
+          "avg_logprob": -0.4093,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795504308069_jqlb9",
+      "advisor": "Kelley",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 58,
+      "localPath": "assets/case-recordings/01_见客前/026_Kelley_case_1795504308069_jqlb9_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/026_Kelley_case_1795504308069_jqlb9_before.webm",
+      "language": "zh",
+      "text": "这位客户是帮小朋友了解重疾险的，他是我以前旧公司的同事。他在内地想投保重疾，但内地公司要求 他复查相关项目。他觉得小朋友做这些体检测试很麻烦，而且一岁小朋友要接受眼科检查，他觉得是折 磨，所以在内地没买到重疾。我了解后跟他讲：香港这边未必需要复查就可以买到重疾险，于是打开话 题并约到见面。",
+      "segments": [
+        {
+          "start": 0.27,
+          "end": 24.23,
+          "text": "這位客戶是幫小朋友了解銀質的,她是我以前舊公司的同事,因為她在國內想投保重質,但是國內的公司要求她要複雜相關項目。",
+          "avg_logprob": -0.2463,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 25.17,
+          "end": 31.73,
+          "text": "他覺得小朋友去做這些項目的體檢很麻煩",
+          "avg_logprob": -0.2533,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 31.73,
+          "end": 36.93,
+          "text": "還有一歲小朋友要接受一個眼科的檢查",
+          "avg_logprob": -0.2533,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 36.93,
+          "end": 38.25,
+          "text": "他覺得是很折磨",
+          "avg_logprob": -0.2533,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 38.25,
+          "end": 43.21,
+          "text": "所以他是在國內未買到重疾",
+          "avg_logprob": -0.2533,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 44.69,
+          "end": 46.75,
+          "text": "我了解了這件事",
+          "avg_logprob": -0.2533,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 47.41,
+          "end": 51.13,
+          "text": "我就跟他说香港里面未必需要复查",
+          "avg_logprob": -0.2634,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 51.13,
+          "end": 53.85,
+          "text": "才可以买到重疾险",
+          "avg_logprob": -0.2634,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 53.85,
+          "end": 57.27,
+          "text": "所以就打开了这个话题和约到见面",
+          "avg_logprob": -0.2634,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795504308069_jqlb9",
+      "advisor": "Kelley",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 41,
+      "localPath": "assets/case-recordings/02_需求挖掘/026_Kelley_case_1795504308069_jqlb9_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/026_Kelley_case_1795504308069_jqlb9_during-need.webm",
+      "language": "zh",
+      "text": "其實,我就說了一些香港重疾自大的優勢,例如多次賠負和有額外保肺的選擇和賠負疾病定義和國內的不同,那客人就認為香港這邊的重疾險可以去了解一下。因為他在國內是無法投保重疾險的所以香港是會是一個途徑他們是想幫小朋友了解的",
+      "segments": [
+        {
+          "start": 2.16,
+          "end": 30.4,
+          "text": "其實,我就說了一些香港重疾自大的優勢,例如多次賠負和有額外保肺的選擇和賠負疾病定義和國內的不同,那客人就認為香港這邊的重疾險可以去了解一下。",
+          "avg_logprob": -0.2595,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 31.48,
+          "end": 35.68,
+          "text": "因為他在國內是無法投保重疾險的",
+          "avg_logprob": -0.4378,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 35.68,
+          "end": 41.04,
+          "text": "所以香港是會是一個途徑他們是想幫小朋友了解的",
+          "avg_logprob": -0.4378,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1795504308069_jqlb9",
+      "advisor": "Kelley",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 38,
+      "localPath": "assets/case-recordings/03_异议处理/026_Kelley_case_1795504308069_jqlb9_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/026_Kelley_case_1795504308069_jqlb9_during-objection.webm",
+      "language": "zh",
+      "text": "其實他們主要的顧慮就是擔心難賠負。我也問了我們團隊比較資深的經理去拿一些案例,展示了這些案例給他們看。還有關於一些在疫情期間都可以賠負重疾的一些案例給他們參考。還有我都將一些比較常發的重值的定義和內地對比了一下他就認為香港這邊的產品都是比較有信心的",
+      "segments": [
+        {
+          "start": 0.27,
+          "end": 7.29,
+          "text": "其實他們主要的顧慮就是擔心難賠負。",
+          "avg_logprob": -0.3125,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 9.15,
+          "end": 17.17,
+          "text": "我也問了我們團隊比較資深的經理去拿一些案例,展示了這些案例給他們看。",
+          "avg_logprob": -0.3125,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 17.87,
+          "end": 24.47,
+          "text": "還有關於一些在疫情期間都可以賠負重疾的一些案例給他們參考。",
+          "avg_logprob": -0.3125,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 25.37,
+          "end": 30.09,
+          "text": "還有我都將一些比較常發的重值的定義",
+          "avg_logprob": -0.353,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 30.09,
+          "end": 31.57,
+          "text": "和內地對比了一下",
+          "avg_logprob": -0.353,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 31.57,
+          "end": 35.87,
+          "text": "他就認為香港這邊的產品",
+          "avg_logprob": -0.353,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 35.87,
+          "end": 37.53,
+          "text": "都是比較有信心的",
+          "avg_logprob": -0.353,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1795504308069_jqlb9",
+      "advisor": "Kelley",
+      "section": "during-signing",
+      "sectionLabel": "推進及簽單過程",
+      "recordingNo": 3,
+      "durationSeconds": 111,
+      "localPath": "assets/case-recordings/04_签单过程/026_Kelley_case_1795504308069_jqlb9_during-signing.webm",
+      "audioUrl": "/assets/case-recordings/04_签单过程/026_Kelley_case_1795504308069_jqlb9_during-signing.webm",
+      "language": "zh",
+      "text": "客人其實做決定有一個難點就是,其實他國內的agent 跟他來說關係是非常好的,包括他在我這邊了解完之後,他都會去問國內的agent 他這個保險是怎樣。所以這個簽單的過程是比較50-50的,因為他實在是太信任國內的agent了。其实当时客人有两个健康情况一个是眼部的健康情况还有一个是心脏的健康情况如果他想投保国内的健康情况的话他那边是要他做了两个复查的但是在香港我就跟他说先尝试投保如果后期香港这边再要求提供任何的健康申告或者健康補充的话再算所以我这边是比较开放式的对他来说没有那么多限制所以他回去考虑之后他是决定来签单但途中合保的时候公司对他眼部来说是不需要他检查但是对心臟来说都需要他去做相关的检查但所幸的就是客人对心脏的复杂不是太抗拒但对眼部的就比较抗拒得出来的核保结论就是小朋友都是一切可以正常投保所以客人最后交钱的时候都比较顺利",
+      "segments": [
+        {
+          "start": 4.09,
+          "end": 17.73,
+          "text": "客人其實做決定有一個難點就是,其實他國內的agent 跟他來說關係是非常好的,包括他在我這邊了解完之後,他都會去問國內的agent 他這個保險是怎樣。",
+          "avg_logprob": -0.3124,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 18.77,
+          "end": 29.45,
+          "text": "所以這個簽單的過程是比較50-50的,因為他實在是太信任國內的agent了。",
+          "avg_logprob": -0.3124,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 29.45,
+          "end": 33.53,
+          "text": "其实当时客人有两个健康情况",
+          "avg_logprob": -0.2278,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 33.53,
+          "end": 37.89,
+          "text": "一个是眼部的健康情况",
+          "avg_logprob": -0.2278,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 37.89,
+          "end": 41.03,
+          "text": "还有一个是心脏的健康情况",
+          "avg_logprob": -0.2278,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 43.07,
+          "end": 46.55,
+          "text": "如果他想投保国内的健康情况的话",
+          "avg_logprob": -0.2278,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 47.09,
+          "end": 49.97,
+          "text": "他那边是要他做了两个复查的",
+          "avg_logprob": -0.2278,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 49.97,
+          "end": 53.31,
+          "text": "但是在香港我就跟他说",
+          "avg_logprob": -0.2278,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 53.31,
+          "end": 54.91,
+          "text": "先尝试投保",
+          "avg_logprob": -0.2278,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 54.91,
+          "end": 58.89,
+          "text": "如果后期香港这边再要求提供",
+          "avg_logprob": -0.2278,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 59.71,
+          "end": 64.19,
+          "text": "任何的健康申告或者健康補充的话再算",
+          "avg_logprob": -0.215,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 64.19,
+          "end": 67.07,
+          "text": "所以我这边是比较开放式的",
+          "avg_logprob": -0.215,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 67.07,
+          "end": 69.39,
+          "text": "对他来说没有那么多限制",
+          "avg_logprob": -0.215,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 69.39,
+          "end": 71.57,
+          "text": "所以他回去考虑之后",
+          "avg_logprob": -0.215,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 71.57,
+          "end": 73.57,
+          "text": "他是决定来签单",
+          "avg_logprob": -0.215,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 73.57,
+          "end": 75.97,
+          "text": "但途中合保的时候",
+          "avg_logprob": -0.215,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 76.95,
+          "end": 80.07,
+          "text": "公司对他眼部来说",
+          "avg_logprob": -0.215,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 80.07,
+          "end": 81.79,
+          "text": "是不需要他检查",
+          "avg_logprob": -0.215,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 81.79,
+          "end": 83.59,
+          "text": "但是对心臟来说",
+          "avg_logprob": -0.215,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 83.59,
+          "end": 85.81,
+          "text": "都需要他去做相关的检查",
+          "avg_logprob": -0.215,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 85.81,
+          "end": 89.91,
+          "text": "但所幸的就是客人对心脏的复杂",
+          "avg_logprob": -0.1812,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 89.91,
+          "end": 92.05,
+          "text": "不是太抗拒",
+          "avg_logprob": -0.1812,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 92.05,
+          "end": 94.25,
+          "text": "但对眼部的就比较抗拒",
+          "avg_logprob": -0.1812,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 95.35,
+          "end": 97.51,
+          "text": "得出来的核保结论就是",
+          "avg_logprob": -0.1812,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 97.51,
+          "end": 103.45,
+          "text": "小朋友都是一切可以正常投保",
+          "avg_logprob": -0.1812,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 105.29,
+          "end": 110.05,
+          "text": "所以客人最后交钱的时候都比较顺利",
+          "avg_logprob": -0.1812,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1795504308069_jqlb9",
+      "advisor": "Kelley",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 4,
+      "durationSeconds": 42,
+      "localPath": "assets/case-recordings/05_签单后跟进/026_Kelley_case_1795504308069_jqlb9_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/026_Kelley_case_1795504308069_jqlb9_after.webm",
+      "language": "zh",
+      "text": "这位客户比较信任保险、也比较懂保险，所以讲解要比较专业——特别是他身边都有一个保险经纪在跟 进，该做的保单讲解还是要做。这个动作换来的是：她今年生了第二胎，准备继续来香港为第二个小朋 友投保。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795503678721_xncu7",
+      "advisor": "Kelley",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 56,
+      "localPath": "assets/case-recordings/01_见客前/027_Kelley_case_1795503678721_xncu7_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/027_Kelley_case_1795503678721_xncu7_before.webm",
+      "language": "zh",
+      "text": "这位客人是新香港人，他和太太都是 2024 年来香港。他通过我表姐夫认识——表姐夫不是我的客人，但 一直保持良好关系，也会在朋友圈多发自己的案例。这位客人是表姐夫的租户，比较相信表姐夫，所以 推荐时也比较信任。一开始给了联系方式，我就直接约见面。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795503678721_xncu7",
+      "advisor": "Kelley",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 50,
+      "localPath": "assets/case-recordings/02_需求挖掘/027_Kelley_case_1795503678721_xncu7_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/027_Kelley_case_1795503678721_xncu7_during-need.webm",
+      "language": "zh",
+      "text": "其實呢個客人佢點解會問我表姐夫推薦合適的保險agent係因為佢認為香港嘅保險水狠心想搵一個靠得住嘅人去了解咁第一次見面嘅時候我係冇講過任何嘅產品係需要係了解佢哋嘅需求所以成個過程嚟講嘅話客人喺我呢邊嘅信心都比較足雖然我知道佢哋會同步對比其他產品同埋公司但當我講出點解我會選擇aia同埋點解我會加入保險的時候明顯感覺佢對我呢邊嘅信心會比較強",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795503678721_xncu7",
+      "advisor": "Kelley",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 91,
+      "localPath": "assets/case-recordings/03_异议处理/027_Kelley_case_1795503678721_xncu7_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/027_Kelley_case_1795503678721_xncu7_during-objection.webm",
+      "language": "zh",
+      "text": "其實呢位客人主要嘅顧慮就係賠付因為佢認為香港保險水比較深然之後他的身體也比較多少毛病他會認為一般嘅健康險可能會拒絕所以佢一直都沒有了解同埋佢認為佢公司有團體醫療所以佢嘅節奏會比較慢咁但係我同佢拆解咗其實對於新香港人嚟講喺我同佢講解咗成個香港嘅醫療嘅環境啦同埋一啲醫療嘅費用啦令佢覺得喺香港生活嘅話冇一份好好嘅醫療險嘅話呢係比較危險嘅同步我都同佢分析咗佢公司嘅團體醫療大概係點樣嘅情況所以佢會覺得我比較中肯另外佢個太太係沒有工作的所以我也同佢分析咗如果係冇工作有冇團體要嘅情況下喺香港如果買一發生意外或者係其他情況住院嘅話對於佢哋嚟講嘅負擔係點樣",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795503678721_xncu7",
+      "advisor": "Kelley",
+      "section": "during-signing",
+      "sectionLabel": "推進及簽單過程",
+      "recordingNo": 3,
+      "durationSeconds": 100,
+      "localPath": "assets/case-recordings/04_签单过程/027_Kelley_case_1795503678721_xncu7_during-signing.webm",
+      "audioUrl": "/assets/case-recordings/04_签单过程/027_Kelley_case_1795503678721_xncu7_during-signing.webm",
+      "language": "zh",
+      "text": "其實呢個簽單過程係比較多波折嘅因為客人的學友比較多健康嘅問題所以原本傾好嘅係投保爱伴行2而同埋醫療但因為客人太多健康問題導致到投保花嘅時間比較長本身一個case可能要一個鐘或者兩個鐘嘅頭部時間佢一個case已經用咗四個鐘嘅時間去去解答同埋一開始客人認為自己沒有太多健康嘅問題但係當佢攞出健康體檢報告時候其實係好多小問題所以當其時遞投保申請書嘅時候花嘅時間係真係比較多同埋如果係再嚟一次嘅話可能我係會先落訂單同埋問曬佢攞所有嘅健康報告先做投保申請再去搵佢到時候有補充或再修改唔係嘅話就係個時間太耐嘅話客人嘅感受係冇咁好嘅同埋呢佢雖然呢個case客人量解因為佢都知道自己有咗好多健康申報嘅情況係後尾先話畀我聽但係喺呢啲case嘅情況下一定要問齊客人攞所有嘅有醫療紀錄嘅健康報告",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795503678721_xncu7",
+      "advisor": "Kelley",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 4,
+      "durationSeconds": 44,
+      "localPath": "assets/case-recordings/05_签单后跟进/027_Kelley_case_1795503678721_xncu7_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/027_Kelley_case_1795503678721_xncu7_after.webm",
+      "language": "zh",
+      "text": "保单签发后，我约客人重新讲解保单。他是 Vitality 客户，我讲解了怎么用。也做了后续服务回访，问他 觉得我们这边感觉怎样，他感觉很好，表示身边有人需要会转介绍给我；他太太暂时没工作，他表示后 期想了解保险会找我。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795503078829_drcp7",
+      "advisor": "Kelley",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 25,
+      "localPath": "assets/case-recordings/01_见客前/028_Kelley_case_1795503078829_drcp7_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/028_Kelley_case_1795503078829_drcp7_before.webm",
+      "language": "zh",
+      "text": "这位客人是我爸爸的生意合作伙伴。我在朋友圈更新公司账户、公司银行账户的内容，他对这些东西感 兴趣，主动联系我，之后就打开了保险这个话题。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795503078829_drcp7",
+      "advisor": "Kelley",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 1,
+      "durationSeconds": 15,
+      "localPath": "assets/case-recordings/03_异议处理/028_Kelley_case_1795503078829_drcp7_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/028_Kelley_case_1795503078829_drcp7_during-objection.webm",
+      "language": "zh",
+      "text": "豬腳過來都係幾時會本同埋產品嘅性質同埋是否中途可以提取然之後如果中途提取個結果會係點樣",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795503078829_drcp7",
+      "advisor": "Kelley",
+      "section": "during-signing",
+      "sectionLabel": "推進及簽單過程",
+      "recordingNo": 2,
+      "durationSeconds": 11,
+      "localPath": "assets/case-recordings/04_签单过程/028_Kelley_case_1795503078829_drcp7_during-signing.webm",
+      "audioUrl": "/assets/case-recordings/04_签单过程/028_Kelley_case_1795503078829_drcp7_during-signing.webm",
+      "language": "zh",
+      "text": "簽單嘅過程都好順利逗號基本上第一次見面fact finding第二次就係方案情現第三次就係簽單",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795503078829_drcp7",
+      "advisor": "Kelley",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 3,
+      "durationSeconds": 50,
+      "localPath": "assets/case-recordings/05_签单后跟进/028_Kelley_case_1795503078829_drcp7_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/028_Kelley_case_1795503078829_drcp7_after.webm",
+      "language": "zh",
+      "text": "保单签发后约时间做保单讲解，和他回顾这份产品。之后他有其他公司账户上的需求，我都一一帮他解 决；银行账户出现任何问题都会先联系我，因为他比较信任我。他也答应帮我转介绍。在他签单的同 时，推动了另外三位生意合作伙伴在我这边成交。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795502828935_r2psn",
+      "advisor": "Kelley",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 37,
+      "localPath": "assets/case-recordings/01_见客前/029_Kelley_case_1795502828935_r2psn_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/029_Kelley_case_1795502828935_r2psn_before.webm",
+      "language": "zh",
+      "text": "这位客户是我的第一个客户。这个案例可以分享的是「第一个客户怎么做」。他是我读书多年认识的朋 友。最重要的是宣传：做了保险之后，第一件事一定要告诉身边的人，跟他们讲为什么我入这一行、为 什么选 AIA，这样就成功打开了话题，并且约到见面。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795502828935_r2psn",
+      "advisor": "Kelley",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 38,
+      "localPath": "assets/case-recordings/02_需求挖掘/029_Kelley_case_1795502828935_r2psn_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/029_Kelley_case_1795502828935_r2psn_during-need.webm",
+      "language": "zh",
+      "text": "因為當其時呢個客人佢係30歲出頭咁呢啱啱開始有財富嘅累積同埋佢都有累積咗兩三年咁其實佢都會考慮到提前退休呢個問題咁我就同佢做咗個退休嘅規劃啦同埋畀佢即係睇到佢未來想要嘅一啲生活係點樣樣嘅咁當其時就開場白就直接講係退休規劃啦咁直接就冷到去儲蓄喇",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795502828935_r2psn",
+      "advisor": "Kelley",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 32,
+      "localPath": "assets/case-recordings/03_异议处理/029_Kelley_case_1795502828935_r2psn_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/029_Kelley_case_1795502828935_r2psn_during-objection.webm",
+      "language": "zh",
+      "text": "",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795502828935_r2psn",
+      "advisor": "Kelley",
+      "section": "during-signing",
+      "sectionLabel": "推進及簽單過程",
+      "recordingNo": 3,
+      "durationSeconds": 27,
+      "localPath": "assets/case-recordings/04_签单过程/029_Kelley_case_1795502828935_r2psn_during-signing.webm",
+      "audioUrl": "/assets/case-recordings/04_签单过程/029_Kelley_case_1795502828935_r2psn_during-signing.webm",
+      "language": "zh",
+      "text": "咁其實基本上呢個個案係比較成功你因為就第一次見面就fix返定咗同埋同個客人對稱咗訊息啦然之後方案第二部就方案呈現啦咁當時就出咗對應嘅兩至三個預算嘅方案咁客人都根據自己預算去決定然之後就簽單咁簽單過程都冇問題",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795502828935_r2psn",
+      "advisor": "Kelley",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 4,
+      "durationSeconds": 39,
+      "localPath": "assets/case-recordings/05_签单后跟进/029_Kelley_case_1795502828935_r2psn_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/029_Kelley_case_1795502828935_r2psn_after.webm",
+      "language": "zh",
+      "text": "保单缮制后，我讲解保单是怎样的，也讲将来如果要提取的流程和大概金额。也有问他身边有没有资源 可以转介绍。他变成了我身边的 COI——身边有人需要配置香港保险，他都会转介绍给我。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795159638952_nhwdu",
+      "advisor": "Helen Lui",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 28,
+      "localPath": "assets/case-recordings/01_见客前/034_Helen-Lui_case_1795159638952_nhwdu_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/034_Helen-Lui_case_1795159638952_nhwdu_before.webm",
+      "language": "zh",
+      "text": "这位客户是我现有客户介绍的。当年她介绍过来时，因为她有三个小朋友，就帮她三个小朋友分别买了 我们的储蓄加保险，另外也帮她大女儿买了重大疾病保险。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795159638952_nhwdu",
+      "advisor": "Helen Lui",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 83,
+      "localPath": "assets/case-recordings/02_需求挖掘/034_Helen-Lui_case_1795159638952_nhwdu_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/034_Helen-Lui_case_1795159638952_nhwdu_during-need.webm",
+      "language": "zh",
+      "text": "咁今次同佢review嘅時候呢咁正常呢都係我做咗佢excel表畀佢啦咁就剔曬佢而家有啲乜嘢嘅保障咁但我會將嗰個我哋所有嘅有嘅保障例如住院呀意外呀重疾呀人壽呀儲蓄呀嗰啲呢我全部呢分開寫曬喺個excel都到嘅咁如果係有嗰啲保障呢我先take或者寫少少內容我去如果佢冇嗰啲呢咁我就會留空佢又或者填啲識落去咁樣嘅咁呢個係一睇嘅時候呢就會好清晰咁睇到自己冇乜嘢保障咁所以呢當我做個表嘅時候喇我一路同佢講呢我就同佢睇啦其實你兩個細嘅小朋友呢係仲未有危疾嘅咁咁危疾嘅作用係乜嘢呢咁其實佢而家有個醫療咁就放嚟負責佢個醫療費用啦咁但係就保障呢就其實好似愛嚟保障佢嘅生活費用啦即係你而家又幫佢做儲蓄但係將來如果買一第時自己出嚟做嘢呀有啲咩",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795159638952_nhwdu",
+      "advisor": "Helen Lui",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 97,
+      "localPath": "assets/case-recordings/03_异议处理/034_Helen-Lui_case_1795159638952_nhwdu_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/034_Helen-Lui_case_1795159638952_nhwdu_during-objection.webm",
+      "language": "zh",
+      "text": "咁因為呢佢自己喺本身呢佢自己喺大陸呢都有好多大陸agent呢馬住佢嘅就send去大陸嗰啲保單嘢咁佢都有話想睇一睇國內嗰啲危疾保障囉咁跟住係我好呀冇問題呀我話可以叫佢畀啲資料我幫佢做下畀間我咁同埋我就攞返出嚟講我咁點解你當年唔係醫療你會嚟香港咪你唔喺國內買呢咁樣咁問下佢嘅諗法囉咁佢又解釋畀我哋聽當然就係嗰啲信唔過呀又話佢國內嘅醫療可能冇報得咁好呀啲仔又可能去外國讀書呀都係嗰啲嘅原因咁就拉返佢去諗返點解當初要嚟香港買嗰個危疾囉咁跟住然之後再幫佢睇返去大陸嗰啲plan囉咁其實國內嘅藝術同香港呢係冇得畀嘅因為大陸啲危疾呢佢好多時都係呢供錢囉跟住呢第時係可以攞返嗰個供錢嘅本金咁但係呢嗰個保額呢就升值得好少啦亦都唔會現金價值嗰度呢係冇得升值嘅咁所以呢一畀之後呢咁我哋有多重保呀又配好多次呀咁冇呀又升值呀感覺嘅我哋都係贏佢嘅咁就咁就好簡單個客就知自然你返我哋嘅優點出嚟咁個客就知自然然就會揀返香港嘅危疾㗎喇",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795159055063_zd0uh",
+      "advisor": "Helen Lui",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 18,
+      "localPath": "assets/case-recordings/01_见客前/036_Helen-Lui_case_1795159055063_zd0uh_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/036_Helen-Lui_case_1795159055063_zd0uh_before.webm",
+      "language": "zh",
+      "text": "这位客户是我第一个内地客户。一位香港朋友介绍他一个在内地做生意工作的朋友给我，那位朋友再把 这个客户介绍给我。",
+      "segments": [
+        {
+          "start": 1.16,
+          "end": 5.42,
+          "text": "這個客人是我第一個國內客人來的",
+          "avg_logprob": -0.2148,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 5.42,
+          "end": 12.34,
+          "text": "是一個香港的朋友介紹他一個在大陸做生意的朋友給我認識",
+          "avg_logprob": -0.2148,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 12.34,
+          "end": 15.44,
+          "text": "大陸做生意的朋友介紹這個客人給我認識的",
+          "avg_logprob": -0.2148,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795159055063_zd0uh",
+      "advisor": "Helen Lui",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 110,
+      "localPath": "assets/case-recordings/02_需求挖掘/036_Helen-Lui_case_1795159055063_zd0uh_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/036_Helen-Lui_case_1795159055063_zd0uh_during-need.webm",
+      "language": "zh",
+      "text": "其實他是我大陸第一個行業所以他最初已經幫兩個子女買了理財那時候就是一千萬人仔 兩個加起來16萬美金一年左右 保費 兩帳單然後一直我都跟他保持關係的後來兒子就長大了就去美國讀書接著開始我又跟他翻譯這部單因為其實他中間也有介紹了很多客戶給我的反而自己就沒什麼怎麼加單他的兒子去外國讀書我就知道 跟他翻譯這部單的時候我就知道其實他們在大陸拿錢去美國是很麻煩因為一年只可以出5萬元美金說他的兒子在外國讀書都試過可以多轉出外面的但是很麻煩我就看到他這件事我就跟他推銷TNP 排斥基金我說其實現在投資市場他自己買了很多股票美國在大陸當然虧到然後我說其實現在投資真的很多時候 無論是國內 香港 還是國外很多人都是投資去美國那邊這幾年美股那邊反應都很好還有我們這個派息基金是每一個月都派利息下來的變成可以每一個月都存一塊錢在你香港戶口到時到年尾 兒子要交學費你就可以直接在香港的戶口轉到美國交學費",
+      "segments": [
+        {
+          "start": 1.18,
+          "end": 4.3,
+          "text": "其實他是我大陸第一個行業",
+          "avg_logprob": -0.5339,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 4.3,
+          "end": 9.68,
+          "text": "所以他最初已經幫兩個子女買了理財",
+          "avg_logprob": -0.5339,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 9.68,
+          "end": 16.32,
+          "text": "那時候就是一千萬人仔 兩個加起來",
+          "avg_logprob": -0.5339,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 16.32,
+          "end": 19.78,
+          "text": "16萬美金一年左右 保費 兩帳單",
+          "avg_logprob": -0.5339,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 19.78,
+          "end": 23.26,
+          "text": "然後一直我都跟他保持關係的",
+          "avg_logprob": -0.5339,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 27.38,
+          "end": 31.04,
+          "text": "後來兒子就長大了",
+          "avg_logprob": -0.4115,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 31.04,
+          "end": 32.62,
+          "text": "就去美國讀書",
+          "avg_logprob": -0.4115,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 32.62,
+          "end": 36.28,
+          "text": "接著開始我又跟他翻譯這部單",
+          "avg_logprob": -0.4115,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 36.94,
+          "end": 39.5,
+          "text": "因為其實他中間也有介紹了很多客戶給我的",
+          "avg_logprob": -0.4115,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 39.5,
+          "end": 41.08,
+          "text": "反而自己就沒什麼怎麼加單",
+          "avg_logprob": -0.4115,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 41.08,
+          "end": 43.12,
+          "text": "他的兒子去外國讀書",
+          "avg_logprob": -0.4115,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 43.12,
+          "end": 46.22,
+          "text": "我就知道 跟他翻譯這部單的時候",
+          "avg_logprob": -0.4115,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 46.22,
+          "end": 52.08,
+          "text": "我就知道其實他們在大陸拿錢去美國是很麻煩",
+          "avg_logprob": -0.4115,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 52.08,
+          "end": 54.44,
+          "text": "因為一年只可以出5萬元美金",
+          "avg_logprob": -0.5013,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 55.22,
+          "end": 57.16,
+          "text": "說他的兒子在外國讀書",
+          "avg_logprob": -0.5013,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 57.16,
+          "end": 60.44,
+          "text": "都試過可以多轉出外面的",
+          "avg_logprob": -0.5013,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 60.44,
+          "end": 61.32,
+          "text": "但是很麻煩",
+          "avg_logprob": -0.5013,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 61.32,
+          "end": 63.42,
+          "text": "我就看到他這件事",
+          "avg_logprob": -0.5013,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 63.42,
+          "end": 65.84,
+          "text": "我就跟他推銷TNP 排斥基金",
+          "avg_logprob": -0.5013,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 67.2,
+          "end": 71.24,
+          "text": "我說其實現在投資市場",
+          "avg_logprob": -0.5013,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 71.24,
+          "end": 72.84,
+          "text": "他自己買了很多股票",
+          "avg_logprob": -0.5013,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 72.84,
+          "end": 74.82,
+          "text": "美國在大陸當然虧到",
+          "avg_logprob": -0.5013,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 75.92,
+          "end": 77.96,
+          "text": "然後我說其實現在投資",
+          "avg_logprob": -0.5013,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 78.98,
+          "end": 83.02,
+          "text": "真的很多時候 無論是國內 香港 還是國外",
+          "avg_logprob": -0.3896,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 83.02,
+          "end": 86.0,
+          "text": "很多人都是投資去美國那邊",
+          "avg_logprob": -0.3896,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 86.0,
+          "end": 89.3,
+          "text": "這幾年美股那邊反應都很好",
+          "avg_logprob": -0.3896,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 89.3,
+          "end": 93.28,
+          "text": "還有我們這個派息基金",
+          "avg_logprob": -0.3896,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 93.28,
+          "end": 95.92,
+          "text": "是每一個月都派利息下來的",
+          "avg_logprob": -0.3896,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 95.92,
+          "end": 100.12,
+          "text": "變成可以每一個月都存一塊錢在你香港戶口",
+          "avg_logprob": -0.3896,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 100.12,
+          "end": 103.76,
+          "text": "到時到年尾 兒子要交學費",
+          "avg_logprob": -0.3896,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 103.76,
+          "end": 107.58,
+          "text": "你就可以直接在香港的戶口轉到美國交學費",
+          "avg_logprob": -0.5079,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1795159055063_zd0uh",
+      "advisor": "Helen Lui",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 48,
+      "localPath": "assets/case-recordings/03_异议处理/036_Helen-Lui_case_1795159055063_zd0uh_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/036_Helen-Lui_case_1795159055063_zd0uh_during-objection.webm",
+      "language": "zh",
+      "text": "他有擔心過那些美股一來不熟還有他也擔心會不會有金融海嘯那些東西我都有跟他說其實我們TNP這個首先一來他派息你一直不買那隻股票出來他也會派息的當然那個利息有機會有波動但是一直都會派息去你的銀行戶所以其實都是賺了先 待了先二來其實我們這個TNP有人壽補本的萬一持有人 即他本人去世的話如果那個時候戶口價值的虧公司都會補本 賠給他首要人的那他就很購買這一點",
+      "segments": [
+        {
+          "start": 0.24,
+          "end": 7.04,
+          "text": "他有擔心過那些美股一來不熟",
+          "avg_logprob": -0.4074,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 7.04,
+          "end": 11.78,
+          "text": "還有他也擔心會不會有金融海嘯那些東西",
+          "avg_logprob": -0.4074,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 11.78,
+          "end": 15.24,
+          "text": "我都有跟他說其實我們TNP這個",
+          "avg_logprob": -0.4074,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 15.8,
+          "end": 17.24,
+          "text": "首先一來他派息",
+          "avg_logprob": -0.4074,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 17.24,
+          "end": 21.86,
+          "text": "你一直不買那隻股票出來他也會派息的",
+          "avg_logprob": -0.4074,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 21.86,
+          "end": 24.9,
+          "text": "當然那個利息有機會有波動",
+          "avg_logprob": -0.4074,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 24.9,
+          "end": 28.28,
+          "text": "但是一直都會派息去你的銀行戶",
+          "avg_logprob": -0.4074,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 28.74,
+          "end": 32.2,
+          "text": "所以其實都是賺了先 待了先",
+          "avg_logprob": -0.613,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 32.2,
+          "end": 36.42,
+          "text": "二來其實我們這個TNP有人壽補本的",
+          "avg_logprob": -0.613,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 36.42,
+          "end": 39.92,
+          "text": "萬一持有人 即他本人去世的話",
+          "avg_logprob": -0.613,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 40.48,
+          "end": 42.48,
+          "text": "如果那個時候戶口價值的虧",
+          "avg_logprob": -0.613,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 42.48,
+          "end": 45.42,
+          "text": "公司都會補本 賠給他首要人的",
+          "avg_logprob": -0.613,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 45.42,
+          "end": 46.78,
+          "text": "那他就很購買這一點",
+          "avg_logprob": -0.613,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "auto-transcribed-review-recommended"
+    },
+    {
+      "caseId": "case_1795158570766_bkekz",
+      "advisor": "Helen Lui",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 216,
+      "localPath": "assets/case-recordings/01_见客前/038_Helen-Lui_case_1795158570766_bkekz_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/038_Helen-Lui_case_1795158570766_bkekz_before.webm",
+      "language": "zh",
+      "text": "客户是外国人、欧洲人，这十几二十年都在内地和澳门工作，现在在澳门工作，太太是内地人。之前我 已卖过医疗保险给他——他搬去澳门工作后没有公司提供的医疗，所以需要住院医疗保险。后来和他复 盘时发现，他用医疗保险是老外性格：只看小病，不会拿去索赔，也不会每年勤做体检，只有像摔断手 这种真正需要才看医生。那次帮他处理理赔后顺便复盘保单。 他除了一份医疗保险什么都没有，所以我建议他买重疾。但实际上他年纪大（五十几岁），重疾费用 高、风险保额低，他觉得自己没需要；而且是一般男人的心态，觉得自己很健康、家族病史也健康，所 以不想买重疾。 之后我继续和他回顾现有那份医疗保险怎么赔付：他本身是欧洲护照，不可以买 CEO 系列的医疗保险， 只可以买到 Super Good Health（特级「健康之宝」）这类有上限的医疗。我解释了它的医疗其实有限 制、有上限，报销范围不够，重疾也有一点点但不是很多。结果再聊，他说：我们那些重疾，如果没 病，他觉得自己不会有病，回报又不高；但万一没病、不拿来理赔，他就觉得亏了。因为我讲过：重疾 如果没赔过，到最后都会变身故赔付。问题是他现在的两个子女都不是他亲生的，是老婆和前夫生的 ——听下去就知道，他觉得重疾买完，如果自己没理赔，拿回来的钱又不多，最后反而变成身故赔给他 们，所以觉得没这个需要。 接着我就转去卖 Cancer Guardian：一来保费便宜、保障大，我给他买最大的，三百万一次的赔偿额，风 险保额很大；二来没有身故成分，就算身故也没有多少钱赔出来。他听了舒服点，觉得保障够了，说最 怕是癌症，癌症用钱最多；又没有身故赔偿，结果就挑了这个，很顺利买下。 （本份问卷只录了「见客前」一段，以上内容均在这一段录音内）",
+      "segments": [
+        {
+          "start": 1.11,
+          "end": 10.67,
+          "text": "這個是國外國人 歐洲人 她在這十幾二十年都在國內和澳門工作",
+          "avg_logprob": -0.3591,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 10.67,
+          "end": 13.65,
+          "text": "現在在澳門工作 太太就是國內人",
+          "avg_logprob": -0.3591,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 14.83,
+          "end": 19.83,
+          "text": "之前她跟我買了醫療 因為她搬去澳門那邊工作",
+          "avg_logprob": -0.3591,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 20.81,
+          "end": 26.65,
+          "text": "公司沒有醫療給她 所以她需要買醫療 住院的醫療",
+          "avg_logprob": -0.3591,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 27.09,
+          "end": 28.85,
+          "text": "後來跟他做review的時候",
+          "avg_logprob": -0.4542,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 28.85,
+          "end": 33.13,
+          "text": "因為他medical其實是貴人的性格",
+          "avg_logprob": -0.4542,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 33.13,
+          "end": 37.03,
+          "text": "其實有時候只是看了一些東西",
+          "avg_logprob": -0.4542,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 37.03,
+          "end": 38.15,
+          "text": "就不會拿來claim",
+          "avg_logprob": -0.4542,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 38.75,
+          "end": 43.47,
+          "text": "也不是很勤力每年去做body check",
+          "avg_logprob": -0.4542,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 43.47,
+          "end": 48.05,
+          "text": "只不過很有需要 跌斷手才會去看醫生",
+          "avg_logprob": -0.4542,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 48.67,
+          "end": 49.95,
+          "text": "平時很少看醫生的",
+          "avg_logprob": -0.4542,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 49.95,
+          "end": 52.21,
+          "text": "那次就跟他搞claim",
+          "avg_logprob": -0.4542,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 52.21,
+          "end": 54.69,
+          "text": "然後就跟他順便review報單",
+          "avg_logprob": -0.4542,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 55.45,
+          "end": 57.73,
+          "text": "其實因為他除了一份醫療",
+          "avg_logprob": -0.4426,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 57.73,
+          "end": 59.01,
+          "text": "他就什麼都沒有了",
+          "avg_logprob": -0.4426,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 59.01,
+          "end": 60.87,
+          "text": "所以我就建議他買危機",
+          "avg_logprob": -0.4426,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 61.87,
+          "end": 66.19,
+          "text": "但是其實他的危機費用是高的",
+          "avg_logprob": -0.4426,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 66.19,
+          "end": 68.17,
+          "text": "槓桿都比較低的",
+          "avg_logprob": -0.4426,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 68.17,
+          "end": 68.89,
+          "text": "因為年紀大",
+          "avg_logprob": -0.4426,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 70.55,
+          "end": 71.53,
+          "text": "五十多歲",
+          "avg_logprob": -0.4426,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 71.53,
+          "end": 73.35,
+          "text": "他就覺得沒什麼需要",
+          "avg_logprob": -0.4426,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 73.95,
+          "end": 78.03,
+          "text": "而且都是一般男人心態",
+          "avg_logprob": -0.4426,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 78.03,
+          "end": 80.25,
+          "text": "覺得自己很健康",
+          "avg_logprob": -0.4426,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 80.25,
+          "end": 82.45,
+          "text": "家庭的歷史也很健康",
+          "avg_logprob": -0.4426,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 85.17,
+          "end": 87.53,
+          "text": "然後就不用買藝術的",
+          "avg_logprob": -0.4487,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 89.11,
+          "end": 91.41,
+          "text": "後來我就繼續跟她",
+          "avg_logprob": -0.4487,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 93.13,
+          "end": 95.91,
+          "text": "檢查她已經存在的醫療",
+          "avg_logprob": -0.4487,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 95.91,
+          "end": 96.85,
+          "text": "是怎樣賠償",
+          "avg_logprob": -0.4487,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 96.85,
+          "end": 100.85,
+          "text": "因為她本身是一個歐洲的護照",
+          "avg_logprob": -0.4487,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 100.85,
+          "end": 104.37,
+          "text": "所以她是不可以買CEO系列的醫療",
+          "avg_logprob": -0.4487,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 104.37,
+          "end": 106.53,
+          "text": "她只是可以買到超級健康",
+          "avg_logprob": -0.4487,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 106.53,
+          "end": 108.67,
+          "text": "那種有上限的醫療",
+          "avg_logprob": -0.4487,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 108.67,
+          "end": 110.63,
+          "text": "我也跟她解釋她的醫療",
+          "avg_logprob": -0.4487,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 110.63,
+          "end": 114.73,
+          "text": "其實是有限制的 有上限的",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 116.05,
+          "end": 118.55,
+          "text": "所以那個避免其實不夠",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 118.55,
+          "end": 121.37,
+          "text": "還有少許的危機 就不是很多",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 123.25,
+          "end": 125.03,
+          "text": "結果後來跟他談",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 125.03,
+          "end": 127.37,
+          "text": "因為其實我們那些的危機",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 129.03,
+          "end": 130.77,
+          "text": "如果沒有病的話",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 130.77,
+          "end": 132.19,
+          "text": "他覺得自己不會有病",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 132.19,
+          "end": 133.39,
+          "text": "那個回復也不高",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 133.39,
+          "end": 139.15,
+          "text": "但是除了沒有病的話",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 139.15,
+          "end": 140.95,
+          "text": "如果不拿來賠償的話",
+          "avg_logprob": -0.433,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 140.95,
+          "end": 142.31,
+          "text": "他就覺得虧了",
+          "avg_logprob": -0.433,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 142.31,
+          "end": 146.01,
+          "text": "因為我告訴他 其實如果你沒有賠過",
+          "avg_logprob": -0.433,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 146.01,
+          "end": 147.95,
+          "text": "到來時都會變成一個人獸的",
+          "avg_logprob": -0.433,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 147.95,
+          "end": 151.51,
+          "text": "但問題就是他現在的兩個子女",
+          "avg_logprob": -0.433,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 151.51,
+          "end": 152.77,
+          "text": "都不是他自己生的",
+          "avg_logprob": -0.433,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 152.77,
+          "end": 156.77,
+          "text": "是他那個老婆和他的前夫生的",
+          "avg_logprob": -0.433,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 156.77,
+          "end": 159.53,
+          "text": "言下之意 聽聽聽你就會知道",
+          "avg_logprob": -0.433,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 159.53,
+          "end": 162.17,
+          "text": "他覺得那個藝術買完",
+          "avg_logprob": -0.433,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 162.17,
+          "end": 163.53,
+          "text": "如果自己沒有賠的話",
+          "avg_logprob": -0.433,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 163.53,
+          "end": 165.09,
+          "text": "拿回的錢又不多",
+          "avg_logprob": -0.433,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 165.09,
+          "end": 170.33,
+          "text": "但是反而將來會變成人獸賠給他們的話",
+          "avg_logprob": -0.406,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 170.33,
+          "end": 172.97,
+          "text": "他就覺得沒有這個需要了",
+          "avg_logprob": -0.406,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 173.53,
+          "end": 177.45,
+          "text": "所以接著我就將他轉了去售癌癌癌癌癌",
+          "avg_logprob": -0.406,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 178.49,
+          "end": 180.77,
+          "text": "因為癌癌癌癌癌一來的保障又便宜",
+          "avg_logprob": -0.406,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 180.77,
+          "end": 181.95,
+          "text": "保障又大",
+          "avg_logprob": -0.406,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 181.95,
+          "end": 183.53,
+          "text": "我都是售他買最大的",
+          "avg_logprob": -0.406,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 183.53,
+          "end": 186.71,
+          "text": "就是300萬一次的賠償額",
+          "avg_logprob": -0.406,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 187.99,
+          "end": 190.31,
+          "text": "他一來的保障槓桿很大",
+          "avg_logprob": -0.406,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 190.31,
+          "end": 193.87,
+          "text": "二來就是他那個是沒有什麼人獸成份在裡面",
+          "avg_logprob": -0.406,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 193.87,
+          "end": 196.37,
+          "text": "就算他死了也沒什麼錢賠出來",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 196.37,
+          "end": 198.43,
+          "text": "他聽了下去就舒服一點",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 198.43,
+          "end": 202.43,
+          "text": "又覺得那個保障不夠了",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 202.43,
+          "end": 204.83,
+          "text": "他就覺得那好吧 我最怕的是癌症",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 204.83,
+          "end": 207.55,
+          "text": "癌症是最用的錢多的",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 207.55,
+          "end": 210.29,
+          "text": "然後又不會有新顧賠償",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        },
+        {
+          "start": 211.73,
+          "end": 214.01,
+          "text": "結果就拿了這個好信來買了",
+          "avg_logprob": -0.4727,
+          "no_speech_prob": 0.0
+        }
+      ],
+      "model": "faster-whisper-large-v3-turbo",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795158091597_f07uf",
+      "advisor": "Helen Lui",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 116,
+      "localPath": "assets/case-recordings/01_见客前/039_Helen-Lui_case_1795158091597_f07uf_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/039_Helen-Lui_case_1795158091597_f07uf_before.webm",
+      "language": "zh",
+      "text": "这位客户是现有客户介绍的——那位客户介绍她爸爸给我认识。她爸爸最初想买东西给孙女，也就是我 现在这位客户的女儿。买了给孙女之后，我认识了她爸爸，然后开始约我现在的客户做 review。见了几 次，建立了一些信任和熟络。之后他自己问我：女儿的保障买了、读书的也买了，还差什么？我说差的 正是你们两夫妻自己的退休保障——他们本身有些医疗，爸爸帮孩子买了，妈妈也帮孩子买了，缺的是 他自己的退休保障。他家里的 background 比较有钱，觉得自己退休很 secure，不需要这份退休保障，因 为家底够厚。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795158091597_f07uf",
+      "advisor": "Helen Lui",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 84,
+      "localPath": "assets/case-recordings/02_需求挖掘/039_Helen-Lui_case_1795158091597_f07uf_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/039_Helen-Lui_case_1795158091597_f07uf_during-need.webm",
+      "language": "zh",
+      "text": "係喇咁其實呢個客呢都真係因為自己屋企本身有錢啦咁嗰個生意都幾大啦咁佢真係其實就唔係好擔心嘅咁繼續轉落去都冇咩意思呀同佢咁我咪就再同佢傾下第啲嘢啦傾下而家佢個生意喺大陸㗎嘛咁傾下而家大陸嘅生意點樣呀貿易戰嘅影響呀因為佢有好多嘢都係出口去美國㗎佢自己公司啲嘢咁對佢嘅影響呀而家嗰個大環境又點樣呀呢個生意嘅係唔係可以好sustainable呀咁樣咁繼續傾下傾下呢啲之後呢咁都係再轉返落去同返去講囉其實即係其實你嗰幾廿萬美金做一個退休計劃而家呢係用時間去幫你去滾存一嚿錢囉你當一個你當一個put assign嘅investment囉而唔係一個真係霍你所有退休金或者好似你生意ran度咁大嘅一個錢呀呢個字都係一個擺埋一邊嘅投資用時間去增值咁你就可以多做一個到時一個ground咁樣去for你嗰個basic嘅expenses咁樣講下傾下傾下之後呢咁佢就自己都覺得我呢個concept係ok嘅咁所以就跟住就買咗十萬美金一年咁樣囉",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795158091597_f07uf",
+      "advisor": "Helen Lui",
+      "section": "during-signing",
+      "sectionLabel": "推進及簽單過程",
+      "recordingNo": 2,
+      "durationSeconds": 44,
+      "localPath": "assets/case-recordings/04_签单过程/039_Helen-Lui_case_1795158091597_f07uf_during-signing.webm",
+      "audioUrl": "/assets/case-recordings/04_签单过程/039_Helen-Lui_case_1795158091597_f07uf_during-signing.webm",
+      "language": "zh",
+      "text": "其實一般呢我見下嘅時候呢我係唔會畀計劃書去睇嘅我通常會做咗個excel嘅chart嘅係做summary畀佢睇嘅咁所以佢簽單嘅時候呢就好簡單我開返我嗰個summary嘅ppt畀佢因為我裏面有啲數字㗎嘛雖然我唔會每年寫落去啦咁但我都會起碼60歲呀70歲呀80歲嗰啲嘅退保價值呀咁我都會寫落去㗎嘛咁我就會同佢對返呢個proposal就供五年每年就十萬美金咁你會見到啦60歲呢啲station呢嗰個cash value係幾多咁同你個表係對嘅咁咁對多幾個號碼呢咁個客呢就覺得呀係呀之前我傾嘅就係呢樣呀咁就簽囉咁就會好順利㗎喇",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795157509500_cd5ku",
+      "advisor": "Helen Lui",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 15,
+      "localPath": "assets/case-recordings/01_见客前/040_Helen-Lui_case_1795157509500_cd5ku_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/040_Helen-Lui_case_1795157509500_cd5ku_before.webm",
+      "language": "zh",
+      "text": "他是旧公司的旧客户，我重新接触他，跟他做保单回顾，然后约见面。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795157509500_cd5ku",
+      "advisor": "Helen Lui",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 111,
+      "localPath": "assets/case-recordings/02_需求挖掘/040_Helen-Lui_case_1795157509500_cd5ku_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/040_Helen-Lui_case_1795157509500_cd5ku_during-need.webm",
+      "language": "zh",
+      "text": "因為呢佢嗰個佢係second marriage嚟嘅而家咁所以呢佢個仔呢就好細個都係得11歲但佢自己本人呢就已經70零歲咁呀太太就52歲所以出咗嘅時候呢佢呢就一味淨係想留啲錢畀個仔全部嘢都係諗個仔咁所以淨係講個仔嘅理財咁同佢傾完個仔嘅理財之後呢咁我話其實呢可以呢就都用其他嘅方法去預留多啲錢畀個仔嘅將來嘅咁咁我話可以買個壽險因為我哋而家嘅人壽保險嘅return啦或者係增值嘅能力都好高㗎嘛咁其實呢咁佢就因為自己七十幾歲啦佢話佢買唔到我其實可以買喺太太嘅名下因為將來都係太太個名去即係要睇睇嚟照顧阿仔㗎嘛跟住佢聽到佢買畀太太呢咁佢就其實係reject嘅佢唔想擺落呀太太個名度嘅咁但係跟住係咪再解釋返畀佢聽其實呢將來呢照顧阿仔嗰個人呢都係媽咪啦而家阿仔都仲係11歲咁另外呢就係太太呢只不過遲有呢個嘅人壽保險啫但係就益人呢係你個仔嚟嘅另外而我哋而家新嘅人壽保單呢其實唔需要一定要等太太真係身故嘅時候先可以留到錢畀個仔嘅我哋有啲再生權益就係可以呢指定一啲嘅畀定一啲指示公司啦咁就喺阿媽未去世嘅時候呢阿仔呢都可以按住份保單裏面分配啲錢嘅咁佢就覺得呢個呢個提議就好好喇咁即係萬一死嘅話就有得賠夠大啲嘅咁呀好長命嘅話咁阿仔都可以繼續享用呢個保單咁佢就舒服啲囉呢個位",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795157509500_cd5ku",
+      "advisor": "Helen Lui",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 2,
+      "durationSeconds": 0,
+      "localPath": "assets/case-recordings/05_签单后跟进/040_Helen-Lui_case_1795157509500_cd5ku_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/040_Helen-Lui_case_1795157509500_cd5ku_after.webm",
+      "language": "zh",
+      "text": "（该段录音只有单字「可」，无有效内容）",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795157509500_cd5ku",
+      "advisor": "Helen Lui",
+      "section": "sign-result",
+      "sectionLabel": "成交結果補充",
+      "recordingNo": 3,
+      "durationSeconds": 3,
+      "localPath": "assets/case-recordings/06_签单结果/040_Helen-Lui_case_1795157509500_cd5ku_sign-result.webm",
+      "audioUrl": "/assets/case-recordings/06_签单结果/040_Helen-Lui_case_1795157509500_cd5ku_sign-result.webm",
+      "language": "zh",
+      "text": "未定时间来港",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795055836485_q70rc",
+      "advisor": "Hermas",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 29,
+      "localPath": "assets/case-recordings/01_见客前/041_Hermas_case_1795055836485_q70rc_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/041_Hermas_case_1795055836485_q70rc_before.webm",
+      "language": "zh",
+      "text": "这位同事和我聊天时说，他在银行那份储蓄已经做完了。我立刻说：做完了就在我这边再做一份，你都 要退休了。他说好，你给个计划我看一下，OK。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1795055836485_q70rc",
+      "advisor": "Hermas",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 64,
+      "localPath": "assets/case-recordings/02_需求挖掘/041_Hermas_case_1795055836485_q70rc_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/041_Hermas_case_1795055836485_q70rc_during-need.webm",
+      "language": "zh",
+      "text": "我哋從fma個過程裏面呢我都係了解下佢將來退休嘅生活係需要點樣啦咁佢話佢會係喺國內生活咁喺國內退休咁所以呢我亦都了解咗佢之前有幾多份儲蓄保單啦咁我就幫佢安排乜嘢時候就用邊一份保單啦幫佢安排每一個時段用嘅錢囉咁而我呢份就叫佢最後先至用囉因為要畀時間佢滾傳咁佢聽完之後都覺得好唔之後就達成咗約咗下一次見面簽單fma好未簡單咁講即係我問問題呀即係深入去了解佢囉",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795055836485_q70rc",
+      "advisor": "Hermas",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 44,
+      "localPath": "assets/case-recordings/03_异议处理/041_Hermas_case_1795055836485_q70rc_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/041_Hermas_case_1795055836485_q70rc_during-objection.webm",
+      "language": "zh",
+      "text": "佢嘅顧慮就係因為佢之前每一次都喺銀行度購買呢啲產品逗號咁佢覺得去到銀行嘅時候佢就可以由銀行職員幫佢如果有一日我唔做嘅話我點樣去攞錢呢我同佢解釋返就係嚇你我可以同你如果我都退咗休嘅時候我可以同佢客戶服務部嗰度申請囉我退咗休但係我都可以繼續做朋友嘅嘢囉完喇",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1795055836485_q70rc",
+      "advisor": "Hermas",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 3,
+      "durationSeconds": 62,
+      "localPath": "assets/case-recordings/05_签单后跟进/041_Hermas_case_1795055836485_q70rc_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/041_Hermas_case_1795055836485_q70rc_after.webm",
+      "language": "zh",
+      "text": "前两周客人跟我说，银行职员打电话邀请他做储蓄计划，他回复已经帮友邦做了。银行职员要求看我们 的保单，看完后说：为什么你的保费交少了钱？客人答：不知道，agent 叫我交这么多就交这么多。我再 向客人解释：我们公司有现金券套现，我在周边找现金券帮他扣保费，所以他不用交足全额保费，这是 银行没有的优惠。客人听完很开心。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1794820641054_ut83n",
+      "advisor": "ivy",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 36,
+      "localPath": "assets/case-recordings/01_见客前/044_ivy_case_1794820641054_ut83n_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/044_ivy_case_1794820641054_ut83n_before.webm",
+      "language": "zh",
+      "text": "客户原本有个人和公司的医疗保险，之后有了转公司的念头，也开始更关注自身健康。他想进一步了解 个人医疗保障，我解释了不同垫底费的设计，并结合他的身体状况帮他配置合适的保障，经过几次见面 完成成交。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1794820641054_ut83n",
+      "advisor": "ivy",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 33,
+      "localPath": "assets/case-recordings/02_需求挖掘/044_ivy_case_1794820641054_ut83n_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/044_ivy_case_1794820641054_ut83n_during-need.webm",
+      "language": "zh",
+      "text": "最主要係佢都有擔心到其實會唔會",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1794820641054_ut83n",
+      "advisor": "ivy",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 67,
+      "localPath": "assets/case-recordings/03_异议处理/044_ivy_case_1794820641054_ut83n_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/044_ivy_case_1794820641054_ut83n_during-objection.webm",
+      "language": "zh",
+      "text": "起初佢嘅顧慮比較多就係保費嘅相關啦咁所以都會牽連到佢選擇嘅墊底費係幾多已都會牽連到佢嘅保費嘅影響性啦咁亦都會有考慮到年紀越嚟越大其實佢嘅保費都會越嚟越貴啦咁但係呢一個最主要都係佢保障佢嘅醫療方面嘅開始呀咁所以喺呢一個部分解釋清楚其實亦都去洞悉到其實邊一個嘅部分嘅墊底費對於佢嚟講係比較適合咁佢自己最後都係選擇一個比較自己適合嘅咁而另外都解除咗一啲費用嘅開支就係同埋都有搭配一啲唔儲蓄嘅成分落去可以幫助佢將來可以可以利用儲蓄嘅部分可以幫佢繳交一啲醫療嘅保費嘅費用",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1794820641054_ut83n",
+      "advisor": "ivy",
+      "section": "during-signing",
+      "sectionLabel": "推進及簽單過程",
+      "recordingNo": 3,
+      "durationSeconds": 57,
+      "localPath": "assets/case-recordings/04_签单过程/044_ivy_case_1794820641054_ut83n_during-signing.webm",
+      "audioUrl": "/assets/case-recordings/04_签单过程/044_ivy_case_1794820641054_ut83n_during-signing.webm",
+      "language": "zh",
+      "text": "喺見面嘅當中其實最後都會有係一個月內都有三次或者大概四次嘅時候嘅見面啦因為當當去同佢傾完之後其實佢自己都需要考慮一下同埋佢自己都有佢比較唔同嘅保險公司咁隨時之後佢都會有想了解關於我作為代理人嘅服務啦咁所以除之之外佢都會透過唔同嘅見面去增加咗佢對我嘅信心呀咁所以直至到最後先去幫佢做一啲健康申報話而健康申報之後其實都會有一啲不保事項咁從而點樣去幫佢解除呢一啲嘅時候咁呢一座部分都係畀咗相對應嘅信心佢",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1794820641054_ut83n",
+      "advisor": "ivy",
+      "section": "after",
+      "sectionLabel": "簽單後跟進",
+      "recordingNo": 4,
+      "durationSeconds": 33,
+      "localPath": "assets/case-recordings/05_签单后跟进/044_ivy_case_1794820641054_ut83n_after.webm",
+      "audioUrl": "/assets/case-recordings/05_签单后跟进/044_ivy_case_1794820641054_ut83n_after.webm",
+      "language": "zh",
+      "text": "这是香港客户，签单过程中有些不顺畅的地方。之后我帮他在香港安排相应的检查，让他感受到服务的 必要性，从而增强信任。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1794456762238_6qxgp",
+      "advisor": "gary",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 7,
+      "localPath": "assets/case-recordings/01_见客前/045_gary_case_1794456762238_6qxgp_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/045_gary_case_1794456762238_6qxgp_before.webm",
+      "language": "zh",
+      "text": "这张单是亲戚介绍的，是亲戚的朋友。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1794456762238_6qxgp",
+      "advisor": "gary",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 15,
+      "localPath": "assets/case-recordings/02_需求挖掘/045_gary_case_1794456762238_6qxgp_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/045_gary_case_1794456762238_6qxgp_during-need.webm",
+      "language": "zh",
+      "text": "我其實佢真正需要佢自己已經同我講咗佢想買危疾㗎喎我只不過係攞住個計劃書同佢計同佢講返個計劃內容呀同埋解釋清楚就ok",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1794456417798_o14t1",
+      "advisor": "gary",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 7,
+      "localPath": "assets/case-recordings/01_见客前/046_gary_case_1794456417798_o14t1_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/046_gary_case_1794456417798_o14t1_before.webm",
+      "language": "zh",
+      "text": "这张单是朋友介绍的。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1794456417798_o14t1",
+      "advisor": "gary",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 13,
+      "localPath": "assets/case-recordings/02_需求挖掘/046_gary_case_1794456417798_o14t1_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/046_gary_case_1794456417798_o14t1_during-need.webm",
+      "language": "zh",
+      "text": "其實佢見我哋之前佢已經了解過我哋公司計劃㗎喇跟住亦都比較緊booker同我哋嘅分別",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1794456417798_o14t1",
+      "advisor": "gary",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 12,
+      "localPath": "assets/case-recordings/03_异议处理/046_gary_case_1794456417798_o14t1_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/046_gary_case_1794456417798_o14t1_during-objection.webm",
+      "language": "zh",
+      "text": "其實佢都好清楚我計劃㗎其實冇冇嘢顧慮唯一顧慮就係幫邊間買呀",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1794455994075_332hp",
+      "advisor": "gary",
+      "section": "before",
+      "sectionLabel": "見客前／個案來源",
+      "recordingNo": 0,
+      "durationSeconds": 51,
+      "localPath": "assets/case-recordings/01_见客前/047_gary_case_1794455994075_332hp_before.webm",
+      "audioUrl": "/assets/case-recordings/01_见客前/047_gary_case_1794455994075_332hp_before.webm",
+      "language": "zh",
+      "text": "客户是长沙一所大学的老师，经人介绍认识。他在其他公司已了解过产品，我再专程去长沙见他，讲解 我们公司产品的优势，以及我个人的优势。",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "pdf-reviewed-transcription",
+      "source": "保险案例录音转写整理_20261209.md.pdf"
+    },
+    {
+      "caseId": "case_1794455994075_332hp",
+      "advisor": "gary",
+      "section": "during-need",
+      "sectionLabel": "需求分析與方案切入",
+      "recordingNo": 1,
+      "durationSeconds": 27,
+      "localPath": "assets/case-recordings/02_需求挖掘/047_gary_case_1794455994075_332hp_during-need.webm",
+      "audioUrl": "/assets/case-recordings/02_需求挖掘/047_gary_case_1794455994075_332hp_during-need.webm",
+      "language": "zh",
+      "text": "因為係個介紹人介紹我知道佢嘅背景嘅所以我就直接跟他去個背景去去講返佢個需求囉咁其實佢都係想畀小朋友做做呢個讀書咋嘛咁咪畀返佢而家去用返呢個用返呢個點去接呀同我講一講呀",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1794455994075_332hp",
+      "advisor": "gary",
+      "section": "during-objection",
+      "sectionLabel": "客戶異議與處理",
+      "recordingNo": 2,
+      "durationSeconds": 24,
+      "localPath": "assets/case-recordings/03_异议处理/047_gary_case_1794455994075_332hp_during-objection.webm",
+      "audioUrl": "/assets/case-recordings/03_异议处理/047_gary_case_1794455994075_332hp_during-objection.webm",
+      "language": "zh",
+      "text": "個姑娘就係驚我做做下唔做囉跟住冇人跟佢張冇單啦",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    },
+    {
+      "caseId": "case_1794455994075_332hp",
+      "advisor": "gary",
+      "section": "during-signing",
+      "sectionLabel": "推進及簽單過程",
+      "recordingNo": 3,
+      "durationSeconds": 25,
+      "localPath": "assets/case-recordings/04_签单过程/047_gary_case_1794455994075_332hp_during-signing.webm",
+      "audioUrl": "/assets/case-recordings/04_签单过程/047_gary_case_1794455994075_332hp_during-signing.webm",
+      "language": "zh",
+      "text": "即係簽呢張單嗰陣時佢係講緊香港係暴亂嗰陣時嘅咁佢簽單嗰陣時就我全程要用車接待咁樣點對點咁樣囉跟住就保密咁樣帶佢行",
+      "segments": [],
+      "model": "questionnaire-editable-transcription",
+      "status": "questionnaire-transcription-fallback"
+    }
+  ],
+  "pdfReviewedCount": 50,
+  "nonEmptyTextCount": 114,
+  "excludedDuplicateRecordingCount": 6
+}

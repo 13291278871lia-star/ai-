@@ -8,6 +8,7 @@ services:
     environment:
       HOST: 0.0.0.0
       PORT: 4175
+      WORKBENCH_DATA_MODE: local
       # 如需更换问卷来源，在服务器环境文件中覆盖以下变量。
       # CLAIMS_CASES_URL: https://...
       # SIGNING_CASES_URL: https://...

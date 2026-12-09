@@ -22,6 +22,12 @@ from pathlib import Path
 from urllib.parse import parse_qs, quote, unquote, urlparse
 from urllib.request import Request, urlopen
 
+try:
+    from opencc import OpenCC
+    _S2T = OpenCC("s2hk")
+except Exception:  # pragma: no cover - fallback keeps the local server usable
+    _S2T = None
+
 import irr_model
 from proposal_parse import parse_proposal
 
@@ -63,6 +69,13 @@ SIGNING_CASES_URL = os.environ.get(
 SIGNING_SITE_ROOT = "https://bn2295wybx.coze.site"
 _signing_cache = {"at": 0.0, "cases": []}
 _signing_lock = threading.Lock()
+SIGNING_TRANSCRIPTS_FILE = SITE_ROOT / "assets" / "case-cache" / "signing-case-transcripts.json"
+SIGNING_CASE_CACHE_FILE = SITE_ROOT / "assets" / "case-cache" / "signing-cases.json"
+CLAIMS_CASE_CACHE_FILE = SITE_ROOT / "assets" / "case-cache" / "claim-cases.json"
+# The installed workbench is self-contained by default. Set
+# WORKBENCH_DATA_MODE=remote when an administrator explicitly wants to pull
+# fresh questionnaire data from the two external form services.
+WORKBENCH_DATA_MODE = os.environ.get("WORKBENCH_DATA_MODE", "local").strip().lower()
 
 # 語音案例的人工校訂稿。原始錄音轉寫仍保留在問卷後台；工作台只展示
 # 去除口頭禪、重複字及辨識雜訊後的書面版本，避免改變個案事實。
@@ -393,6 +406,17 @@ _TRAD_TO_SIMP = str.maketrans({
     "費": "费", "類": "类", "別": "别", "術": "术", "護": "护", "計": "计", "劃": "划",
 })
 
+_CASE_SIMP_TO_TRAD = {
+    "客户": "客戶", "内地": "內地", "保险": "保險", "理赔": "理賠",
+    "资料": "資料", "签单": "簽單", "保费": "保費", "储蓄": "儲蓄",
+    "医疗": "醫療", "危疾": "危疾", "寿险": "壽險", "资产": "資產",
+    "规划": "規劃", "账户": "帳戶", "现金": "現金", "现有": "現有",
+    "退休": "退休", "医院": "醫院", "费用": "費用", "金额": "金額",
+    "说明": "說明", "选择": "選擇", "比较": "比較", "发现": "發現",
+    "问题": "問題", "时间": "時間", "过程": "過程", "结果": "結果",
+    "建议": "建議", "资料": "資料", "提供": "提供", "内容": "內容",
+}
+
 
 def resolve_library(value):
     """Return the real library folder name, or None if not allowed."""
@@ -524,6 +548,10 @@ def _written_case_text(value, limit=6000):
     if not text:
         return ""
     replacements = (
+        ("是他们美容院的一个老师", ""),
+        ("是他們美容院的一個老師", ""),
+        ("（该段录音只有「就这两个都可以」，无有效信息）", ""),
+        ("（該段錄音只有「就這兩個都可以」，無有效資訊）", ""),
         ("我哋", "我們"), ("你哋", "你們"), ("佢哋", "他們"),
         ("同埋", "以及"), ("跟住", "其後"), ("畀返", "提供給"),
         ("畀", "給"), ("喺", "在"), ("冇", "沒有"), ("唔", "不"),
@@ -531,14 +559,27 @@ def _written_case_text(value, limit=6000):
         ("係", "是"), ("嗰", "該"), ("呢個", "這個"),
         ("點解", "為甚麼"), ("有冇", "有沒有"), ("啲", "一些"),
         ("agent", "代理人"), ("presentation", "方案說明"),
-        ("ok", "即可"),
+        ("ok", "即可"), ("OK", "即可"),
+        ("cold call", "主動聯絡"), ("one time closing", "一次促成"),
+        ("summary", "摘要"),
+        ("其实", ""), ("其實", ""), ("就是", "是"),
+        ("然后", "其後"), ("然後", "其後"), ("我觉得", "代理人認為"),
+        ("我覺得", "代理人認為"), ("录音", "原資料"), ("錄音", "原資料"),
     )
     for source, target in replacements:
         text = text.replace(source, target)
     text = re.sub(r"(?:㗎喇|㗎啦|㗎|咋嘛|咋|啦|囉|喎|呀|吖)(?=\s|$|[，。！？])", "", text)
     text = re.sub(r"(?:^|[，。！？\s])(?:咁|即係|其實呢)(?=[，。！？\s])", " ", text)
+    text = re.sub(r"（[^）]*(?:未录制|未錄製)[^）]*）", "", text)
+    text = re.sub(r"[^。！？；]*?(?:未录制|未錄製)[^。！？；]*", "", text)
     text = re.sub(r"([，。！？])(?:\s*[，。！？])+", r"\1", text)
     text = re.sub(r"[ \t]+", " ", text).strip(" ，")
+    if text in ("未录制", "未錄製", "无有效内容", "無有效內容"):
+        return ""
+    if _S2T is not None:
+        text = _S2T.convert(text)
+    for source, target in _CASE_SIMP_TO_TRAD.items():
+        text = text.replace(source, target)
     return text[:limit]
 
 
@@ -556,9 +597,12 @@ def _apply_signing_editorial(item):
     override = _SIGNING_EDITORIAL_OVERRIDES.get(canonical_id, {})
     for key in ("caseSummary", "advice"):
         if override.get(key):
-            result[key] = override[key]
+            result[key] = _written_case_text(override[key])
     if override.get("stages"):
-        result["stages"].update(override["stages"])
+        result["stages"].update({
+            key: _written_case_text(value)
+            for key, value in override["stages"].items()
+        })
     return result
 
 
@@ -640,19 +684,38 @@ def _public_claim(case):
 
 def load_claim_cases(force=False):
     """Fetch the formal questionnaire, caching briefly for fast local use."""
+    if WORKBENCH_DATA_MODE != "remote":
+        return _load_local_claim_cases()
     now = time.time()
     with _claims_lock:
         if not force and _claims_cache["cases"] and now - _claims_cache["at"] < 300:
             return list(_claims_cache["cases"])
     request = Request(CLAIMS_CASES_URL, headers={"User-Agent": "AIA-Local-Workbench/1.0"})
-    with urlopen(request, timeout=12) as response:
-        payload = json.loads(response.read().decode("utf-8"))
+    try:
+        with urlopen(request, timeout=12) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+    except Exception:
+        return _load_local_claim_cases()
     raw_cases = payload.get("data") if isinstance(payload, dict) else []
     cases = [_public_claim(item) for item in raw_cases or []
              if isinstance(item, dict) and not _is_test_claim(item)]
     cases.sort(key=lambda item: item["submittedAt"], reverse=True)
     with _claims_lock:
         _claims_cache.update({"at": now, "cases": cases})
+    return list(cases)
+
+
+def _load_local_claim_cases():
+    """Load the reviewed, sanitized claims cache without any network call."""
+    try:
+        payload = json.loads(CLAIMS_CASE_CACHE_FILE.read_text(encoding="utf-8"))
+        cases = payload.get("cases", []) if isinstance(payload, dict) else []
+        cases = [dict(item) for item in cases if isinstance(item, dict)]
+        cases.sort(key=lambda item: int(item.get("submittedAt") or 0), reverse=True)
+    except (OSError, ValueError, TypeError):
+        cases = []
+    with _claims_lock:
+        _claims_cache.update({"at": time.time(), "cases": cases})
     return list(cases)
 
 
@@ -732,6 +795,60 @@ def _public_signing_case(case):
     return _apply_signing_editorial(item)
 
 
+def _attach_local_signing_transcripts(cases):
+    """Attach local, reviewable audio transcripts without replacing case facts."""
+    local_cases = {}
+    if SIGNING_CASE_CACHE_FILE.is_file():
+        try:
+            cached_payload = json.loads(SIGNING_CASE_CACHE_FILE.read_text(encoding="utf-8"))
+            local_cases = {
+                item.get("id"): item
+                for item in cached_payload.get("cases", [])
+                if isinstance(item, dict) and item.get("id")
+            }
+        except (OSError, ValueError, TypeError):
+            local_cases = {}
+    if not SIGNING_TRANSCRIPTS_FILE.is_file():
+        return [dict(local_cases.get(item.get("id"), item)) for item in cases]
+    try:
+        payload = json.loads(SIGNING_TRANSCRIPTS_FILE.read_text(encoding="utf-8"))
+        recordings = payload.get("recordings") if isinstance(payload, dict) else []
+    except (OSError, ValueError, TypeError):
+        return cases
+    grouped = {}
+    for recording in recordings or []:
+        if not isinstance(recording, dict) or not recording.get("caseId"):
+            continue
+        grouped.setdefault(recording["caseId"], []).append(recording)
+    output = []
+    for case in cases:
+        result = dict(case)
+        reviewed = local_cases.get(case.get("id"))
+        if reviewed:
+            for key in ("caseSummary", "advice", "stages", "recordings", "audioTranscripts", "transcriptionSource", "pdfReviewNumber"):
+                if key in reviewed:
+                    result[key] = reviewed[key]
+        local = sorted(grouped.get(case.get("id"), []), key=lambda item: int(item.get("recordingNo", 0)))
+        if local:
+            result["recordings"] = local
+        result.setdefault("recordings", [])
+        attached = {
+            item.get("section"): {
+                "text": item.get("text", ""),
+                "segments": item.get("segments", []),
+                "audioUrl": item.get("audioUrl", ""),
+                "language": item.get("language", "zh"),
+                "status": item.get("status", ""),
+            }
+            for item in local
+            if item.get("section")
+        }
+        if attached:
+            result["audioTranscripts"] = {**(result.get("audioTranscripts") or {}), **attached}
+        output.append(result)
+    return output
+
+
 def _signing_case_signature(case):
     """Identify exact questionnaire resubmissions while ignoring id and time."""
     payload = {
@@ -745,13 +862,18 @@ def _signing_case_signature(case):
 
 def load_signing_cases(force=False):
     """Fetch the formal signing questionnaire with a short local cache."""
+    if WORKBENCH_DATA_MODE != "remote":
+        return _load_local_signing_cases()
     now = time.time()
     with _signing_lock:
         if not force and _signing_cache["cases"] and now - _signing_cache["at"] < 300:
             return list(_signing_cache["cases"])
     request = Request(SIGNING_CASES_URL, headers={"User-Agent": "AIA-Local-Workbench/1.0"})
-    with urlopen(request, timeout=12) as response:
-        payload = json.loads(response.read().decode("utf-8"))
+    try:
+        with urlopen(request, timeout=12) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+    except Exception:
+        return _load_local_signing_cases()
     raw_cases = payload.get("data") if isinstance(payload, dict) else []
     eligible = [item for item in raw_cases or []
                 if isinstance(item, dict) and not _is_test_signing_case(item)]
@@ -768,8 +890,31 @@ def load_signing_cases(force=False):
         seen.add(signature)
         cases.append(_public_signing_case(item))
     cases.sort(key=lambda item: item["submittedAt"], reverse=True)
+    cases = _attach_local_signing_transcripts(cases)
+    # Apply the same final written-language pass after local reviewed data is
+    # overlaid; otherwise the cache could reintroduce the raw questionnaire
+    # wording after the remote case had already been cleaned.
+    cases = [_apply_signing_editorial(item) for item in cases]
     with _signing_lock:
         _signing_cache.update({"at": now, "cases": cases})
+    return list(cases)
+
+
+def _load_local_signing_cases():
+    """Load the reviewed, sanitized signing-case cache without networking."""
+    try:
+        payload = json.loads(SIGNING_CASE_CACHE_FILE.read_text(encoding="utf-8"))
+        cases = payload.get("cases", []) if isinstance(payload, dict) else []
+        cases = [
+            _apply_signing_editorial(dict(item))
+            for item in cases
+            if isinstance(item, dict)
+        ]
+        cases.sort(key=lambda item: int(item.get("submittedAt") or 0), reverse=True)
+    except (OSError, ValueError, TypeError):
+        cases = []
+    with _signing_lock:
+        _signing_cache.update({"at": time.time(), "cases": cases})
     return list(cases)
 
 
@@ -779,6 +924,7 @@ class AppHandler(SimpleHTTPRequestHandler):
         ".mjs": "application/javascript",
         ".vtt": "text/vtt; charset=utf-8",
         ".json": "application/json; charset=utf-8",
+        ".webm": "audio/webm",
     }
 
     def __init__(self, *args, **kwargs):
@@ -868,7 +1014,7 @@ class AppHandler(SimpleHTTPRequestHandler):
             self.send_json({
                 "ok": True,
                 "service": "aia-ai-workbench",
-                "mode": "internal-no-login",
+                "mode": f"internal-no-login-{WORKBENCH_DATA_MODE}-data",
                 "timestamp": int(time.time() * 1000),
             })
             return
@@ -900,7 +1046,7 @@ class AppHandler(SimpleHTTPRequestHandler):
             self.send_json({
                 "cases": cases,
                 "count": len(cases),
-                "source": CLAIMS_SITE_ROOT,
+                "source": "local-cache" if WORKBENCH_DATA_MODE != "remote" else CLAIMS_SITE_ROOT,
                 "updatedAt": int(time.time() * 1000),
             })
         except Exception as exc:
@@ -921,7 +1067,7 @@ class AppHandler(SimpleHTTPRequestHandler):
             self.send_json({
                 "cases": cases,
                 "count": len(cases),
-                "source": SIGNING_SITE_ROOT,
+                "source": "local-cache" if WORKBENCH_DATA_MODE != "remote" else SIGNING_SITE_ROOT,
                 "updatedAt": int(time.time() * 1000),
             })
         except Exception as exc:

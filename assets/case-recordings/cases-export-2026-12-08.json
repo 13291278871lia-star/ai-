@@ -1,0 +1,3899 @@
+[
+  {
+    "id": "case_1796717791500_b5w72",
+    "created_at": 1796717791500,
+    "agent_name": "may shi",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "26-35",
+      "customer_type": [
+        "家庭支柱（有年幼子女）"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "完全冇保障",
+      "product_types": [
+        "危疾",
+        "储蓄/年金"
+      ],
+      "annual_premium": "5-10万",
+      "deal_timeline": "3个月以上",
+      "has_objection": "有",
+      "objections": [
+        "擔心理賠/唔信任"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "未簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "佢眼睛安排好時間就是當有手繩或者朋友幫忙去做一個轉介紹客戶是會更加的新增都更加的高但是由於要了解或者是需要來香港需要安排時間所以所有的心情都是會的但是現在客戶已經確定了應該聖誕節要趁著聖誕的時候過來香港旅遊順便一起了解",
+      "advice_for_newcomers": "就是不要放過任何聚會就是包括出去買東西也好或者去美容院好或者就是哪怕去做個頭髮什麼都好要多點跟朋友交流讓大家都知道你是做什麼行業的就是一定高達去說才能有更好的認識扣的一個方法"
+    },
+    "editable_transcription": {
+      "before": "可不是去美容院然後裝美總的時候認識的是他們每種面的一個老師然後老闆娘因為每屬於老闆娘也在這香港這裡配置了所以就老闆娘就有和他說了一下他的小孩呀他的保險都是在香港這邊走走了水買到然後就直接進入主題",
+      "during-need": "因為客物本身就有小孩而且大人小孩都沒有配置但他聽到美容院老闆娘為自己跟家長都配最好的時候其實自己其實一早已經有這個想法這是沒找到還是的人去問所以就當聽到有任何的人介紹的時候就很相信的想著怎麼去做一個配置",
+      "during-objection": "其實客戶就是對香港保險的不認識還有對怎麼配置或者給小孩或者給自己怎麼配置還不夠認識擔心香港保險你陪麻煩或者到時候怎麼去清單這些都不夠了解然後當他聽到他的朋友是怎麼樣一個配置怎麼樣的保險的一個優勢之後就沒了這個顧慮",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796717434165",
+        "duration": 33
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796717487381",
+        "duration": 35
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1796717545748",
+        "duration": 49
+      },
+      {
+        "section": "during-signing",
+        "recordingId": "rec_during-signing_1796717589297",
+        "duration": 1
+      },
+      {
+        "section": "sign-result",
+        "recordingId": "rec_sign-result_1796717596732",
+        "duration": 2
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "33",
+        "group_id": "rec_1796717789416_j9wnv",
+        "key": "recordings/rec_1796717789416_j9wnv/file_0_943a1737.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796717789416_j9wnv%2Ffile_0_943a1737.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "35",
+        "group_id": "rec_1796717789416_j9wnv",
+        "key": "recordings/rec_1796717789416_j9wnv/file_1_35ac1c6b.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796717789416_j9wnv%2Ffile_1_35ac1c6b.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "49",
+        "group_id": "rec_1796717789416_j9wnv",
+        "key": "recordings/rec_1796717789416_j9wnv/file_2_fb962fde.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796717789416_j9wnv%2Ffile_2_fb962fde.webm"
+      },
+      {
+        "section": "during-signing",
+        "duration": "1",
+        "group_id": "rec_1796717789416_j9wnv",
+        "key": "recordings/rec_1796717789416_j9wnv/file_3_0b7e226c.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796717789416_j9wnv%2Ffile_3_0b7e226c.webm"
+      },
+      {
+        "section": "sign-result",
+        "duration": "2",
+        "group_id": "rec_1796717789416_j9wnv",
+        "key": "recordings/rec_1796717789416_j9wnv/file_4_a069e048.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796717789416_j9wnv%2Ffile_4_a069e048.webm"
+      }
+    ],
+    "submitted_at": 1796717791500,
+    "key": "insurance-cases/case_1796717791500_b5w72_2e042d31.json"
+  },
+  {
+    "id": "case_1796717272174_fh5vf",
+    "created_at": 1796717272174,
+    "agent_name": "may shi",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "36-45",
+      "customer_type": [
+        "内地客户"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "周年保單回顧",
+      "prior_coverage": "有部分保障",
+      "product_types": [
+        "储蓄/年金"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "1个月内",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "同上",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "就是中年給客戶做保單回顧的時候再叫留中知道客戶有一筆錢準備去炒股然後就跟著這個話題給他做了保單回顧之前已經買了公司的理財處然後再做保單回過的時候客戶會發現就是處事跟股票的一個區別出事他本來是想這把這個錢拿去炒股後來還是想著安穩的放在保險公司做一個配置",
+      "during-need": "客戶的錢本來是想草果醬多一點而外的但是但就留這張發現客戶對照顧一點都不了解再這個情況之下對炒股怎麼他這裡就是對炒股的只是一點都不了解然後我就再給他大概講了一下之後客戶還是放在保險的戶口裡面比分股票裡面更好所以就選擇了",
+      "during-objection": "",
+      "during-signing": "",
+      "after": "就是客戶清單之後發現他新的這一份跟橘的那一份的那個退保價格之前的那一方會更好所以就會有一些疑問單單也是看到了就是我們產品的一個好處所以不只是現在還會考慮就是會把房子賣了再加大",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796717065849",
+        "duration": 38
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796717121464",
+        "duration": 47
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1796717239619",
+        "duration": 42
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "38",
+        "group_id": "rec_1796717270287_7t6fw",
+        "key": "recordings/rec_1796717270287_7t6fw/file_0_53a7c8f0.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796717270287_7t6fw%2Ffile_0_53a7c8f0.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "47",
+        "group_id": "rec_1796717270287_7t6fw",
+        "key": "recordings/rec_1796717270287_7t6fw/file_1_61e7dd4d.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796717270287_7t6fw%2Ffile_1_61e7dd4d.webm"
+      },
+      {
+        "section": "after",
+        "duration": "42",
+        "group_id": "rec_1796717270287_7t6fw",
+        "key": "recordings/rec_1796717270287_7t6fw/file_2_b36242e3.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796717270287_7t6fw%2Ffile_2_b36242e3.webm"
+      }
+    ],
+    "submitted_at": 1796717272174,
+    "key": "insurance-cases/case_1796717272174_fh5vf_b9bd50cc.json"
+  },
+  {
+    "id": "case_1796716914661_1h8ug",
+    "created_at": 1796716914661,
+    "agent_name": "may shi",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "46-55",
+      "customer_type": [
+        "子女已成年"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "活動/講座",
+      "old_customer_scene": "",
+      "prior_coverage": "有其他公司保單",
+      "product_types": [
+        "储蓄/年金"
+      ],
+      "annual_premium": "3-5万",
+      "deal_timeline": "2周内",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [
+        "危疾",
+        "儲蓄/年金"
+      ],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "就是兩年前以前的機會然後去英國旅遊認識的你對母女然後回來之後就一直沒怎麼聯繫但是已經加了微信但是那就是平時有發一些朋友圈或只是聊天他都有點讚然後就剛好請兩天他就點了一個站點了一個站之後呢我就給他發了一個聊天就問好的一個聊天然後客戶就說了剛好的情一天他就過來的香港再加打這邊想做定存然後就給炸彈那邊的銀行就消了去買了保存的一個五年遇著所以就因為這個原因所以我們就約了今天再公司見面然後給他想試做一下一個推薦跟介紹後來後了解的之後就選擇了在我們有班這邊就把做了也是做了一個五年的預繳",
+      "advice_for_newcomers": "就是建議就是多跟客戶交流多聊天然後不要想著見了客戶最就會有什麼一定會買單或者是其他房建議的關係然後再重複的事求給他去做一個配置因為很多客戶在銀行或者是在其他地方聽了其實都沒有覺得很好很好的一個建議或者是真正給科技規劃所以他就在銀行就買了但是呢其實我們再給客戶的收藏客戶知道自己的事情在哪裡站去考慮但是不要只馬上有成就還需要先給我做好規劃應該差不多吧"
+    },
+    "editable_transcription": {
+      "before": "大概是兩年前去英國旅遊社等我去英國旅遊這個不對旅遊團裡面認識的然後呢",
+      "during-need": "",
+      "during-objection": "",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796716717218",
+        "duration": 24
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "24",
+        "group_id": "rec_1796716913907_xjzkt",
+        "key": "recordings/rec_1796716913907_xjzkt/file_0_7e3d51cf.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796716913907_xjzkt%2Ffile_0_7e3d51cf.webm"
+      }
+    ],
+    "submitted_at": 1796716914661,
+    "key": "insurance-cases/case_1796716914661_1h8ug_26b0580f.json"
+  },
+  {
+    "id": "case_1796715912301_zj0id",
+    "created_at": 1796715912301,
+    "agent_name": "helen Ho",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "36-45",
+      "customer_type": [
+        "企业主/自雇"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "完全冇保障",
+      "product_types": [
+        "危疾",
+        "储蓄/年金"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "3个月以上",
+      "has_objection": "有",
+      "objections": [
+        "要再診/時機未到"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "未簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "其實總者",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "這個客戶是但是來香港旅行的時候你朋友介紹大家就要填氹到來的然後很快就做了個回房去得太公司但是可能我會自己玩然後搞到現在看再考慮但是句的為什麼有沒有問題的重要",
+      "during-need": "",
+      "during-objection": "美股為什麼",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796715757116",
+        "duration": 39
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796715807299",
+        "duration": 42
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1796715856114",
+        "duration": 41
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "39",
+        "group_id": "rec_1796715910655_ghycp",
+        "key": "recordings/rec_1796715910655_ghycp/file_0_8c3b3d92.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796715910655_ghycp%2Ffile_0_8c3b3d92.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "42",
+        "group_id": "rec_1796715910655_ghycp",
+        "key": "recordings/rec_1796715910655_ghycp/file_1_593ccc32.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796715910655_ghycp%2Ffile_1_593ccc32.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "41",
+        "group_id": "rec_1796715910655_ghycp",
+        "key": "recordings/rec_1796715910655_ghycp/file_2_d820557e.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796715910655_ghycp%2Ffile_2_d820557e.webm"
+      }
+    ],
+    "submitted_at": 1796715912301,
+    "key": "insurance-cases/case_1796715912301_zj0id_ab55e5d5.json"
+  },
+  {
+    "id": "case_1796715450535_fu3ji",
+    "created_at": 1796715450535,
+    "agent_name": "helen Ho",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "36-45",
+      "customer_type": [
+        "企业主/自雇"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "其他場景",
+      "prior_coverage": "有部分保障",
+      "product_types": [
+        "储蓄/年金"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "1个月内",
+      "has_objection": "有",
+      "objections": [
+        "想比較其他公司"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "就是這樣可以說裡面有錢就要自己一點然後就也不怕問他因為到這個客我就是還是鼓起勇氣問他你考慮的是什麼原因所以為別人給他的什麼回購很高後來我們就我們公司",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "許朋友介紹的但是還比較簡單但是見面的時候就聊結到他我介紹人就跟我講啦做一個規劃",
+      "during-need": "就是他這個需要就是因為太太",
+      "during-objection": "",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796715277668",
+        "duration": 64
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796715296398",
+        "duration": 11
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1796715370465",
+        "duration": 69
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "64",
+        "group_id": "rec_1796715448780_h6pa9",
+        "key": "recordings/rec_1796715448780_h6pa9/file_0_72758834.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796715448780_h6pa9%2Ffile_0_72758834.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "11",
+        "group_id": "rec_1796715448780_h6pa9",
+        "key": "recordings/rec_1796715448780_h6pa9/file_1_8d016653.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796715448780_h6pa9%2Ffile_1_8d016653.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "69",
+        "group_id": "rec_1796715448780_h6pa9",
+        "key": "recordings/rec_1796715448780_h6pa9/file_2_40ebcf0f.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796715448780_h6pa9%2Ffile_2_40ebcf0f.webm"
+      }
+    ],
+    "submitted_at": 1796715450535,
+    "key": "insurance-cases/case_1796715450535_fu3ji_03b15be6.json"
+  },
+  {
+    "id": "case_1796715121853_z0yu0",
+    "created_at": 1796715121853,
+    "agent_name": "helen Ho",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "36-45",
+      "customer_type": [
+        "内地客户"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "活動/講座",
+      "old_customer_scene": "",
+      "prior_coverage": "完全冇保障",
+      "product_types": [
+        "储蓄/年金"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "3个月以上",
+      "has_objection": "有",
+      "objections": [
+        "要問屋企人"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "未簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "同姐姐也還是保持嗎",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "有一個非常有錢的腦就是他的先生吧",
+      "during-need": "因為這個客不然當時是覺得他們都體能賺錢的還有他身邊的朋友已經是給孩子買個大概想買我就是別人都有那你的孩子",
+      "during-objection": "最好啦其實這個客人不是因為三年沒有好了以後過來過來但是他的買好漂亮好了13號天中發現原來他所謂的先生全是跟他並沒有做這個結婚的動作所以不就是當時他先是反對嗎所以我將這個就轉接的讓他自己你他目前這個情況讓他自己為小孩子來才",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796714869316",
+        "duration": 42
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796714915922",
+        "duration": 34
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1796714988719",
+        "duration": 62
+      },
+      {
+        "section": "sign-result",
+        "recordingId": "rec_sign-result_1796714997397",
+        "duration": 1
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "42",
+        "group_id": "rec_1796715120279_z7xyd",
+        "key": "recordings/rec_1796715120279_z7xyd/file_0_5dabd5ac.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796715120279_z7xyd%2Ffile_0_5dabd5ac.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "34",
+        "group_id": "rec_1796715120279_z7xyd",
+        "key": "recordings/rec_1796715120279_z7xyd/file_1_1cf41336.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796715120279_z7xyd%2Ffile_1_1cf41336.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "62",
+        "group_id": "rec_1796715120279_z7xyd",
+        "key": "recordings/rec_1796715120279_z7xyd/file_2_41c6fbe4.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796715120279_z7xyd%2Ffile_2_41c6fbe4.webm"
+      },
+      {
+        "section": "sign-result",
+        "duration": "1",
+        "group_id": "rec_1796715120279_z7xyd",
+        "key": "recordings/rec_1796715120279_z7xyd/file_3_dfed0c3f.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796715120279_z7xyd%2Ffile_3_dfed0c3f.webm"
+      }
+    ],
+    "submitted_at": 1796715121853,
+    "key": "insurance-cases/case_1796715121853_z0yu0_53ba827a.json"
+  },
+  {
+    "id": "case_1796714749182_lp60v",
+    "created_at": 1796714749182,
+    "agent_name": "helen Ho",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "36-45",
+      "customer_type": [
+        "家庭支柱（有年幼子女）"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "只有公司團體醫療",
+      "product_types": [
+        "寿险"
+      ],
+      "annual_premium": "一次性繳付",
+      "deal_timeline": "3个月以上",
+      "has_objection": "有",
+      "objections": [
+        "覺得自己唔需要"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "未簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "這個因為他的先生覺得自己又是說他一切是沒有這個保險意思的這幾次我見到他得很多次他的是很喜歡啦就是你很認同所以這一個case一定要見到他先生才能出成這個蛋所以現在我基本上都是在約先生這是太太有事就沒有見到那麼這個月的12號就終於到了先生從沒有意思到肯接受來聽一下所以這些",
+      "advice_for_newcomers": "其實每個case真的就要多了多天多見因為你聊你們聊一次就會對家庭的不然的話很多一個因為你有的東西很多你沒有現那麼知道要留有"
+    },
+    "editable_transcription": {
+      "before": "因為他畢竟是一個家庭的自助而且他是一個做就是比較公是企業的上次副總裁的力的但是暫時的人有賺錢的你的製作他用腦還是加班用老還是聽挺多的所以他做家裡的經濟次數還是比較重要吧因為他們他因為他的問你有什麼省市的話最整個家裡面的打機都聽到所以我覺得這條命還是比較重要做一個這個我們公司",
+      "during-need": "就是看到跟他的聊天的時候發現他老公平能賺的然後再去壓力很大的會因為看到很多年輕的人都會脫髮很多他沒有想到他但是單單一下就到家了改變所以從他太太自理外月出來的所以太太也是認同這個的",
+      "during-objection": "",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796714563385",
+        "duration": 67
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796714621236",
+        "duration": 49
+      },
+      {
+        "section": "sign-result",
+        "recordingId": "rec_sign-result_1796714656218",
+        "duration": 2
+      }
+    ],
+    "recordings": [
+      {
+        "section": "sign-result",
+        "duration": "2",
+        "group_id": "rec_1796714748821_ymkkn",
+        "key": "recordings/rec_1796714748821_ymkkn/file_0_fca83ae9.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796714748821_ymkkn%2Ffile_0_fca83ae9.webm"
+      }
+    ],
+    "submitted_at": 1796714749182,
+    "key": "insurance-cases/case_1796714749182_lp60v_31ac6315.json"
+  },
+  {
+    "id": "case_1796714746937_g0dci",
+    "created_at": 1796714746937,
+    "agent_name": "helen Ho",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "36-45",
+      "customer_type": [
+        "家庭支柱（有年幼子女）"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "只有公司團體醫療",
+      "product_types": [
+        "寿险"
+      ],
+      "annual_premium": "一次性繳付",
+      "deal_timeline": "3个月以上",
+      "has_objection": "有",
+      "objections": [
+        "覺得自己唔需要"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "未簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "這個因為他的先生覺得自己又是說他一切是沒有這個保險意思的這幾次我見到他得很多次他的是很喜歡啦就是你很認同所以這一個case一定要見到他先生才能出成這個蛋所以現在我基本上都是在約先生這是太太有事就沒有見到那麼這個月的12號就終於到了先生從沒有意思到肯接受來聽一下所以這些",
+      "advice_for_newcomers": "其實每個case真的就要多了多天多見因為你聊你們聊一次就會對家庭的不然的話很多一個因為你有的東西很多你沒有現那麼知道要留有"
+    },
+    "editable_transcription": {
+      "before": "因為他畢竟是一個家庭的自助而且他是一個做就是比較公是企業的上次副總裁的力的但是暫時的人有賺錢的你的製作他用腦還是加班用老還是聽挺多的所以他做家裡的經濟次數還是比較重要吧因為他們他因為他的問你有什麼省市的話最整個家裡面的打機都聽到所以我覺得這條命還是比較重要做一個這個我們公司",
+      "during-need": "就是看到跟他的聊天的時候發現他老公平能賺的然後再去壓力很大的會因為看到很多年輕的人都會脫髮很多他沒有想到他但是單單一下就到家了改變所以從他太太自理外月出來的所以太太也是認同這個的",
+      "during-objection": "",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796714563385",
+        "duration": 67
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796714621236",
+        "duration": 49
+      },
+      {
+        "section": "sign-result",
+        "recordingId": "rec_sign-result_1796714656218",
+        "duration": 2
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "67",
+        "group_id": "rec_1796714745888_y7ss9",
+        "key": "recordings/rec_1796714745888_y7ss9/file_0_984cc604.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796714745888_y7ss9%2Ffile_0_984cc604.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "49",
+        "group_id": "rec_1796714745888_y7ss9",
+        "key": "recordings/rec_1796714745888_y7ss9/file_1_d0700247.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796714745888_y7ss9%2Ffile_1_d0700247.webm"
+      },
+      {
+        "section": "sign-result",
+        "duration": "2",
+        "group_id": "rec_1796714745888_y7ss9",
+        "key": "recordings/rec_1796714745888_y7ss9/file_2_ce52df93.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796714745888_y7ss9%2Ffile_2_ce52df93.webm"
+      }
+    ],
+    "submitted_at": 1796714746937,
+    "key": "insurance-cases/case_1796714746937_g0dci_e1ba1fdb.json"
+  },
+  {
+    "id": "case_1796714302583_kkh9r",
+    "created_at": 1796714302583,
+    "agent_name": "chuk ping",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "26-35",
+      "customer_type": [
+        "家庭支柱（有年幼子女）"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "有其他公司保單",
+      "product_types": [
+        "危疾",
+        "储蓄/年金"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "一次见面即签",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [
+        "危疾",
+        "儲蓄/年金"
+      ],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "老客户对客户要有耐心然后有一有的时候偶尔会打电话去问候一下联络一下感情这些感情投资还是有有效果的",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "",
+      "during-need": "",
+      "during-objection": "",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796714136600",
+        "duration": 17
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796714165131",
+        "duration": 16
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1796714194467",
+        "duration": 23
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1796714235867",
+        "duration": 31
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "17",
+        "group_id": "rec_1796714301156_xoy91",
+        "key": "recordings/rec_1796714301156_xoy91/file_0_9d9b33bc.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796714301156_xoy91%2Ffile_0_9d9b33bc.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "16",
+        "group_id": "rec_1796714301156_xoy91",
+        "key": "recordings/rec_1796714301156_xoy91/file_1_b7847293.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796714301156_xoy91%2Ffile_1_b7847293.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "23",
+        "group_id": "rec_1796714301156_xoy91",
+        "key": "recordings/rec_1796714301156_xoy91/file_2_eba391a2.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796714301156_xoy91%2Ffile_2_eba391a2.webm"
+      },
+      {
+        "section": "after",
+        "duration": "31",
+        "group_id": "rec_1796714301156_xoy91",
+        "key": "recordings/rec_1796714301156_xoy91/file_3_c119869f.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796714301156_xoy91%2Ffile_3_c119869f.webm"
+      }
+    ],
+    "submitted_at": 1796714302583,
+    "key": "insurance-cases/case_1796714302583_kkh9r_64cc669d.json"
+  },
+  {
+    "id": "case_1796714010223_afzud",
+    "created_at": 1796714010223,
+    "agent_name": "chuk ping",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "26-35",
+      "customer_type": [
+        "年轻单身/新婚"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "有其他公司保單",
+      "product_types": [
+        "危疾",
+        "储蓄/年金"
+      ],
+      "annual_premium": "3-5万",
+      "deal_timeline": "一次见面即签",
+      "has_objection": "有",
+      "objections": [
+        "擔心理賠/唔信任"
+      ],
+      "other_insurance_types": [
+        "危疾",
+        "醫療"
+      ],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "就是有些人说他很紧张啊经济很紧张啊买不买不起保险啊但是也也不要放弃就是小单也要买两张吗给自己有个保障",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "",
+      "during-need": "",
+      "during-objection": "",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796713578131",
+        "duration": 32
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796713623347",
+        "duration": 33
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1796713669580",
+        "duration": 30
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1796713946346",
+        "duration": 0
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "32",
+        "group_id": "rec_1796714008512_ojrjn",
+        "key": "recordings/rec_1796714008512_ojrjn/file_0_0dd28e4f.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796714008512_ojrjn%2Ffile_0_0dd28e4f.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "33",
+        "group_id": "rec_1796714008512_ojrjn",
+        "key": "recordings/rec_1796714008512_ojrjn/file_1_acd9550c.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796714008512_ojrjn%2Ffile_1_acd9550c.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "30",
+        "group_id": "rec_1796714008512_ojrjn",
+        "key": "recordings/rec_1796714008512_ojrjn/file_2_bb526607.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796714008512_ojrjn%2Ffile_2_bb526607.webm"
+      },
+      {
+        "section": "after",
+        "duration": "0",
+        "group_id": "rec_1796714008512_ojrjn",
+        "key": "recordings/rec_1796714008512_ojrjn/file_3_ceb787a3.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796714008512_ojrjn%2Ffile_3_ceb787a3.webm"
+      }
+    ],
+    "submitted_at": 1796714010223,
+    "key": "insurance-cases/case_1796714010223_afzud_1ef8b32d.json"
+  },
+  {
+    "id": "case_1796713370498_021nx",
+    "created_at": 1796713370498,
+    "agent_name": "chuk ping",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "36-45",
+      "customer_type": [
+        "企业主/自雇"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "有其他公司保單",
+      "product_types": [
+        "危疾",
+        "储蓄/年金"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "1个月内",
+      "has_objection": "冇",
+      "objections": [
+        "幾乎冇異議，好順利"
+      ],
+      "other_insurance_types": [
+        "危疾",
+        "儲蓄/年金"
+      ],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "就是不要想到那个客户的户籍在其他地方就尝试下做就算保费贵一点也要尽量分析一下对比一下这两张单成交",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "",
+      "during-need": " 因为他也是比较会花钱的人不存钱我就说他逼自己一把让自己存在钱明天存钱就就要给他分析",
+      "during-objection": "",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796713119381",
+        "duration": 24
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796713141481",
+        "duration": 13
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1796713200848",
+        "duration": 24
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "24",
+        "group_id": "rec_1796713369232_jfwn6",
+        "key": "recordings/rec_1796713369232_jfwn6/file_0_150e2502.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796713369232_jfwn6%2Ffile_0_150e2502.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "13",
+        "group_id": "rec_1796713369232_jfwn6",
+        "key": "recordings/rec_1796713369232_jfwn6/file_1_6055e269.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796713369232_jfwn6%2Ffile_1_6055e269.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "24",
+        "group_id": "rec_1796713369232_jfwn6",
+        "key": "recordings/rec_1796713369232_jfwn6/file_2_54719d92.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796713369232_jfwn6%2Ffile_2_54719d92.webm"
+      }
+    ],
+    "submitted_at": 1796713370498,
+    "key": "insurance-cases/case_1796713370498_021nx_2a21b9ac.json"
+  },
+  {
+    "id": "case_1796712855097_bfbcw",
+    "created_at": 1796712855097,
+    "agent_name": "Helen Lui",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "36-45",
+      "customer_type": [
+        "家庭支柱（有年幼子女）"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "周年保單回顧",
+      "prior_coverage": "只有公司團體醫療",
+      "product_types": [
+        "危疾"
+      ],
+      "annual_premium": "1-3万",
+      "deal_timeline": "3个月以上",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "總結就係其實有好多人香港有好多客呢香港嘅客係離開咗香港嘅咁呢但係其實呢因為而家確實你同佢哋溝通呀都有好多嘢渠道啦亦都係免費㗎啦即係例如用facetime呀whatsapp話wechat呀呢啲去去做review呢richard係唔係好嘥你時間亦都係唔需要嘥你金錢嘅咁咪keep住同啲客做嗰個關係啦咁因為雖然有好多乞兒如果物但係佢哋亦都有好多嘅屋企人會係香港嘅咁其實你follow得好呢咁referral係會有嘅呢啲客同埋又好似我而家呢個客位呢佢回流呢我都冇諗過佢會回流㗎因為呢就係外國讀書嘛咁原來都會有機會回流咁你有機會做生意咁樣咁所以就算even如果問嘅客呢就都可以好好善用而家嘅網絡工具攞去去同啲客好好咁照顧佢哋嘅單或者做review咁囉",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "我呢個客其實係移民咗去加拿大嘅全家人咁但係佢呢個危疾呢就仲喺我度嘅咁同埋個婦女寶都喺我度咁所以我每年呢都會同佢響嗰個whatsapp度電話review嘅咁因為佢有三個小朋友三個都係加拿大度讀緊書啦咁跟住直到呢近呢一兩年咁就繼續傾開嗰邊點啦佢哋其實已經係pr啦咁呀諗住係咪講緊小朋友大啲響嘅情況呀咁咁佢就反而有一個諗住回流嘅打算咁就同啲小朋友返嚟香港讀書同埋做嘢咁跟住",
+      "during-need": "因為其實佢有三個仔女啦咁三個仔女去當然都係好錫啦咁其實呢最反而最hit到佢呢就係唔係用啲咩好嘅醫療呀而係響香港其實呢冇得揀呀小朋友如果係係即係萬一唔舒服嘅話都係必定去私家醫院如果唔係小朋友要去政府醫院呢都會好辛苦啦咁所以連三個小朋友嚟講呢咁都要去私家醫院呢如果問一有啲乜嘢佢會負擔就好重咁呢個係佢都係擔心嘅咁但係後來佢返到香港喇咁佢就亦都係香港搵到工作喇咁就因為香港公司呢嘅medical呢係包埋佢哋兩公婆同埋個小朋友嘅佢哋兩夫妻個公司嘅medical都包咗佢哋咁佢就開始就諗呀其實佢哋小朋友有兩份medical咁都唔需要去買medical喇咁所以呢我聽到佢呢個嘅concern之後呢咁雖然話自己有一份medical係緊要嘅但係以佢嗰個家庭狀況嚟講呢咁我都同意佢講可以暫時用住佢自己同佢老公公司provide嘅medical畀佢哋先咁所以呢我就直接就打燒咗佢買醫療個念頭我就直接叫佢淨係focus去買危疾保險因為危疾保險係保終身啦一來供一定年期就已經供完啦同埋佢啲小朋友嘅年齡細嘅話呢其實係可以用個平啲嘅價錢去買可以做定個grounder定個底囉幫啲小朋友咁第時將來都可以用又或者過多幾年你覺得仲有需要幫佢哋買大啲先至再加大啲咁樣咁可能等佢哋大啲呀學費冇咁貴呀又或者又或者係遲啲出嚟做嘢叫佢哋自己供返嘅時候先再加大嗰個危疾都可以但係而家即係起碼可以買咗畀你食先咁佢就好返呢樣嘢嘅",
+      "during-objection": "其實佢嘅意義同埋顧慮都係講緊個危疾係有大病先賠一個筋膜啦咁佢又都覺得個金額唔足以應付嗰個醫療費用啦其實佢自己覺得係有少少呢唔知買嚟做乜嘢嘅即係覺得有少少唔係好實用咁樣咁但係我都要同佢解釋返呢其實危疾呢真係唔係愛嚟去cover你哋嘅醫藥費嘅因為而家今時今日個醫藥費呢係真係唔係一個危疾你會買得足夠額佢cover得到因為醫療費用可以幾個月都得嘅咁但係呢個危疾呢就正正可以呢保障住有啲乜嘢事嘅時候就算你哋唔係身邊你個小朋友嘅生活保障囉即係生活所需嘅費用嘅保障咁呢樣嘢係反而愛嚟保利小朋友呢啲嘢然之後嗰啲醫藥費囉咁佢就",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796712469429",
+        "duration": 69
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796712625446",
+        "duration": 136
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1796712701315",
+        "duration": 64
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "69",
+        "group_id": "rec_1796712853350_hdyr3",
+        "key": "recordings/rec_1796712853350_hdyr3/file_0_e2592bab.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796712853350_hdyr3%2Ffile_0_e2592bab.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "136",
+        "group_id": "rec_1796712853350_hdyr3",
+        "key": "recordings/rec_1796712853350_hdyr3/file_1_4d850f67.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796712853350_hdyr3%2Ffile_1_4d850f67.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "64",
+        "group_id": "rec_1796712853350_hdyr3",
+        "key": "recordings/rec_1796712853350_hdyr3/file_2_85d46909.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796712853350_hdyr3%2Ffile_2_85d46909.webm"
+      }
+    ],
+    "submitted_at": 1796712855097,
+    "key": "insurance-cases/case_1796712855097_bfbcw_cb8b2e07.json"
+  },
+  {
+    "id": "case_1796712848593_dkpn2",
+    "created_at": 1796712848593,
+    "agent_name": "Helen Lui",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "36-45",
+      "customer_type": [
+        "家庭支柱（有年幼子女）"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "周年保單回顧",
+      "prior_coverage": "只有公司團體醫療",
+      "product_types": [
+        "危疾"
+      ],
+      "annual_premium": "1-3万",
+      "deal_timeline": "3个月以上",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "總結就係其實有好多人香港有好多客呢香港嘅客係離開咗香港嘅咁呢但係其實呢因為而家確實你同佢哋溝通呀都有好多嘢渠道啦亦都係免費㗎啦即係例如用facetime呀whatsapp話wechat呀呢啲去去做review呢richard係唔係好嘥你時間亦都係唔需要嘥你金錢嘅咁咪keep住同啲客做嗰個關係啦咁因為雖然有好多乞兒如果物但係佢哋亦都有好多嘅屋企人會係香港嘅咁其實你follow得好呢咁referral係會有嘅呢啲客同埋又好似我而家呢個客位呢佢回流呢我都冇諗過佢會回流㗎因為呢就係外國讀書嘛咁原來都會有機會回流咁你有機會做生意咁樣咁所以就算even如果問嘅客呢就都可以好好善用而家嘅網絡工具攞去去同啲客好好咁照顧佢哋嘅單或者做review咁囉",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "我呢個客其實係移民咗去加拿大嘅全家人咁但係佢呢個危疾呢就仲喺我度嘅咁同埋個婦女寶都喺我度咁所以我每年呢都會同佢響嗰個whatsapp度電話review嘅咁因為佢有三個小朋友三個都係加拿大度讀緊書啦咁跟住直到呢近呢一兩年咁就繼續傾開嗰邊點啦佢哋其實已經係pr啦咁呀諗住係咪講緊小朋友大啲響嘅情況呀咁咁佢就反而有一個諗住回流嘅打算咁就同啲小朋友返嚟香港讀書同埋做嘢咁跟住",
+      "during-need": "因為其實佢有三個仔女啦咁三個仔女去當然都係好錫啦咁其實呢最反而最hit到佢呢就係唔係用啲咩好嘅醫療呀而係響香港其實呢冇得揀呀小朋友如果係係即係萬一唔舒服嘅話都係必定去私家醫院如果唔係小朋友要去政府醫院呢都會好辛苦啦咁所以連三個小朋友嚟講呢咁都要去私家醫院呢如果問一有啲乜嘢佢會負擔就好重咁呢個係佢都係擔心嘅咁但係後來佢返到香港喇咁佢就亦都係香港搵到工作喇咁就因為香港公司呢嘅medical呢係包埋佢哋兩公婆同埋個小朋友嘅佢哋兩夫妻個公司嘅medical都包咗佢哋咁佢就開始就諗呀其實佢哋小朋友有兩份medical咁都唔需要去買medical喇咁所以呢我聽到佢呢個嘅concern之後呢咁雖然話自己有一份medical係緊要嘅但係以佢嗰個家庭狀況嚟講呢咁我都同意佢講可以暫時用住佢自己同佢老公公司provide嘅medical畀佢哋先咁所以呢我就直接就打燒咗佢買醫療個念頭我就直接叫佢淨係focus去買危疾保險因為危疾保險係保終身啦一來供一定年期就已經供完啦同埋佢啲小朋友嘅年齡細嘅話呢其實係可以用個平啲嘅價錢去買可以做定個grounder定個底囉幫啲小朋友咁第時將來都可以用又或者過多幾年你覺得仲有需要幫佢哋買大啲先至再加大啲咁樣咁可能等佢哋大啲呀學費冇咁貴呀又或者又或者係遲啲出嚟做嘢叫佢哋自己供返嘅時候先再加大嗰個危疾都可以但係而家即係起碼可以買咗畀你食先咁佢就好返呢樣嘢嘅",
+      "during-objection": "其實佢嘅意義同埋顧慮都係講緊個危疾係有大病先賠一個筋膜啦咁佢又都覺得個金額唔足以應付嗰個醫療費用啦其實佢自己覺得係有少少呢唔知買嚟做乜嘢嘅即係覺得有少少唔係好實用咁樣咁但係我都要同佢解釋返呢其實危疾呢真係唔係愛嚟去cover你哋嘅醫藥費嘅因為而家今時今日個醫藥費呢係真係唔係一個危疾你會買得足夠額佢cover得到因為醫療費用可以幾個月都得嘅咁但係呢個危疾呢就正正可以呢保障住有啲乜嘢事嘅時候就算你哋唔係身邊你個小朋友嘅生活保障囉即係生活所需嘅費用嘅保障咁呢樣嘢係反而愛嚟保利小朋友呢啲嘢然之後嗰啲醫藥費囉咁佢就",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796712469429",
+        "duration": 69
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796712625446",
+        "duration": 136
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1796712701315",
+        "duration": 64
+      }
+    ],
+    "submitted_at": 1796712848593,
+    "key": "insurance-cases/case_1796712848593_dkpn2_d1172d8a.json"
+  },
+  {
+    "id": "case_1796712301401_e6ojo",
+    "created_at": 1796712301401,
+    "agent_name": "Helen Luih",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "46-55",
+      "customer_type": [
+        "年轻单身/新婚"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "周年保單回顧",
+      "prior_coverage": "有部分保障",
+      "product_types": [
+        "医疗"
+      ],
+      "annual_premium": "1万以下",
+      "deal_timeline": "一次见面即签",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "總結係公司啲新plan出嘅新plan通常都係貼住個market有market需要嘅咁所以公司出生plan嗰時就要即刻去到review還自己啲客人嘅特質有啲咩plan啱佢就去sell喇",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "咁其實就係因為想加單啦當然同埋就係因為公司出咗個新plan叫做啟護你咁就覺得好啱呢個客",
+      "during-need": "因為呢其實個客自己就好鍾意做投資呀咁所以呢佢成日覺得呢一啲消費性嘅保險呢好嘥錢即係例如佢原本有個醫療咁佢claim完即係做個手術有plan咗之後呢咁佢覺得自己幾年都冇claim過呀嗰啲健康即係做身體檢查又好健康呀咁佢就cut埋個醫療佢嘅因為佢覺得呢啲錢每年咁去買medical呢就不如攞去投資咁樣咁所以呢之後嘅佢買咗危疾嘅咁但之後其他消費性嘅保險呢咁都唔係佢唔係好拜咁所以呢我就同佢review嗰陣時我都要提過呢樣嘢囉",
+      "during-objection": "係喇咁因為其實呢體會你呢個plan呢真係實在太平喇咁同埋呢即係對於佢嗰啲超級鍾意投資同埋覺得自己投資好叻嘅人嚟講呢咁我就佢都有提過啦又係呢消費性嘅保險囉咁我都同佢講我話其實呢呢個plan呢係講緊以你個年紀呢幾百蚊一個月幾千蚊成年就補領500萬終身呢你攞嗰幾千蚊去投資呢點都唔會變咗五百萬咁所以基本上呢都可以唔需要有啲咁樣顧慮囉我話你畀呢個幾千萬幾千蚊你去投資呢你點頭應該個回報都唔會有呢個保障咁大囉咁跟住就好順利簽咗咁同埋我都有提到佢嘅老公因為佢老公呢有三高嘅咁所以其實呢咩保險都買唔到咁我就提議埋佢去幫佢老公做埋呢樣嘢咁樣",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796712051911",
+        "duration": 12
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796712146229",
+        "duration": 81
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1796712233411",
+        "duration": 78
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "12",
+        "group_id": "rec_1796712299915_k3ywt",
+        "key": "recordings/rec_1796712299915_k3ywt/file_0_7f25a60b.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796712299915_k3ywt%2Ffile_0_7f25a60b.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "81",
+        "group_id": "rec_1796712299915_k3ywt",
+        "key": "recordings/rec_1796712299915_k3ywt/file_1_f325848e.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796712299915_k3ywt%2Ffile_1_f325848e.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "78",
+        "group_id": "rec_1796712299915_k3ywt",
+        "key": "recordings/rec_1796712299915_k3ywt/file_2_1a455ea7.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796712299915_k3ywt%2Ffile_2_1a455ea7.webm"
+      }
+    ],
+    "submitted_at": 1796712301401,
+    "key": "insurance-cases/case_1796712301401_e6ojo_bb2c36cf.json"
+  },
+  {
+    "id": "case_1796373142680_du5n8",
+    "created_at": 1796373142680,
+    "agent_name": "lukas",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "18-25",
+      "customer_type": [
+        "年轻单身/新婚"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "讀書認識",
+      "old_customer_scene": "",
+      "prior_coverage": "完全冇保障",
+      "product_types": [
+        "医疗"
+      ],
+      "annual_premium": "1万以下",
+      "deal_timeline": "3个月以上",
+      "has_objection": "有",
+      "objections": [
+        "要再診/時機未到",
+        "覺得自己唔需要"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "未簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "核心是客戶未覺得自己有需求",
+      "advice_for_newcomers": "放長線保持關係，等客戶覺得自己有需求就會揾你買"
+    },
+    "editable_transcription": {
+      "before": "",
+      "during-need": "",
+      "during-objection": "",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "sign-result",
+        "recordingId": "rec_sign-result_1796373046221",
+        "duration": 0
+      }
+    ],
+    "recordings": [
+      {
+        "section": "sign-result",
+        "duration": "0",
+        "group_id": "rec_1796373142277_iz2t7",
+        "key": "recordings/rec_1796373142277_iz2t7/file_0_26db9182.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796373142277_iz2t7%2Ffile_0_26db9182.webm"
+      }
+    ],
+    "submitted_at": 1796373142680,
+    "key": "insurance-cases/case_1796373142680_du5n8_5ca9f545.json"
+  },
+  {
+    "id": "case_1796372835368_pdm00",
+    "created_at": 1796372835368,
+    "agent_name": "lukas",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "18-25",
+      "customer_type": [
+        "年轻单身/新婚"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "自行認識",
+      "old_customer_scene": "",
+      "prior_coverage": "完全冇保障",
+      "product_types": [
+        "医疗"
+      ],
+      "annual_premium": "1万以下",
+      "deal_timeline": "一次见面即签",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "核心是客戶本身有擔憂身體的顧慮",
+      "advice_for_newcomers": "有些客戶就是要強硬些就簽下來了"
+    },
+    "editable_transcription": {
+      "before": "年輕女生自己覺得自己有需求就強迫佢簽下單了",
+      "during-need": "如果沒有保險你有病咁點算客戶都擔心自己",
+      "during-objection": "客戶只是有拖延症，沒有異議",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796372668169",
+        "duration": 10
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796372689804",
+        "duration": 13
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1796372705402",
+        "duration": 7
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "10",
+        "group_id": "rec_1796372834433_knjgz",
+        "key": "recordings/rec_1796372834433_knjgz/file_0_105862b2.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796372834433_knjgz%2Ffile_0_105862b2.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "13",
+        "group_id": "rec_1796372834433_knjgz",
+        "key": "recordings/rec_1796372834433_knjgz/file_1_ac46a495.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796372834433_knjgz%2Ffile_1_ac46a495.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "7",
+        "group_id": "rec_1796372834433_knjgz",
+        "key": "recordings/rec_1796372834433_knjgz/file_2_751b9abd.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796372834433_knjgz%2Ffile_2_751b9abd.webm"
+      }
+    ],
+    "submitted_at": 1796372835368,
+    "key": "insurance-cases/case_1796372835368_pdm00_846f6391.json"
+  },
+  {
+    "id": "case_1796372407312_tn862",
+    "created_at": 1796372407312,
+    "agent_name": "lukas",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "46-55",
+      "customer_type": [
+        "子女已成年"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "自行認識",
+      "old_customer_scene": "",
+      "prior_coverage": "有其他公司保單",
+      "product_types": [
+        "储蓄/年金"
+      ],
+      "annual_premium": "1-3万",
+      "deal_timeline": "一次见面即签",
+      "has_objection": "有",
+      "objections": [
+        "幾乎冇異議，好順利"
+      ],
+      "other_insurance_types": [
+        "危疾",
+        "醫療"
+      ],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "核心是真誠對待客戶，用專業來表現自己",
+      "advice_for_newcomers": "建議可以直接和客戶面談"
+    },
+    "editable_transcription": {
+      "before": "",
+      "during-need": "",
+      "during-objection": "",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "sign-result",
+        "recordingId": "rec_sign-result_1796372331758",
+        "duration": 2
+      }
+    ],
+    "recordings": [
+      {
+        "section": "sign-result",
+        "duration": "2",
+        "group_id": "rec_1796372406495_3iqtz",
+        "key": "recordings/rec_1796372406495_3iqtz/file_0_d6db1e7c.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796372406495_3iqtz%2Ffile_0_d6db1e7c.webm"
+      }
+    ],
+    "submitted_at": 1796372407312,
+    "key": "insurance-cases/case_1796372407312_tn862_34d04677.json"
+  },
+  {
+    "id": "case_1796113631860_q4cjz",
+    "created_at": 1796113631860,
+    "agent_name": "ka ka",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "36-45",
+      "customer_type": [
+        "企业主/自雇"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "有其他公司保單",
+      "product_types": [
+        "储蓄/年金"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "1个月内",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [
+        "危疾",
+        "醫療",
+        "儲蓄/年金",
+        "意外"
+      ],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "這個很重要然後還有主要他們之間就是客戶說話算數還知道的老公或者老婆就是這個付錢這方面也是很重要的對就是聊天的時候都挖嘴一下別人的身處的想法",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "佢好背景就是他是一個企業的老闆然後是通過朋友介紹的然後第一次見面就是在放左上要總共價了三次第二次我都沒有提覺表現但是我的介紹的朋友他有跟他們說我是做保險的然後第三次我就約他就打球然後他真的想跟我有參加",
+      "during-need": "因為我從他們的聊天之中我能感覺到就是女生的安全感不是很煮因為他老公是二婚他他生了兩個兒子然後就是到老公有兩個女兒然後他然後都給就是給女人那邊了所以他想存多一點錢有安全感",
+      "during-objection": "喝了酒的時候聽到了這一個消息暫時情況下我是假裝不知道的我覺得因為64的在想加單嗎然後我在想找一個合適的時間就是在家那個我都保就是那個",
+      "during-signing": "簽單的過程其實有了覺得我們香港保險的優勢跟他之前站不同的所以他我感覺到他們是更新了我們這個港险",
+      "after": "香港我都會陪他們一起了解香港了回一起玩然後他生命的朋友應該會有介紹那個就是買完第一次保險",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796113178563",
+        "duration": 41
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796113304746",
+        "duration": 31
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1796113427416",
+        "duration": 44
+      },
+      {
+        "section": "during-signing",
+        "recordingId": "rec_during-signing_1796113458862",
+        "duration": 18
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1796113542730",
+        "duration": 48
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "41",
+        "group_id": "rec_1796113629805_16u0g",
+        "key": "recordings/rec_1796113629805_16u0g/file_0_e3187c12.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796113629805_16u0g%2Ffile_0_e3187c12.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "31",
+        "group_id": "rec_1796113629805_16u0g",
+        "key": "recordings/rec_1796113629805_16u0g/file_1_9ae112eb.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796113629805_16u0g%2Ffile_1_9ae112eb.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "44",
+        "group_id": "rec_1796113629805_16u0g",
+        "key": "recordings/rec_1796113629805_16u0g/file_2_ecf56f03.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796113629805_16u0g%2Ffile_2_ecf56f03.webm"
+      },
+      {
+        "section": "during-signing",
+        "duration": "18",
+        "group_id": "rec_1796113629805_16u0g",
+        "key": "recordings/rec_1796113629805_16u0g/file_3_8a102ad2.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796113629805_16u0g%2Ffile_3_8a102ad2.webm"
+      },
+      {
+        "section": "after",
+        "duration": "48",
+        "group_id": "rec_1796113629805_16u0g",
+        "key": "recordings/rec_1796113629805_16u0g/file_4_a48da5c8.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796113629805_16u0g%2Ffile_4_a48da5c8.webm"
+      }
+    ],
+    "submitted_at": 1796113631860,
+    "key": "insurance-cases/case_1796113631860_q4cjz_f3e5dfb9.json"
+  },
+  {
+    "id": "case_1796111242909_no2bw",
+    "created_at": 1796111242909,
+    "agent_name": "Ronald",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "36-45",
+      "customer_type": [
+        "家庭支柱（有年幼子女）"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "完全冇保障",
+      "product_types": [
+        "储蓄/年金"
+      ],
+      "annual_premium": "3-5万",
+      "deal_timeline": "3个月以上",
+      "has_objection": "有",
+      "objections": [
+        "保費貴/超出預算"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "未簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "之後留返喺其實一開始傾嗰時個客人好注重嘅都係回報率我係應該要拉開呢個話題唔應該同佢不停喺度去傾呢一個問題令到佢其實令到佢同我都出唔到嚟",
+      "advice_for_newcomers": "其實保險唔係講回報率報應你講保障其實你自己都要清楚理解呢一個其實保險唔一個概念係咪你有好多時間概念所以你自己都要學識列點去傾計時候有嗰個主動權你唔好令到客人出唔到嚟你都出唔到嚟"
+    },
+    "editable_transcription": {
+      "before": "朋友介紹主動加我微信主動同我傾我哋公司嘅產品嘅問題",
+      "during-need": "傾咗好耐但係客人其實對保障冇乜概念最後都係睇回報率因為係好鍾意炒股票",
+      "during-objection": "解決唔到因為啱啱入行都唔係好識點去說服客人客人到最後都係嗰度回報率唔掂對保障冇概念",
+      "during-signing": "",
+      "after": "黐唔到我仲有繼續搵客人過年過節都有運後同埋送啲小禮物但係客人都冇回覆",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796111044953",
+        "duration": 8
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796111067605",
+        "duration": 14
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1796111128786",
+        "duration": 12
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1796111153703",
+        "duration": 10
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "8",
+        "group_id": "rec_1796111241573_4tx2g",
+        "key": "recordings/rec_1796111241573_4tx2g/file_0_d2686586.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796111241573_4tx2g%2Ffile_0_d2686586.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "14",
+        "group_id": "rec_1796111241573_4tx2g",
+        "key": "recordings/rec_1796111241573_4tx2g/file_1_87244d17.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796111241573_4tx2g%2Ffile_1_87244d17.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "12",
+        "group_id": "rec_1796111241573_4tx2g",
+        "key": "recordings/rec_1796111241573_4tx2g/file_2_42a76a81.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796111241573_4tx2g%2Ffile_2_42a76a81.webm"
+      },
+      {
+        "section": "after",
+        "duration": "10",
+        "group_id": "rec_1796111241573_4tx2g",
+        "key": "recordings/rec_1796111241573_4tx2g/file_3_352bacb2.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796111241573_4tx2g%2Ffile_3_352bacb2.webm"
+      }
+    ],
+    "submitted_at": 1796111242909,
+    "key": "insurance-cases/case_1796111242909_no2bw_6e93d52c.json"
+  },
+  {
+    "id": "case_1796110966215_ktra7",
+    "created_at": 1796110966215,
+    "agent_name": "Ronald",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "46-55",
+      "customer_type": [
+        "家庭支柱（有年幼子女）"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "完全冇保障",
+      "product_types": [
+        "储蓄/年金"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "1个月内",
+      "has_objection": "有",
+      "objections": [
+        "想比較其他公司"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "未簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "因為啱啱入行呢個客以為係好好朋友介紹之後就提早冇做功課咁其實之後諗返起之後發過其實談判過程或者即係見面過程嗰陣時有好多問題其實都唔係回答得非常之震正確所以個客人有比較",
+      "advice_for_newcomers": "見客人之前一定要好好做好工見客人之前一定要做好功課唔係如果客人無端問咗一些問題你答唔到或者你答錯咗或者客人再畀你了解多啲嘅話好難會再傾得成呢張單"
+    },
+    "editable_transcription": {
+      "before": "係一個好好嘅朋友介紹嘅",
+      "during-need": "客人本身有需要所以就搵其他朋友嚟介紹保險經紀",
+      "during-objection": "因為佢啲錢係國內佢問咗我好多關於點轉錢嚟香港同時我哋嘅公司嘅產品嘅一些問題",
+      "during-signing": "",
+      "after": "因為係好朋友介紹所以為呢隻呢一張單實簽得到但係跟進咗三個月之後就客人聯絡唔到",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796110805502",
+        "duration": 5
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1796110825206",
+        "duration": 6
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1796110845417",
+        "duration": 14
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1796110895317",
+        "duration": 12
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "5",
+        "group_id": "rec_1796110964958_pwnn7",
+        "key": "recordings/rec_1796110964958_pwnn7/file_0_63e28a79.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796110964958_pwnn7%2Ffile_0_63e28a79.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "6",
+        "group_id": "rec_1796110964958_pwnn7",
+        "key": "recordings/rec_1796110964958_pwnn7/file_1_9e17cbd6.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796110964958_pwnn7%2Ffile_1_9e17cbd6.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "14",
+        "group_id": "rec_1796110964958_pwnn7",
+        "key": "recordings/rec_1796110964958_pwnn7/file_2_4bc29ec1.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796110964958_pwnn7%2Ffile_2_4bc29ec1.webm"
+      },
+      {
+        "section": "after",
+        "duration": "12",
+        "group_id": "rec_1796110964958_pwnn7",
+        "key": "recordings/rec_1796110964958_pwnn7/file_3_252c3395.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796110964958_pwnn7%2Ffile_3_252c3395.webm"
+      }
+    ],
+    "submitted_at": 1796110966215,
+    "key": "insurance-cases/case_1796110966215_ktra7_5d6bfa4e.json"
+  },
+  {
+    "id": "case_1796110771297_floc6",
+    "created_at": 1796110771297,
+    "agent_name": "Ronald Yick",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "26-35",
+      "customer_type": [
+        "年轻单身/新婚"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "完全冇保障",
+      "product_types": [
+        "危疾",
+        "储蓄/年金"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "3个月以上",
+      "has_objection": "有",
+      "objections": [
+        "擔心理賠/唔信任"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "同下",
+      "advice_for_newcomers": "公司查問真係好好所以其實如果你sell得嘅話呢聽唔應該咁講其實公司產物真係好好同公司產品真係好好比起其他保險公司所以其實如果禮拜捱唔出嘅話你要諗下自己嘅問題唔係產品嘅問題"
+    },
+    "editable_transcription": {
+      "before": "本身係識咗好耐嘅朋友咁入行之後就主動搵",
+      "during-need": "",
+      "during-objection": "",
+      "during-signing": "本身以為簽單號順利嚟到香港之後發覺原來屋企人喺另外間公司買個保險之後客人有諗咗幾日之後好彩我哋公司嘅產品好之後客人到決定埋我哋嘅公司嘅產品",
+      "after": "因為客人啲錢係國內所以之後都用咗半個月嘅時間麻煩幫佢啲錢轉落嚟香港再幫佢交保費",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1796110386129",
+        "duration": 9
+      },
+      {
+        "section": "during-signing",
+        "recordingId": "rec_during-signing_1796110623683",
+        "duration": 23
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1796110654923",
+        "duration": 12
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "9",
+        "group_id": "rec_1796110770005_92rvw",
+        "key": "recordings/rec_1796110770005_92rvw/file_0_00538a35.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796110770005_92rvw%2Ffile_0_00538a35.webm"
+      },
+      {
+        "section": "during-signing",
+        "duration": "23",
+        "group_id": "rec_1796110770005_92rvw",
+        "key": "recordings/rec_1796110770005_92rvw/file_1_2067ac53.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796110770005_92rvw%2Ffile_1_2067ac53.webm"
+      },
+      {
+        "section": "after",
+        "duration": "12",
+        "group_id": "rec_1796110770005_92rvw",
+        "key": "recordings/rec_1796110770005_92rvw/file_2_48fdebfd.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1796110770005_92rvw%2Ffile_2_48fdebfd.webm"
+      }
+    ],
+    "submitted_at": 1796110771297,
+    "key": "insurance-cases/case_1796110771297_floc6_cbe669e3.json"
+  },
+  {
+    "id": "case_1795590453395_7soj2",
+    "created_at": 1795590453395,
+    "agent_name": "Victor Yuen",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "46-55",
+      "customer_type": [
+        "企业主/自雇"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "周年保單回顧",
+      "prior_coverage": "較全面，今次加保",
+      "product_types": [
+        "危疾",
+        "医疗",
+        "储蓄/年金",
+        "寿险",
+        "意外"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "3个月以上",
+      "has_objection": "有",
+      "objections": [
+        "想比較其他公司"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "咁因為我做agent嘅時間都畀我來啦其實我得任何渠道嘅客人呢都係可以做得到嘅咁而cold call呢個market呢其實我入行到依家到咁都有做嘅當然而家冇做啦咁之前有啲新同事所以就買啲cold call返嚟去做咁我想買其實好多cold call返嚟質數都好高嘅我記得我啱啱入行嘅時候呢都係自己有打cold call啦咁其實好多簽咗嘅客呢之後嗰啲轉介紹去到今時今日都仲有人介紹緊下畀我咁我所以我得呢一個cold market或者walm market嘅話呢其實都係好大市場嘅",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "咁呢個客人呢係疫情嘅時候呢咁呀係買嗰啲cold call返嚟認識嘅咁佢係一個香港一間中史屋企嘅老闆啦咁最初最初認識佢嘅時候因為呢佢都有好多保單已經係嗰度㗎喇咁不過九agent呢就好少同佢接觸咁就今次就有機會可以見到佢啦咁佢review曬所有保單之後呢咁佢就張信啲保單就轉咗去我名下去跟進嘅咁跟住其實因為佢買嘅保單比較多呀咁所以好多要買嘅亦都買咗咁嗰時同佢傾嘅時候呢咁佢就話都想幫啲公司同事去買保單咁當其時呢就最後呢佢就介紹咗佢全公司啲同事畀我認識啦咁有兩個同事呢就需要買醫療同埋危疾嘅咁當其士呢我就已經係幫佢即時處理咗㗎喇咁呢個客戶呢到現在都係一直有跟進嘅咁佢上年嘅時候呢咁我在台review保單嘅時候呢咁佢就幫佢姪女再加多一張儲蓄嘅保單咁就今年其實佢嚟緊都會再準備加單嘅咁就因為公司出咗嗰個大額人壽保單計劃啦咁而且可以喺香港嗰度做保單業按揭咁依家就喺度處理緊",
+      "during-need": "咁客戶最關心嘅問題就係服務嘅問題啦因為其實佢都有喺其他部欠公司有買個保單嘅咁樣咁所以一日好多agent接觸佢之後咁都可能買完單之後有冇做呀衛生邊啲朋友做咗之後幫佢買完單就冇做咁所以佢都擔心呢一樣嘢嘅咁同埋因為佢始終做生意啦咁有時需要嗰個現金流畀我多咁好多時佢想知道啲保單如果即係需要用錢嘅時候可以點樣去做咁跟住帶佢都擔心一樣嘢因為佢係結咗婚啦但係冇小朋友嘅咁但係因為佢始終屋企嗰個生意呢其實都主要係佢負責嘅咁佢都會將所有嘅資產呢將來睇下點樣分配畀佢啲屋企人呀同埋啲姪女嗰啲咁所以佢就睇下咩方案可以幫到佢可以啲資產可以平均分到畀佢哋",
+      "during-objection": "",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795590243743",
+        "duration": 99
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795590330791",
+        "duration": 76
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "99",
+        "group_id": "rec_1795590452130_4ev0x",
+        "key": "recordings/rec_1795590452130_4ev0x/file_0_88aedb96.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795590452130_4ev0x%2Ffile_0_88aedb96.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "76",
+        "group_id": "rec_1795590452130_4ev0x",
+        "key": "recordings/rec_1795590452130_4ev0x/file_1_5955c2d7.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795590452130_4ev0x%2Ffile_1_5955c2d7.webm"
+      }
+    ],
+    "submitted_at": 1795590453395,
+    "key": "insurance-cases/case_1795590453395_7soj2_a329d621.json"
+  },
+  {
+    "id": "case_1795576389878_l58fa",
+    "created_at": 1795576389878,
+    "agent_name": "Victor Yuen",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "46-55",
+      "customer_type": [
+        "高净值客"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "有部分保障",
+      "product_types": [
+        "危疾",
+        "医疗",
+        "寿险"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "3个月以上",
+      "has_objection": "有",
+      "objections": [
+        "要再診/時機未到",
+        "要問屋企人",
+        "想比較其他公司"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "呢張單係總結就係我得首先呢我想講公司出呢啲計劃呢其實真係會啱呢個市場其實過去嗰一段時間啦咁自從呢個計劃喺市場上出現就之後呢咁其實好多客戶都好受落嘅咁都係都係安排緊個資產點樣嚟香港啦兩個額要做幾多啦咁同埋我諗呢個都係未來一個做國內市場一個必須要嘅產品嚟嘅咁所以我得呢一個係未來一個比較大嘅市場",
+      "advice_for_newcomers": "咁好多時我哋去同啲客戶傾嘅時候呢好多時都會用於喺儲蓄保單上面嘅咁其次就係可能危疾呀醫療呀咁樣咁人受傷對地我發個好多同事都比較少做啲咁第日人壽保單真正對一個ok呀嘅需要嚟就係好大同埋對於我哋agent嚟講都做得比較舒服因為個買咗之後呢其實真係要過去真係離開嗰陣時我哋先有你跟進咁想呢啲單其實係畀out手續嘅服務會係少啲嘅咁最重要點解啲客人要買人壽保險呢咁第一樣嘢我真係佢屋企嗰個開支有幾多啦同埋有冇按揭喺新上面啦如果有嘅時候呢買咗佢真係突然間離世嘅時候呢咁其實對佢嗰個屋企好大影響同埋佢層樓點樣去攞錢送返去呢咁呢個係我哋要諗嘅嘢啦第二樣嘢就係喺國內市場嘅時候遺產稅其實係嚟緊相信肯定會實行嘅事如果唔係過去嗰幾年國內嘅政策不斷變化嘅時候同埋個稅務b仔要收緊嘅時候呢咁好多人都會去諗如果又遺產稅就我點樣去安排點樣分配呢咁趁依家呢個時間仲係未咁緊嘅時候呢咁我哋可以多啲同埋去分享呢一個高槓桿嘅人壽咁你就係一個好好嘅市場嚟嘅"
+    },
+    "editable_transcription": {
+      "before": "",
+      "during-need": "",
+      "during-objection": "",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795576161946",
+        "duration": 44
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "44",
+        "group_id": "rec_1795576389161_djnr7",
+        "key": "recordings/rec_1795576389161_djnr7/file_0_10783e9a.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795576389161_djnr7%2Ffile_0_10783e9a.webm"
+      }
+    ],
+    "submitted_at": 1795576389878,
+    "key": "insurance-cases/case_1795576389878_l58fa_b2950b86.json"
+  },
+  {
+    "id": "case_1795505110625_ztb1l",
+    "created_at": 1795505110625,
+    "agent_name": "Kelley",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "26-35",
+      "customer_type": [
+        "年轻单身/新婚"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "自行認識",
+      "old_customer_scene": "",
+      "prior_coverage": "有部分保障",
+      "product_types": [
+        "意外"
+      ],
+      "annual_premium": "1万以下",
+      "deal_timeline": "一次见面即签",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "這個單雖然係細單但我認為核心的事勇於去踏出第一步因為當時我是入職大概一年左右係我第一次嘗試one time closing嘅時機所以我覺得每一個突破或者進步都係要大膽踏出第一步同埋都要真誠待人我認為最核心能性交嘅係因為我講得比較真誠同埋對於一個比較內唔見嘅人呢畀返啲信心同埋溫暖佢係好重要嘅",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "邊位客人係以前大學時候認識的咁一直之後都冇再聯繫但因為我知道佢喺香港生活所以我主動去接觸佢其實一開始都係諗住聚舊約見面逗號但係傾起身嘅時候發現佢個保險意識都好強就問佢配置咗咩保險發現其實佢儲蓄醫療方面都有做但係意外係冇做嘅同埋當其時我覺得佢可以先成為我嘅客人，我認為佢嘅潛力都比較大所以就先",
+      "during-need": "其實呢我喺客戶我最關鍵嘅係首先同佢分享咗我嘅近況佢認為我嘅生活都覺得幾好所以因為有一段時間實在係冇接觸喇咁其實我feel到佢對我嘅信任或者信心呢一開始係不足嘅咁後來我同佢講咗我嘅生活上去轉變咁亦都最關鍵係問咗佢保險方面有咩配置佢講完之後就我就意識到佢有意外險上面嘅缺口所以就可以幫佢所以就可以one time closing",
+      "during-objection": "其實佢主要嘅顧慮就係擔心我會唔會做一下就離開但當我講出我點解要入行喎點解選擇aia嘅時候佢都畀我打動咗同埋佢本身自己都有買aia嘅產品所以佢對呢間公司都係比較有信心嘅我對住佢就比較真誠嘅態度我覺得真誠係最重要嘅一部",
+      "during-signing": "本身見面的時候是沒有想過會成交但我認為佢已經提及保險和佢已經同我講佢有缺口所以係即場簽單嘅",
+      "after": "保單簽發後都有約過再見面和講解咁佢之後有咩疑問呢我都係好急事去解答的雖然暫時沒有轉介紹但我相信佢之後會喺危疾方面會加保",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795504834040",
+        "duration": 68
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795504923857",
+        "duration": 47
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1795504974072",
+        "duration": 45
+      },
+      {
+        "section": "during-signing",
+        "recordingId": "rec_during-signing_1795504995955",
+        "duration": 18
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1795505033307",
+        "duration": 30
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "68",
+        "group_id": "rec_1795505108313_7u152",
+        "key": "recordings/rec_1795505108313_7u152/file_0_ccd4c7d4.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795505108313_7u152%2Ffile_0_ccd4c7d4.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "47",
+        "group_id": "rec_1795505108313_7u152",
+        "key": "recordings/rec_1795505108313_7u152/file_1_06ac492e.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795505108313_7u152%2Ffile_1_06ac492e.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "45",
+        "group_id": "rec_1795505108313_7u152",
+        "key": "recordings/rec_1795505108313_7u152/file_2_909d2c8e.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795505108313_7u152%2Ffile_2_909d2c8e.webm"
+      },
+      {
+        "section": "during-signing",
+        "duration": "18",
+        "group_id": "rec_1795505108313_7u152",
+        "key": "recordings/rec_1795505108313_7u152/file_3_10932dfc.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795505108313_7u152%2Ffile_3_10932dfc.webm"
+      },
+      {
+        "section": "after",
+        "duration": "30",
+        "group_id": "rec_1795505108313_7u152",
+        "key": "recordings/rec_1795505108313_7u152/file_4_0f0642cb.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795505108313_7u152%2Ffile_4_0f0642cb.webm"
+      }
+    ],
+    "submitted_at": 1795505110625,
+    "key": "insurance-cases/case_1795505110625_ztb1l_93271fbd.json"
+  },
+  {
+    "id": "case_1795504672621_6bmhg",
+    "created_at": 1795504672621,
+    "agent_name": "Kelley",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "26-35",
+      "customer_type": [
+        "家庭支柱（有年幼子女）"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "其他場景",
+      "prior_coverage": "有部分保障",
+      "product_types": [
+        "危疾",
+        "医疗",
+        "储蓄/年金"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "1-3个月",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "其實呢個案例最核心嘅地方係不斷賣種子逗號即使客人現階段未有需求但係你會幫佢預測到佢之後會有呢個需求咁就要及時去埋下種子因為當客人真係有需要嘅時候或者係真係到人生呢個階段嘅時候佢會諗起你同佢曾經講嘅說話其實咁樣嘅效果係畀你到佢嗰個階段再同佢講呢啲說話要有用好多",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "呢一位客人係舊客戶佢係我朋友嘅細佬因為多年前佢父親喺香港友邦已經同佢投保了一份儲蓄險所以佢哋係有保險意識嘅咁但係呢喺健康保障方面呢之前係冇嘅所以喺第一次上年嚟投保嘅時候呢就已經完善咗自己嘅健康保障啦咁今年有新嘅生命誕生因為佢結婚同埋生小朋友啦咁呢個係一個轉折點咁佢生完小朋友之後呢我就同佢取得聯繫叫佢為小朋友要頭好保障",
+      "during-need": "其實喺佢自己過嚟為自己健康保障方面投保嘅時候呢我已經係埋下咗種子同佢講將來佢小朋友出世嘅時候呢應該需要馬上配置有啲乜嘢保障所以客人都好清晰小朋友出世之後喇佢就下一個動作就係要嚟香港幫佢去投保一啲健康風險保障嘅產品啦同埋要同佢去儲一筆教育金嘅",
+      "during-objection": "無顧慮",
+      "during-signing": "客人直接詢問佢小朋友合適嘅產品係乜嘢有冇更新或者有冇新產品咁我直接同佢講咗其實係可以同佢嘅當時投保嘅產品一樣嘅咁佢都好順利咁樣去決定同埋佢返去用咗一個禮拜嘅時間就可以畀到我個預算咁成個簽單嘅過程都比較順利",
+      "after": "簽單嘅時候呢因為有提前告知我哋簽緊簽單嘅流程係點咁因為客人佢一次過嚟都要簽六個保單咁提前告知客人嘅交付簽單流程係好重要嘅因為等佢有一個對時間嘅概念然之後因為簽單嘅行程安排得比較好啦咁佢返到好都有同身邊嘅朋友講佢嘅今次簽單嘅體驗感係好好嘅咁之後有後續嘅轉介紹都係會畀到我呢邊",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795504413321",
+        "duration": 62
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795504454304",
+        "duration": 38
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1795504465253",
+        "duration": 7
+      },
+      {
+        "section": "during-signing",
+        "recordingId": "rec_during-signing_1795504520787",
+        "duration": 42
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1795504583255",
+        "duration": 46
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "62",
+        "group_id": "rec_1795504670737_29zxb",
+        "key": "recordings/rec_1795504670737_29zxb/file_0_0fa44bab.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795504670737_29zxb%2Ffile_0_0fa44bab.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "38",
+        "group_id": "rec_1795504670737_29zxb",
+        "key": "recordings/rec_1795504670737_29zxb/file_1_248205ce.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795504670737_29zxb%2Ffile_1_248205ce.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "7",
+        "group_id": "rec_1795504670737_29zxb",
+        "key": "recordings/rec_1795504670737_29zxb/file_2_3f7e26a7.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795504670737_29zxb%2Ffile_2_3f7e26a7.webm"
+      },
+      {
+        "section": "during-signing",
+        "duration": "42",
+        "group_id": "rec_1795504670737_29zxb",
+        "key": "recordings/rec_1795504670737_29zxb/file_3_1aee859e.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795504670737_29zxb%2Ffile_3_1aee859e.webm"
+      },
+      {
+        "section": "after",
+        "duration": "46",
+        "group_id": "rec_1795504670737_29zxb",
+        "key": "recordings/rec_1795504670737_29zxb/file_4_515daef8.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795504670737_29zxb%2Ffile_4_515daef8.webm"
+      }
+    ],
+    "submitted_at": 1795504672621,
+    "key": "insurance-cases/case_1795504672621_6bmhg_56a72fdf.json"
+  },
+  {
+    "id": "case_1795504308069_jqlb9",
+    "created_at": 1795504308069,
+    "agent_name": "Kelley",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "26-35",
+      "customer_type": [
+        "家庭支柱（有年幼子女）"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "自行認識",
+      "old_customer_scene": "",
+      "prior_coverage": "有其他公司保單",
+      "product_types": [
+        "危疾"
+      ],
+      "annual_premium": "1-3万",
+      "deal_timeline": "1个月内",
+      "has_objection": "有",
+      "objections": [
+        "想比較其他公司"
+      ],
+      "other_insurance_types": [
+        "危疾",
+        "醫療",
+        "儲蓄/年金"
+      ],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "呢單案例最核心嘅係講出香港重疾險同內地重疾嘅一啲區別以及同以及香港重疾嘅合保嘅原則係要懂得同埋點解能成交就真係一路佢跟進嘅服務都比較好啦同埋可以同佢講身邊嘅案例令佢覺得呢啲案例對於佢嚟講係有參考性嘅其實有時候對於好熟嘅朋友嚟講嘅話呢講好多產品係意義不大更加多嘅係一啲嘅個案分析同埋概念嘅銷售",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "呢位客戶係幫小朋友了解危疾嘅佢係我以前舊公司嘅同事因為佢喺國內想投保重疾但係國內嘅公司要求佢要複查相關項目咁佢覺得小朋友去做呢啲項目嘅體檢好麻煩同埋一歲小朋友要接受一個眼科嘅檢查佢覺得係好折磨所以佢係喺國內未買到重疾咁我了解了呢件事我就同佢講香港呢邊未必需要複查先可以買到重疾險所以就打開咗呢個話題同埋約到見面",
+      "during-need": "其實我就講咗一啲香港重疾字大嘅優勢例如多次賠付同埋有額外保費嘅選擇同埋佩富疾病定義同埋國內嘅不同咁客人就認為香港呢邊嘅重疾險可以去了解下",
+      "during-objection": "其實佢哋主要嘅國內顧慮就係難賠付擔心難賠付",
+      "during-signing": "客人其實做決定有一個難點就係其實佢國內嘅agent係同佢嚟講關係係非常之好嘅包括佢喺我呢邊了解完之後佢都會去問國內嘅agent佢呢個保險係點樣所以呢個簽單嘅過程係比較55十嘅因為佢實在係太信任國內嘅agent喇咁其實當時客人有兩個健康情況啦一個係眼部嘅健康情況同埋一個係心臟嘅健康情況咁如果佢想投保國內嘅健康情況局話呢佢嗰邊係要佢做曬兩個複查嘅但係喺香港呢我就同佢講先嘗試投保如果後期香港呢邊再要求提供任何嘅健康申報或者健康補充嘅話再船所以我呢邊係比較開放式咁樣對佢嚟講冇咁多限制所以佢返去考慮完之後呢佢係決定嚟簽單單途中合保嘅時候呢公司對佢眼部嚟講嘅話係唔需要佢檢查但係對心臟嚟講都需要佢去做相關嘅檢查但所行嘅就係客人對心臟嘅複查唔係太抗拒但對眼部嘅就畀我抗拒咁得出嚟合保結論就係小朋友都係一切可以正常投保所以客人最後交錢嘅時候都比較順利",
+      "after": "因為呢位客人係比較相信保險動物比較懂得保險所以喺講解方面都要比較專業特別係佢身邊都有一個保險經紀再跟進所以該做嘅保單講解都係要做二呢個動作換嚟嘅係佢今年生咗第二胎咁佢準備都繼續嚟香港為第二個小朋友去投保",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795503797420",
+        "duration": 58
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795503842717",
+        "duration": 41
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1795503886269",
+        "duration": 38
+      },
+      {
+        "section": "during-signing",
+        "recordingId": "rec_during-signing_1795504129011",
+        "duration": 111
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1795504173552",
+        "duration": 42
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "58",
+        "group_id": "rec_1795504305978_r4b47",
+        "key": "recordings/rec_1795504305978_r4b47/file_0_a45237fd.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795504305978_r4b47%2Ffile_0_a45237fd.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "41",
+        "group_id": "rec_1795504305978_r4b47",
+        "key": "recordings/rec_1795504305978_r4b47/file_1_5f5563c1.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795504305978_r4b47%2Ffile_1_5f5563c1.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "38",
+        "group_id": "rec_1795504305978_r4b47",
+        "key": "recordings/rec_1795504305978_r4b47/file_2_af459d66.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795504305978_r4b47%2Ffile_2_af459d66.webm"
+      },
+      {
+        "section": "during-signing",
+        "duration": "111",
+        "group_id": "rec_1795504305978_r4b47",
+        "key": "recordings/rec_1795504305978_r4b47/file_3_764c8224.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795504305978_r4b47%2Ffile_3_764c8224.webm"
+      },
+      {
+        "section": "after",
+        "duration": "42",
+        "group_id": "rec_1795504305978_r4b47",
+        "key": "recordings/rec_1795504305978_r4b47/file_4_476a871a.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795504305978_r4b47%2Ffile_4_476a871a.webm"
+      }
+    ],
+    "submitted_at": 1795504308069,
+    "key": "insurance-cases/case_1795504308069_jqlb9_486065d0.json"
+  },
+  {
+    "id": "case_1795503678721_xncu7",
+    "created_at": 1795503678721,
+    "agent_name": "Kelley",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "26-35",
+      "customer_type": [
+        "年轻单身/新婚"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "只有公司團體醫療",
+      "product_types": [
+        "危疾",
+        "医疗",
+        "储蓄/年金"
+      ],
+      "annual_premium": "5-10万",
+      "deal_timeline": "1-3个月",
+      "has_objection": "有",
+      "objections": [
+        "保費貴/超出預算",
+        "想比較其他公司"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "其實呢一單案例最核心上分享嘅係客人嘅健康情況過多就一定要提早作好準備千祈唔好等到月尾先去千祈唔好將時間逼到去月尾因為呢一張單客人比較多健康問題導致到其實呢張單係拖咗兩個月先先去善發嘅同埋導致到一個好重要嘅問題係本來客人係喺生日之前投保嘅但係當保單剪髮嘅時候客人已經係生日咗即年長了一歲途中有引起佢嘅不滿因為自願醫保係不能day back的過咗一日都要收下一個歲數嘅保費客人係好不滿嘅所以一定要把握時間段唔好將啲嘢去到最尾先解決囉同埋一定要熟悉好產品公司好多產品係可以day back嘅但係自願醫保系列係唔可以day back嘅因為呢個係政府嘅policy嚟嘅咁我覺得成交就係因為不斷去幫他去跟進同埋跟進完之後每一個動作都有同客人去匯報返咁客人就會覺得你係好用心幫佢跟進呢個case嘅",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "啲位客人係一位新香港人佢同太太都是在2024年來香港的然之後呢位客人係通過我嘅表姐夫認識的但其實我表姐夫未係我嘅客人只不過一直有保持良好嘅關係同埋喺朋友圈度會多發下自己嘅案例呢位客人呢係我表姐夫嘅租戶咁佢比較相信我表姐夫所以直接推薦嘅時候都會比較信任咁一開始推薦聯繫方式嘅時候我就直接見面",
+      "during-need": "其實呢個客人佢點解會問我表姐夫推薦合適的保險agent係因為佢認為香港嘅保險水狠心想搵一個靠得住嘅人去了解咁第一次見面嘅時候我係冇講過任何嘅產品係需要係了解佢哋嘅需求所以成個過程嚟講嘅話客人喺我呢邊嘅信心都比較足雖然我知道佢哋會同步對比其他產品同埋公司但當我講出點解我會選擇aia同埋點解我會加入保險的時候明顯感覺佢對我呢邊嘅信心會比較強",
+      "during-objection": "其實呢位客人主要嘅顧慮就係賠付因為佢認為香港保險水比較深然之後他的身體也比較多少毛病他會認為一般嘅健康險可能會拒絕所以佢一直都沒有了解同埋佢認為佢公司有團體醫療所以佢嘅節奏會比較慢咁但係我同佢拆解咗其實對於新香港人嚟講喺我同佢講解咗成個香港嘅醫療嘅環境啦同埋一啲醫療嘅費用啦令佢覺得喺香港生活嘅話冇一份好好嘅醫療險嘅話呢係比較危險嘅同步我都同佢分析咗佢公司嘅團體醫療大概係點樣嘅情況所以佢會覺得我比較中肯另外佢個太太係沒有工作的所以我也同佢分析咗如果係冇工作有冇團體要嘅情況下喺香港如果買一發生意外或者係其他情況住院嘅話對於佢哋嚟講嘅負擔係點樣",
+      "during-signing": "其實呢個簽單過程係比較多波折嘅因為客人的學友比較多健康嘅問題所以原本傾好嘅係投保爱伴行2而同埋醫療但因為客人太多健康問題導致到投保花嘅時間比較長本身一個case可能要一個鐘或者兩個鐘嘅頭部時間佢一個case已經用咗四個鐘嘅時間去去解答同埋一開始客人認為自己沒有太多健康嘅問題但係當佢攞出健康體檢報告時候其實係好多小問題所以當其時遞投保申請書嘅時候花嘅時間係真係比較多同埋如果係再嚟一次嘅話可能我係會先落訂單同埋問曬佢攞所有嘅健康報告先做投保申請再去搵佢到時候有補充或再修改唔係嘅話就係個時間太耐嘅話客人嘅感受係冇咁好嘅同埋呢佢雖然呢個case客人量解因為佢都知道自己有咗好多健康申報嘅情況係後尾先話畀我聽但係喺呢啲case嘅情況下一定要問齊客人攞所有嘅有醫療紀錄嘅健康報告",
+      "after": "咁然後呢呢個客人嘅保單線發咗之後呢我都有約客人去再重新講解保單啦同埋佢係vitality嘅客戶我都有同佢去講解係點樣用啦同埋我都有做嗰個後座服務嘅回房即係問佢覺得我哋呢邊嘅感覺係點樣咁佢都感覺好好同埋都表示如果身邊有人需要會轉介紹畀我同埋佢太太暫時係冇工作嘅佢表示後期如果想了解保險的話都會找我了解",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795503183466",
+        "duration": 56
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795503237481",
+        "duration": 50
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1795503345978",
+        "duration": 91
+      },
+      {
+        "section": "during-signing",
+        "recordingId": "rec_during-signing_1795503451899",
+        "duration": 100
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1795503536133",
+        "duration": 44
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "56",
+        "group_id": "rec_1795503675615_4h5ue",
+        "key": "recordings/rec_1795503675615_4h5ue/file_0_6ce6f549.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795503675615_4h5ue%2Ffile_0_6ce6f549.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "50",
+        "group_id": "rec_1795503675615_4h5ue",
+        "key": "recordings/rec_1795503675615_4h5ue/file_1_670d070e.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795503675615_4h5ue%2Ffile_1_670d070e.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "91",
+        "group_id": "rec_1795503675615_4h5ue",
+        "key": "recordings/rec_1795503675615_4h5ue/file_2_a5cf4349.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795503675615_4h5ue%2Ffile_2_a5cf4349.webm"
+      },
+      {
+        "section": "during-signing",
+        "duration": "100",
+        "group_id": "rec_1795503675615_4h5ue",
+        "key": "recordings/rec_1795503675615_4h5ue/file_3_abbd75cb.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795503675615_4h5ue%2Ffile_3_abbd75cb.webm"
+      },
+      {
+        "section": "after",
+        "duration": "44",
+        "group_id": "rec_1795503675615_4h5ue",
+        "key": "recordings/rec_1795503675615_4h5ue/file_4_a397e1ca.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795503675615_4h5ue%2Ffile_4_a397e1ca.webm"
+      }
+    ],
+    "submitted_at": 1795503678721,
+    "key": "insurance-cases/case_1795503678721_xncu7_7f80da60.json"
+  },
+  {
+    "id": "case_1795503078829_drcp7",
+    "created_at": 1795503078829,
+    "agent_name": "Kelley",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "56以上",
+      "customer_type": [
+        "企业主/自雇"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "自行認識",
+      "old_customer_scene": "",
+      "prior_coverage": "有其他公司保單",
+      "product_types": [
+        "储蓄/年金"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "1个月内",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [
+        "壽險"
+      ],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "我認為呢一單案例嘅核心唔單止係新人期嘅時候做嘅外花更加係你要物色你身邊嘅coi讓他相信你可以幫佢哋解決問題逗號重要不斷去外化自己週邊有幾多資源唔單止係保險方面可能係銀行又或者香港生活嘅其他方面等佢哋覺得你係一個喺香港可靠的資源和朋友",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "呢一位客人係我爸爸嘅盒生意合作夥伴係因為我喺朋友圈度更新開公司帳戶同埋跟公司銀行帳戶嘅內容而佢對呢樣嘢咁興趣主動去聯繫我之後就打開咗保險呢個話題",
+      "during-need": "",
+      "during-objection": "豬腳過來都係幾時會本同埋產品嘅性質同埋是否中途可以提取然之後如果中途提取個結果會係點樣",
+      "during-signing": "簽單嘅過程都好順利逗號基本上第一次見面fact finding第二次就係方案情現第三次就係簽單",
+      "after": "保單腺發後都有約返時間做保單嘅講解同佢回顧返呢一份產品係點樣嘅咁然之後呢位客人有其他公司帳戶上面嘅需求到一日幫佢解決同埋以及之後嘅銀行帳戶他出現任何問題都會先聯繫我因為他比較信任我呢邊咁都會答應幫我轉介紹然後喺佢簽單嘅同事佢推動咗另外三位生意合作夥伴都喺我呢邊有成交",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795502836828",
+        "duration": 25
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1795502918385",
+        "duration": 15
+      },
+      {
+        "section": "during-signing",
+        "recordingId": "rec_during-signing_1795502886546",
+        "duration": 11
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1795502987362",
+        "duration": 50
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "25",
+        "group_id": "rec_1795503076894_4gp2n",
+        "key": "recordings/rec_1795503076894_4gp2n/file_0_5f2279ea.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795503076894_4gp2n%2Ffile_0_5f2279ea.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "15",
+        "group_id": "rec_1795503076894_4gp2n",
+        "key": "recordings/rec_1795503076894_4gp2n/file_1_ca9f10f6.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795503076894_4gp2n%2Ffile_1_ca9f10f6.webm"
+      },
+      {
+        "section": "during-signing",
+        "duration": "11",
+        "group_id": "rec_1795503076894_4gp2n",
+        "key": "recordings/rec_1795503076894_4gp2n/file_2_9e104d24.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795503076894_4gp2n%2Ffile_2_9e104d24.webm"
+      },
+      {
+        "section": "after",
+        "duration": "50",
+        "group_id": "rec_1795503076894_4gp2n",
+        "key": "recordings/rec_1795503076894_4gp2n/file_3_8803aee5.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795503076894_4gp2n%2Ffile_3_8803aee5.webm"
+      }
+    ],
+    "submitted_at": 1795503078829,
+    "key": "insurance-cases/case_1795503078829_drcp7_cf08c07f.json"
+  },
+  {
+    "id": "case_1795502828935_r2psn",
+    "created_at": 1795502828935,
+    "agent_name": "Kelley",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "26-35",
+      "customer_type": [
+        "年轻单身/新婚",
+        "家庭支柱（有年幼子女）"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "讀書認識",
+      "old_customer_scene": "",
+      "prior_coverage": "有其他公司保單",
+      "product_types": [
+        "储蓄/年金",
+        "意外"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "1个月内",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [
+        "醫療"
+      ],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "我認為呢張單嘅案即係呢個案例嘅最核心嘅點就係一定要畀身邊嘅人知道你係開始做保險喇同埋你會話畀佢聽你點解佢選擇呢個行業同埋選擇aia即係要畀到人哋一個信心因為作為新人嘅話呢冇乜案例可以畀到個客人而佢都知道係你係新人呀所以一定要畀佢感受到你嘅認真同埋信心囉同埋都係要有比較清晰嘅指引",
+      "advice_for_newcomers": "其實呢度同上面就係要官宣係呀調整好心態有個好嘅開始"
+    },
+    "editable_transcription": {
+      "before": "好咁呢個客呢係我嘅第一個客嚟嘅咁我覺得呢個客可以分享嘅係作為第一個case係點樣做呢個係我讀書多年即係認識嘅朋友嚟嘅咁就最緊要係官宣啦即係做咗保險之後第一件事就一定要官宣畀週圍嘅人聽同佢哋講點解我哋要入呢一行咁同埋點解係aia咁就成功可以打開咗呢個話題同埋約到見面",
+      "during-need": "因為當其時呢個客人佢係30歲出頭咁呢啱啱開始有財富嘅累積同埋佢都有累積咗兩三年咁其實佢都會考慮到提前退休呢個問題咁我就同佢做咗個退休嘅規劃啦同埋畀佢即係睇到佢未來想要嘅一啲生活係點樣樣嘅咁當其時就開場白就直接講係退休規劃啦咁直接就冷到去儲蓄喇",
+      "during-objection": "",
+      "during-signing": "咁其實基本上呢個個案係比較成功你因為就第一次見面就fix返定咗同埋同個客人對稱咗訊息啦然之後方案第二部就方案呈現啦咁當時就出咗對應嘅兩至三個預算嘅方案咁客人都根據自己預算去決定然之後就簽單咁簽單過程都冇問題",
+      "after": "嗱然之後保單線發咗之後呢都會約同佢講解返個保單係點樣同埋同佢講返如果將來要提取嘅一個流程或者係金額㗎咁樣大概幾多咁樣都有問身邊嘅人有冇資源呀可以轉介紹逗號咁呢個都算係變咗我身邊嘅一個com即係佢身邊有人需要配置香港保險佢都會轉介紹畀我",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795502410690",
+        "duration": 37
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795502479857",
+        "duration": 38
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1795502532772",
+        "duration": 32
+      },
+      {
+        "section": "during-signing",
+        "recordingId": "rec_during-signing_1795502583355",
+        "duration": 27
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1795502627140",
+        "duration": 39
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "37",
+        "group_id": "rec_1795502826203_3djx0",
+        "key": "recordings/rec_1795502826203_3djx0/file_0_bfb6c0c2.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795502826203_3djx0%2Ffile_0_bfb6c0c2.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "38",
+        "group_id": "rec_1795502826203_3djx0",
+        "key": "recordings/rec_1795502826203_3djx0/file_1_43100dde.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795502826203_3djx0%2Ffile_1_43100dde.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "32",
+        "group_id": "rec_1795502826203_3djx0",
+        "key": "recordings/rec_1795502826203_3djx0/file_2_9496fef7.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795502826203_3djx0%2Ffile_2_9496fef7.webm"
+      },
+      {
+        "section": "during-signing",
+        "duration": "27",
+        "group_id": "rec_1795502826203_3djx0",
+        "key": "recordings/rec_1795502826203_3djx0/file_3_dd0b4702.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795502826203_3djx0%2Ffile_3_dd0b4702.webm"
+      },
+      {
+        "section": "after",
+        "duration": "39",
+        "group_id": "rec_1795502826203_3djx0",
+        "key": "recordings/rec_1795502826203_3djx0/file_4_da88c9b3.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795502826203_3djx0%2Ffile_4_da88c9b3.webm"
+      }
+    ],
+    "submitted_at": 1795502828935,
+    "key": "insurance-cases/case_1795502828935_r2psn_c1530678.json"
+  },
+  {
+    "id": "case_1795502720936_pyggc",
+    "created_at": 1795502720936,
+    "agent_name": "Kelley",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "26-35",
+      "customer_type": [
+        "年轻单身/新婚",
+        "家庭支柱（有年幼子女）"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "讀書認識",
+      "old_customer_scene": "",
+      "prior_coverage": "有其他公司保單",
+      "product_types": [
+        "储蓄/年金",
+        "意外"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "1个月内",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [
+        "醫療"
+      ],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "我認為呢張單嘅案即係呢個案例嘅最核心嘅點就係一定要畀身邊嘅人知道你係開始做保險喇同埋你會話畀佢聽你點解佢選擇呢個行業同埋選擇aia即係要畀到人哋一個信心因為作為新人嘅話呢冇乜案例可以畀到個客人而佢都知道係你係新人呀所以一定要畀佢感受到你嘅認真同埋信心囉同埋都係要有比較清晰嘅指引",
+      "advice_for_newcomers": "其實呢度同上面就係要官宣係呀調整好心態有個好嘅開始"
+    },
+    "editable_transcription": {
+      "before": "好咁呢個客呢係我嘅第一個客嚟嘅咁我覺得呢個客可以分享嘅係作為第一個case係點樣做呢個係我讀書多年即係認識嘅朋友嚟嘅咁就最緊要係官宣啦即係做咗保險之後第一件事就一定要官宣畀週圍嘅人聽同佢哋講點解我哋要入呢一行咁同埋點解係aia咁就成功可以打開咗呢個話題同埋約到見面",
+      "during-need": "因為當其時呢個客人佢係30歲出頭咁呢啱啱開始有財富嘅累積同埋佢都有累積咗兩三年咁其實佢都會考慮到提前退休呢個問題咁我就同佢做咗個退休嘅規劃啦同埋畀佢即係睇到佢未來想要嘅一啲生活係點樣樣嘅咁當其時就開場白就直接講係退休規劃啦咁直接就冷到去儲蓄喇",
+      "during-objection": "",
+      "during-signing": "咁其實基本上呢個個案係比較成功你因為就第一次見面就fix返定咗同埋同個客人對稱咗訊息啦然之後方案第二部就方案呈現啦咁當時就出咗對應嘅兩至三個預算嘅方案咁客人都根據自己預算去決定然之後就簽單咁簽單過程都冇問題",
+      "after": "嗱然之後保單線發咗之後呢都會約同佢講解返個保單係點樣同埋同佢講返如果將來要提取嘅一個流程或者係金額㗎咁樣大概幾多咁樣都有問身邊嘅人有冇資源呀可以轉介紹逗號咁呢個都算係變咗我身邊嘅一個com即係佢身邊有人需要配置香港保險佢都會轉介紹畀我",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795502410690",
+        "duration": 37
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795502479857",
+        "duration": 38
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1795502532772",
+        "duration": 32
+      },
+      {
+        "section": "during-signing",
+        "recordingId": "rec_during-signing_1795502583355",
+        "duration": 27
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1795502627140",
+        "duration": 39
+      }
+    ],
+    "submitted_at": 1795502720936,
+    "key": "insurance-cases/case_1795502720936_pyggc_8e60a4f8.json"
+  },
+  {
+    "id": "case_1795422567872_nm970",
+    "created_at": 1795422567872,
+    "agent_name": "Helen Lui",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "56以上",
+      "customer_type": [
+        "退休/理财规划"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "周年保單回顧",
+      "prior_coverage": "有部分保障",
+      "product_types": [
+        "医疗"
+      ],
+      "annual_premium": "1万以下",
+      "deal_timeline": "一次见面即签",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "總結就係呢其實而家真係好多人好多香港嘅客呢都會上去大陸嗰度咁亦都開始呢真係會用到大陸嘅醫療囉咁而其實呢對一般比較普通市民嚟講呢其實Medical呢年紀大咗之後呢對佢哋嚟講都真係個負擔嚟嘅尤其早咗呢個客咁樣啦咁將近60歲差唔多退休咁樣咁佢都會覺得擔心Medical不停咁加價呢咁第時都會好貴呀又或者負擔唔起咁其實呢個cancel truck呢個plan呢就好幫到佢哋亦都可以俾佢哋好",
+      "advice_for_newcomers": "香港好多客呢年紀大咗嘅時候呢咁因為可能一直公司都有Medical咁自己都冇乜點買Medical嘅咁同埋亦都有好多客呢會見到呢睇住個Mega呢不停咁樣去加價嘅時候呢佢哋都會擔心自己將來退休個使費唔夠咁其實cancer Guardian啊其實Joz呢啲嘅plan呢都好幫到佢哋嘅咁就唔使一定要買Medical囉因為其實"
+    },
+    "editable_transcription": {
+      "before": "個客呢其實一直呢都係有公司Medical 㗎咁所以呢佢一直呢就覺得自己未退休嘅時候呢都唔需要買Medical住啦咁咁其實呢之前呢咁我都同佢做Review嘅時候呢咁我都同佢做咗啲Saving就係既然佢覺得公司已經有Medical咁然之後唔需要買嘅時候呢即係跳咗先需要買嘅時候呢咁佢而家做定份Saving先咁第時呢等嗰個Saving溫度佢退休嘅時候呢就可以用佢哋公道時咁Medical咁但係呢當今次同佢見面嘅時候呢咁佢有啲諗法又有啲轉咗囉喎咁呢佢就覺得而家大陸啲醫療都咁好咁所以呢其實將來呢有啲咩事呢就去大陸醫都得啦又好平咁就唔需要再做個Medical咁咁我都同佢提議我係呀其實因為其實佢都好buy大陸嗰邊嘅醫療同埋佢同佢屋企人成日都返大陸玩嘅而家咁所以有個妹妹都仲仲",
+      "during-need": "因為其實呢個客呢佢自己都提過嘅大陸嗰邊啲醫療呢好平呀所有嘅檢查都好平啦醫療費用都好平啦咁樣咁同埋呢佢哋亦都可以譬如第時佢就快退休年齡啊嗰啲醫療券啊各樣嘢都可以喺大陸用啊嘅時候呢咁佢就覺得響香港買個Miracle呢唔係好抵貴咁既然咁大陸有得選擇就去大陸咁但係我都有同佢講返咁其實呢最怕呢就係cancer嘅時候嘅藥啦因為其實",
+      "during-objection": "咁其實呢佢都有睇到嘅佢見到嗰個cancer Jack呢點解香港呢都係淨係包政府醫院咁就唔包私家醫院咁我都有同佢講過其實呢而家喺私家醫院開嘅鏢靶藥大部份呢喺政府呢都有得幫你開嘅咁只不過呢係大要自費嘅啫咁所以基本上私家醫院同政府醫院呢可以開相同嘅藥只不過就係私家醫院你要俾多一次診金囉因為廖醫生開㗎嘛呢隻藥咁政府醫院呢咁你就可以攞咗嗰支藥之後你去睇返嗰個政府醫生咁響政府度開返嗰啲藥咁嗰個診金都會平啲咁所以正正呢亦都似合我哋好似合我哋Cancel Jack呢個保障嘅原則嘅就因為始終你佢包政府醫院嘅藥呀嘛咁同埋亦都包part of大陸醫院嘅藥費嗎咁所以其實啱啱好呢個嗰個嘅",
+      "during-signing": "簽單過程其實係順利嘅冇乜意義就係只不過係頭先講嗰啲關於淨係包政府醫療淨係包政府醫院裏面嘅藥費咁樣咁呢個解決咗就冇乜問題一齊都好順利",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795422147688",
+        "duration": 87
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795422214637",
+        "duration": 61
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1795422305892",
+        "duration": 70
+      },
+      {
+        "section": "during-signing",
+        "recordingId": "rec_during-signing_1795422357484",
+        "duration": 17
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1795422383454",
+        "duration": 21
+      }
+    ],
+    "submitted_at": 1795422567872,
+    "key": "insurance-cases/case_1795422567872_nm970_dc5c920b.json"
+  },
+  {
+    "id": "case_1795420154335_ah2cl",
+    "created_at": 1795420154335,
+    "agent_name": "",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "56以上",
+      "customer_type": [
+        "家庭支柱（有年幼子女）",
+        "内地客户"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "公司分配名單",
+      "old_customer_scene": "",
+      "prior_coverage": "有其他公司保單",
+      "product_types": [
+        "储蓄/年金",
+        "寿险"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "3个月以上",
+      "has_objection": "有",
+      "objections": [
+        "保費貴/超出預算"
+      ],
+      "other_insurance_types": [
+        "儲蓄/年金",
+        "壽險"
+      ],
+      "sign_success": "未簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "個總結就係其實要知清楚呢最緊要知清楚呢嗰刻最擔心係乜嘢因為其實佢當然從來都冇同我提過佢最擔心係阿細仔啦咁但係你會聽得出就係佢想每個屋企人都做份儲蓄俾佢咁我問佢個原因都係話留返啲資產俾佢哋諗咁但係當我再Sell去太太即買份人壽俾阿太太嘅時候呢咁佢都有同我提過唔使啦唔使再買俾佢啦佢有份儲蓄咁佢都係想留啲錢俾細仔咁樣咁你就聽到個重點即係佢會係着重去細仔嗰度多啲嘅經即係驚將來冇人照顧佢又或者想確保返阿細仔呢一生都有啲保障咁樣咁所以呢就將佢我就將個Focus擺出落去人壽係放細仔嘅保障嗰度咁同埋解釋清楚俾個客聽因為因為始終落佢去買呢張單個名係阿媽嗎咁阿媽要嚟簽單㗎嘛咁佢個感覺就以為係買俾阿媽咁就要同個客clarify返搞清楚等佢清楚知道你呢份單係俾佢阿仔俾佢最關心嗰個人㗎囉",
+      "advice_for_newcomers": "係咁話俾個客聽我呢個係唔同嘅plan嚟㗎咁紙鶴只係需要呢着重返個Benefit俾個客廳on呢張單其實對佢有啲咩Benefit好咗因為我哋好多時都會跟嘛譬如我哋買緊嗰個Saving去嗰個plan突然間公司停售要出個新嘅咁你就響新嗰個plan度搵返一啲好處搵返啲對個客有益嘅重點再Sell足唔需要特別同啲人去講呢個其實上次俾你Cell你未買嗰個plan同今次嗰個係唔同㗎係兩個plan嚟㗎其實都唔需要嘅只係要話返俾佢聽呢個而家我俾你呢個計劃對你有啲咩好處有啲乜嘢嘅着數"
+    },
+    "editable_transcription": {
+      "before": "呢個客呢咁其實就係因為年紀大啦咁所以呢想分配一啲開始分配一啲資產俾佢加人咁所以呢就會做幾份儲蓄俾佢太太啦俾佢大女啦同俾佢細仔每人一份嘅咁然之後呢因為細仔仲細呀嘛咁除咗呢個嘅儲蓄即係long Mary佢哋之外呢咁我都仲提議佢買多個人壽俾佢太太嘅咁呢咁我同佢傾嘅時候呢出錯呢我就俾咗",
+      "during-need": "咁因為呢其實活言人生呢雖然呢嗰個升值好多啦到80至90歲嗰啲期間咁呢樣嘢都吸引嘅咁但係呢始終呢嗰個即時呢嗰個保障呢就凍乾呢就冇WWE三咁大咁所以呢今次呢我去到嘅時候呢咁同佢傾緊其實呢個人有啲咩function啊即係包括可以喺其實受保人未離世嘅時候就已經可以將佢財產咁分配俾佢個仔去用啊咁樣又呢啲function之外呢咁我仲有同佢講呢就係其實以有一個好啲嘅選擇就係一筆過俾晒啲保費佢咁就換一個再大啲嘅保障額因為其實80歲到90歲咁佢哋呢始終都會覺得我而家嚟咁遠可能到時都唔會有咁長命佢哋有呢個concert咁所以今次呢我就俾埋W E3佢去揀咁但係我就冇同佢講係第二個計劃我就只係同佢講有啲乜嘢Benefit多咗同埋係一筆過比晒保費嘅咁俾咗Elevation佢睇咁就變咗呢佢其實用相同嘅保費呢佢係嗰個保額係會比活言人生的大多三倍嘅咁即是我感覺呢就好好多啦咁所以呢咁佢就要都會",
+      "during-objection": "個客人最初嘅顧慮呢就係其實佢覺得佢已經買咗一份儲蓄俾佢嗰個太太啦嘛咁佢就重點呢就去着重去細仔嗰度因為細仔年紀細驚佢真係想俾多啲嘅保障佢咁佢講時初初嘅感覺就係我已經有份儲蓄俾太太就冇需要再去做多份保險俾佢太太咁我就要同佢clarify返去拉返佢睇我呢個保障雖然係落太太個名買但係其實保係補佢個細仔嘅咁俾返睇佢清楚個保單有啲咩function點解會係Benefit係佢個細仔唔係俾佢睇睇呢咁佢就明白咗咁所以佢就",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795419790466",
+        "duration": 49
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795419916707",
+        "duration": 107
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1795419974673",
+        "duration": 44
+      }
+    ],
+    "submitted_at": 1795420154335,
+    "key": "insurance-cases/case_1795420154335_ah2cl_0648b779.json"
+  },
+  {
+    "id": "case_1795419554087_76vhk",
+    "created_at": 1795419554088,
+    "agent_name": "Helen Lui",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "46-55",
+      "customer_type": [
+        "内地客户"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "完全冇保障",
+      "product_types": [
+        "危疾",
+        "医疗"
+      ],
+      "annual_premium": "1-3万",
+      "deal_timeline": "1-3个月",
+      "has_objection": "有",
+      "objections": [
+        "想比較其他公司"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "總結就係其實個客呢原本係想都係想着做埋啲保障俾個屋企啦因為個referral最主要就係擔心我將來如果佢哋有啲咩事呢佢哋自己俾唔起錢去醫呢referral都會幫手嘅咁所以呢就俾返個保障佢屋企人咁等佢將來就算真係要負擔佢哋嘅醫療費用都負擔少啲咁樣咁所以就係因為正正係呢個point呢咁所以呢我就加大佢嗰個保障嘅範圍加大個保障額因為其實佢哋睇到好簡單吖嘛咁危疾補幾多個額就好好fx㗎嘛咁你見到保誠嗰邊係補100,000美金就100,000美金我哋補百萬美金就百萬美金係Fix咗嘅咁如果我哋加多另外一啲Extra嘅保障俾佢咁例如好似加咗cancer Guy嘅望落去咁佢哋就會覺得有實用啲之餘咁性價比較高啲亦都個保障範圍會",
+      "advice_for_newcomers": "比新同事嘅建議就係呢有好多時候呢我哋未必會係每一種plan都會贏對方㗎嘛即係未必會贏第二間保險公司㗎嘛咁當然啦咁你同個客點樣去check啊呢個都係重要嘅但係相對地呢亦都要重點放返喺呢其實拉遠啲去睇如果萬一去逛緊plan嘅時候個客係擔心保障方面多啲呀定係還是其他嘅着重回報啊咁樣你要睇一睇個客究竟係重點啲乜嘢咁就拉返去睇佢其實比較着眼嘅地方咁就唔好再響度淨係望落去嗰啲"
+    },
+    "editable_transcription": {
+      "before": "",
+      "during-need": "",
+      "during-objection": "",
+      "during-signing": "咁因為我都佢都有send保誠嗰啲嘅proposal俾我睇我自己都有攞嚟睇咁因為我哋嗰啲危疾嗰啲Elevation呢所有有啲return呢無論Karen Tee同浪基都輸呀嘛咁所以呢咁我就唔可以淨係用個危疾嚟打去哋個危疾咁我就轉咗喺保障個方面入手咁所以後尾呢我將嗰個危疾保障額呢就調細咗少少咁然之後呢用剩返嘅budget呢就愛嚟換咗加個cancer Gundy落去咁望落去呢咁個嗰個保障額呢就大咗好多啦咁當然都係收個喉啦其實最而家最使錢使得多嘅一定係",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795419178539",
+        "duration": 13
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795419206839",
+        "duration": 21
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1795419242564",
+        "duration": 29
+      },
+      {
+        "section": "during-signing",
+        "recordingId": "rec_during-signing_1795419355803",
+        "duration": 68
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1795419410182",
+        "duration": 27
+      }
+    ],
+    "submitted_at": 1795419554088,
+    "key": "insurance-cases/case_1795419554087_76vhk_1139794e.json"
+  },
+  {
+    "id": "case_1795159638952_nhwdu",
+    "created_at": 1795159638952,
+    "agent_name": "Helen Lui",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "56以上",
+      "customer_type": [
+        "家庭支柱（有年幼子女）",
+        "内地客户"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "周年保單回顧",
+      "prior_coverage": "有部分保障",
+      "product_types": [
+        "危疾"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "1-3个月",
+      "has_objection": "有",
+      "objections": [
+        "想比較其他公司"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "咁其實呢其實呢我同個客食飯嘅時候呢其實佢佢叫埋佢個大陸嗰個agent係一齊出嚟食嘅咁呢當然啦咁agent同agent同台食飯咁對方呢check check呢就當然係不停咁樣表現自己啦咁覺得自己好即不停咁樣有小柴香港嗰啲保險呀點樣抬高佢哋而家嗰啲專業度呀咁咁其實呢呢一方面呢我就冇理到佢嘅即係我冇同佢鬥多亦都冇同佢爭拗嘅我只不過諗係做返我自己啲嘢我淨係講我哋公司啫佢哋自己公司佢哋大陸嘅保險係點樣呢我係完全呢一句都冇踩過都冇去超人去嘅咁嗰個嗰個情況呢其實個客係會睇到嘅因為個客呢見到佢係不停咁樣去拗嘢呀去表面自己呀嘅時候呢個客有少少尷尬咁你呢啲位呢其實就就攞咗分囉咁再咁再跟住當然你話同佢比較下兩個兩個兩邊嘅保障嘅時候咁佢嗰個agent都會出聲㗎嘛咁佢agent呢都會話佢哋都可以攞嚟比較㗎嘛即係會會幫我個客比較㗎嘛咁我都好大方咁樣講即係我都話好呀咁我哋send大家交換咗個plan嚟睇下跟住大家邊個優點呀咁大家知道等個客知道啦咁樣知得全面啲囉咁所以其實如果即係我好相信呢呢啲情況呢唔會係第一次發生㗎我都應該係好多人身上都會發生呀咁你嗰個應變呢就唔好逞強囉即係唔好同佢死過囉要畀啲耐性咁其實個客呢係會見到嘅同埋都會知道你哋嘅分別嘅",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "呢個客係我而家嘅客介紹嘅當年呢佢介紹佢過嚟嘅時候呢就因為佢有三個小朋友咁所以呢就幫佢三個小朋友分別買咗我哋嘅儲蓄加醫療咁另外呢都幫阿大女賣咗危疾保險嘅",
+      "during-need": "咁今次同佢review嘅時候呢咁正常呢都係我做咗佢excel表畀佢啦咁就剔曬佢而家有啲乜嘢嘅保障咁但我會將嗰個我哋所有嘅有嘅保障例如住院呀意外呀重疾呀人壽呀儲蓄呀嗰啲呢我全部呢分開寫曬喺個excel都到嘅咁如果係有嗰啲保障呢我先take或者寫少少內容我去如果佢冇嗰啲呢咁我就會留空佢又或者填啲識落去咁樣嘅咁呢個係一睇嘅時候呢就會好清晰咁睇到自己冇乜嘢保障咁所以呢當我做個表嘅時候喇我一路同佢講呢我就同佢睇啦其實你兩個細嘅小朋友呢係仲未有危疾嘅咁咁危疾嘅作用係乜嘢呢咁其實佢而家有個醫療咁就放嚟負責佢個醫療費用啦咁但係就保障呢就其實好似愛嚟保障佢嘅生活費用啦即係你而家又幫佢做儲蓄但係將來如果買一第時自己出嚟做嘢呀有啲咩",
+      "during-objection": "咁因為呢佢自己喺本身呢佢自己喺大陸呢都有好多大陸agent呢馬住佢嘅就send去大陸嗰啲保單嘢咁佢都有話想睇一睇國內嗰啲危疾保障囉咁跟住係我好呀冇問題呀我話可以叫佢畀啲資料我幫佢做下畀間我咁同埋我就攞返出嚟講我咁點解你當年唔係醫療你會嚟香港咪你唔喺國內買呢咁樣咁問下佢嘅諗法囉咁佢又解釋畀我哋聽當然就係嗰啲信唔過呀又話佢國內嘅醫療可能冇報得咁好呀啲仔又可能去外國讀書呀都係嗰啲嘅原因咁就拉返佢去諗返點解當初要嚟香港買嗰個危疾囉咁跟住然之後再幫佢睇返去大陸嗰啲plan囉咁其實國內嘅藝術同香港呢係冇得畀嘅因為大陸啲危疾呢佢好多時都係呢供錢囉跟住呢第時係可以攞返嗰個供錢嘅本金咁但係呢嗰個保額呢就升值得好少啦亦都唔會現金價值嗰度呢係冇得升值嘅咁所以呢一畀之後呢咁我哋有多重保呀又配好多次呀咁冇呀又升值呀感覺嘅我哋都係贏佢嘅咁就咁就好簡單個客就知自然你返我哋嘅優點出嚟咁個客就知自然然就會揀返香港嘅危疾㗎喇",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795159261803",
+        "duration": 28
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795159354561",
+        "duration": 83
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1795159464950",
+        "duration": 97
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "28",
+        "group_id": "rec_1795159637741_h06ur",
+        "key": "recordings/rec_1795159637741_h06ur/file_0_c4de5f3a.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795159637741_h06ur%2Ffile_0_c4de5f3a.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "83",
+        "group_id": "rec_1795159637741_h06ur",
+        "key": "recordings/rec_1795159637741_h06ur/file_1_72ff366e.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795159637741_h06ur%2Ffile_1_72ff366e.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "97",
+        "group_id": "rec_1795159637741_h06ur",
+        "key": "recordings/rec_1795159637741_h06ur/file_2_d27f5c23.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795159637741_h06ur%2Ffile_2_d27f5c23.webm"
+      }
+    ],
+    "submitted_at": 1795159638952,
+    "key": "insurance-cases/case_1795159638952_nhwdu_66c63e16.json"
+  },
+  {
+    "id": "case_1795159635372_0kcx6",
+    "created_at": 1795159635372,
+    "agent_name": "Helen Lui",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "56以上",
+      "customer_type": [
+        "家庭支柱（有年幼子女）",
+        "内地客户"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "周年保單回顧",
+      "prior_coverage": "有部分保障",
+      "product_types": [
+        "危疾"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "1-3个月",
+      "has_objection": "有",
+      "objections": [
+        "想比較其他公司"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "咁其實呢其實呢我同個客食飯嘅時候呢其實佢佢叫埋佢個大陸嗰個agent係一齊出嚟食嘅咁呢當然啦咁agent同agent同台食飯咁對方呢check check呢就當然係不停咁樣表現自己啦咁覺得自己好即不停咁樣有小柴香港嗰啲保險呀點樣抬高佢哋而家嗰啲專業度呀咁咁其實呢呢一方面呢我就冇理到佢嘅即係我冇同佢鬥多亦都冇同佢爭拗嘅我只不過諗係做返我自己啲嘢我淨係講我哋公司啫佢哋自己公司佢哋大陸嘅保險係點樣呢我係完全呢一句都冇踩過都冇去超人去嘅咁嗰個嗰個情況呢其實個客係會睇到嘅因為個客呢見到佢係不停咁樣去拗嘢呀去表面自己呀嘅時候呢個客有少少尷尬咁你呢啲位呢其實就就攞咗分囉咁再咁再跟住當然你話同佢比較下兩個兩個兩邊嘅保障嘅時候咁佢嗰個agent都會出聲㗎嘛咁佢agent呢都會話佢哋都可以攞嚟比較㗎嘛即係會會幫我個客比較㗎嘛咁我都好大方咁樣講即係我都話好呀咁我哋send大家交換咗個plan嚟睇下跟住大家邊個優點呀咁大家知道等個客知道啦咁樣知得全面啲囉咁所以其實如果即係我好相信呢呢啲情況呢唔會係第一次發生㗎我都應該係好多人身上都會發生呀咁你嗰個應變呢就唔好逞強囉即係唔好同佢死過囉要畀啲耐性咁其實個客呢係會見到嘅同埋都會知道你哋嘅分別嘅",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "呢個客係我而家嘅客介紹嘅當年呢佢介紹佢過嚟嘅時候呢就因為佢有三個小朋友咁所以呢就幫佢三個小朋友分別買咗我哋嘅儲蓄加醫療咁另外呢都幫阿大女賣咗危疾保險嘅",
+      "during-need": "咁今次同佢review嘅時候呢咁正常呢都係我做咗佢excel表畀佢啦咁就剔曬佢而家有啲乜嘢嘅保障咁但我會將嗰個我哋所有嘅有嘅保障例如住院呀意外呀重疾呀人壽呀儲蓄呀嗰啲呢我全部呢分開寫曬喺個excel都到嘅咁如果係有嗰啲保障呢我先take或者寫少少內容我去如果佢冇嗰啲呢咁我就會留空佢又或者填啲識落去咁樣嘅咁呢個係一睇嘅時候呢就會好清晰咁睇到自己冇乜嘢保障咁所以呢當我做個表嘅時候喇我一路同佢講呢我就同佢睇啦其實你兩個細嘅小朋友呢係仲未有危疾嘅咁咁危疾嘅作用係乜嘢呢咁其實佢而家有個醫療咁就放嚟負責佢個醫療費用啦咁但係就保障呢就其實好似愛嚟保障佢嘅生活費用啦即係你而家又幫佢做儲蓄但係將來如果買一第時自己出嚟做嘢呀有啲咩",
+      "during-objection": "咁因為呢佢自己喺本身呢佢自己喺大陸呢都有好多大陸agent呢馬住佢嘅就send去大陸嗰啲保單嘢咁佢都有話想睇一睇國內嗰啲危疾保障囉咁跟住係我好呀冇問題呀我話可以叫佢畀啲資料我幫佢做下畀間我咁同埋我就攞返出嚟講我咁點解你當年唔係醫療你會嚟香港咪你唔喺國內買呢咁樣咁問下佢嘅諗法囉咁佢又解釋畀我哋聽當然就係嗰啲信唔過呀又話佢國內嘅醫療可能冇報得咁好呀啲仔又可能去外國讀書呀都係嗰啲嘅原因咁就拉返佢去諗返點解當初要嚟香港買嗰個危疾囉咁跟住然之後再幫佢睇返去大陸嗰啲plan囉咁其實國內嘅藝術同香港呢係冇得畀嘅因為大陸啲危疾呢佢好多時都係呢供錢囉跟住呢第時係可以攞返嗰個供錢嘅本金咁但係呢嗰個保額呢就升值得好少啦亦都唔會現金價值嗰度呢係冇得升值嘅咁所以呢一畀之後呢咁我哋有多重保呀又配好多次呀咁冇呀又升值呀感覺嘅我哋都係贏佢嘅咁就咁就好簡單個客就知自然你返我哋嘅優點出嚟咁個客就知自然然就會揀返香港嘅危疾㗎喇",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795159261803",
+        "duration": 28
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795159354561",
+        "duration": 83
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1795159464950",
+        "duration": 97
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "28",
+        "group_id": "rec_1795159634006_wheqx",
+        "key": "recordings/rec_1795159634006_wheqx/file_0_b7c28a57.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795159634006_wheqx%2Ffile_0_b7c28a57.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "83",
+        "group_id": "rec_1795159634006_wheqx",
+        "key": "recordings/rec_1795159634006_wheqx/file_1_e6bcc34e.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795159634006_wheqx%2Ffile_1_e6bcc34e.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "97",
+        "group_id": "rec_1795159634006_wheqx",
+        "key": "recordings/rec_1795159634006_wheqx/file_2_556a9d21.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795159634006_wheqx%2Ffile_2_556a9d21.webm"
+      }
+    ],
+    "submitted_at": 1795159635372,
+    "key": "insurance-cases/case_1795159635372_0kcx6_76440dd1.json"
+  },
+  {
+    "id": "case_1795159055063_zd0uh",
+    "created_at": 1795159055063,
+    "agent_name": "Helen Lui",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "46-55",
+      "customer_type": [
+        "高净值客",
+        "内地客户"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "其他場景",
+      "prior_coverage": "有部分保障",
+      "product_types": [
+        "投资相连"
+      ],
+      "annual_premium": "一次性繳付",
+      "deal_timeline": "1-3个月",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "想總結嘅就係其實嗰啲客嘅需要呢好多時都係佢嗰個日常生活裏面要處理緊嘅問題囉咁同你哋傾多啲閒計了解下佢哋日常生活呢咁專登就可以搵位sell單呀",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "呢個客係我第一個國內客嚟嘅係一個香港嘅朋友介紹佢一個響大陸做嘢做生意嘅朋友畀我識個大陸做生意嘅朋友介紹呢個客畀我識嘅",
+      "during-need": "咁其實佢佢話我大陸第一個行呀嘛咁想去check check呢已經幫兩個仔女呢買咗理財㗎喇咁就嗰陣時就係一千萬人仔呀兩個夾埋16萬美金一年到啦保費兩張單咁跟住然之後呢一直呢我都同佢keep住關係嘅咁後尾呢咁阿仔呢就大過啦咁就去美國讀書咁跟住呢開始呢我又同佢remove返啲保單啦因為其實佢中間都有介紹咗好多盒畀我嘅反而自己就冇乜點加得咁佢個仔響外國讀書咁我就知道同佢revivo單嘅時候呢咁我就知道呢其實呢佢哋響大陸拎錢去美國係好麻煩因為一年淨係可以出五萬蚊美金一文話佢個仔喺外國讀書呢咁都試過可以呢轉多啲窗外面嘅但係就好麻煩囉咁我就見到佢呢樣嘢咁我就同佢sell tmp派息基金咁我話其實而家投資市場啦咁佢自己買好多股票囉美國喺大陸當一次到死啦咁跟住我話其實而家投資真係好多時無論去國內呀香港呀定係國外呀好多人都係頭投資去美國嗰邊啦呢幾年嗰個美股嗰邊都反應都好好咁同埋我哋呢呢個派息基金呢咁係每一個月都派利息落嚟嘅咁你就變咗呢可以每一個月呢都儲一嚿錢喺你個香港戶口度咁到時呢到對年尾呢個仔而家學費呢咁你仲可以直接呢喺香港去戶口度就轉去美國交學費喇",
+      "during-objection": "咁佢有擔心過嗰啲美股喺度一來唔熟啦同埋佢都擔心會唔會有金融海嘯呀咁樣嗰啲嘢嘅咁我都有同佢講返呢其實我哋tmp呢個呢嗱咁早先一來呢佢派息啦咁你一來一直唔買返隻股票出嚟呢咁佢都會派息嘅當然嗰個利息會有機會有波動咁第一路你都會派息去你嗰個銀行戶口度嘅咁所以呢就其實都係賺咗先啦袋咗先啦咁夜來呢就係其實我哋呢呢個tmp呢有人受保本嘅問一啲持有人呢即係佢本人啦去世嘅話呢咁如果嗰時戶口價值嘅蝕呢公司呢都會補返個本呀你陪畀佢受益人嘅咁佢就好拜呢一點囉",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795158754916",
+        "duration": 18
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795158870008",
+        "duration": 110
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1795158930823",
+        "duration": 48
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "18",
+        "group_id": "rec_1795159053905_yg28l",
+        "key": "recordings/rec_1795159053905_yg28l/file_0_f9292bc4.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795159053905_yg28l%2Ffile_0_f9292bc4.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "110",
+        "group_id": "rec_1795159053905_yg28l",
+        "key": "recordings/rec_1795159053905_yg28l/file_1_8006b092.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795159053905_yg28l%2Ffile_1_8006b092.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "48",
+        "group_id": "rec_1795159053905_yg28l",
+        "key": "recordings/rec_1795159053905_yg28l/file_2_4a94eaba.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795159053905_yg28l%2Ffile_2_4a94eaba.webm"
+      }
+    ],
+    "submitted_at": 1795159055063,
+    "key": "insurance-cases/case_1795159055063_zd0uh_66349a53.json"
+  },
+  {
+    "id": "case_1795159053151_e0i7s",
+    "created_at": 1795159053151,
+    "agent_name": "Helen Lui",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "46-55",
+      "customer_type": [
+        "高净值客",
+        "内地客户"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "其他場景",
+      "prior_coverage": "有部分保障",
+      "product_types": [
+        "投资相连"
+      ],
+      "annual_premium": "一次性繳付",
+      "deal_timeline": "1-3个月",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "想總結嘅就係其實嗰啲客嘅需要呢好多時都係佢嗰個日常生活裏面要處理緊嘅問題囉咁同你哋傾多啲閒計了解下佢哋日常生活呢咁專登就可以搵位sell單呀",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "呢個客係我第一個國內客嚟嘅係一個香港嘅朋友介紹佢一個響大陸做嘢做生意嘅朋友畀我識個大陸做生意嘅朋友介紹呢個客畀我識嘅",
+      "during-need": "咁其實佢佢話我大陸第一個行呀嘛咁想去check check呢已經幫兩個仔女呢買咗理財㗎喇咁就嗰陣時就係一千萬人仔呀兩個夾埋16萬美金一年到啦保費兩張單咁跟住然之後呢一直呢我都同佢keep住關係嘅咁後尾呢咁阿仔呢就大過啦咁就去美國讀書咁跟住呢開始呢我又同佢remove返啲保單啦因為其實佢中間都有介紹咗好多盒畀我嘅反而自己就冇乜點加得咁佢個仔響外國讀書咁我就知道同佢revivo單嘅時候呢咁我就知道呢其實呢佢哋響大陸拎錢去美國係好麻煩因為一年淨係可以出五萬蚊美金一文話佢個仔喺外國讀書呢咁都試過可以呢轉多啲窗外面嘅但係就好麻煩囉咁我就見到佢呢樣嘢咁我就同佢sell tmp派息基金咁我話其實而家投資市場啦咁佢自己買好多股票囉美國喺大陸當一次到死啦咁跟住我話其實而家投資真係好多時無論去國內呀香港呀定係國外呀好多人都係頭投資去美國嗰邊啦呢幾年嗰個美股嗰邊都反應都好好咁同埋我哋呢呢個派息基金呢咁係每一個月都派利息落嚟嘅咁你就變咗呢可以每一個月呢都儲一嚿錢喺你個香港戶口度咁到時呢到對年尾呢個仔而家學費呢咁你仲可以直接呢喺香港去戶口度就轉去美國交學費喇",
+      "during-objection": "咁佢有擔心過嗰啲美股喺度一來唔熟啦同埋佢都擔心會唔會有金融海嘯呀咁樣嗰啲嘢嘅咁我都有同佢講返呢其實我哋tmp呢個呢嗱咁早先一來呢佢派息啦咁你一來一直唔買返隻股票出嚟呢咁佢都會派息嘅當然嗰個利息會有機會有波動咁第一路你都會派息去你嗰個銀行戶口度嘅咁所以呢就其實都係賺咗先啦袋咗先啦咁夜來呢就係其實我哋呢呢個tmp呢有人受保本嘅問一啲持有人呢即係佢本人啦去世嘅話呢咁如果嗰時戶口價值嘅蝕呢公司呢都會補返個本呀你陪畀佢受益人嘅咁佢就好拜呢一點囉",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795158754916",
+        "duration": 18
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795158870008",
+        "duration": 110
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1795158930823",
+        "duration": 48
+      }
+    ],
+    "submitted_at": 1795159053151,
+    "key": "insurance-cases/case_1795159053151_e0i7s_78f4d0b2.json"
+  },
+  {
+    "id": "case_1795158570766_bkekz",
+    "created_at": 1795158570766,
+    "agent_name": "Helen Lui",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "46-55",
+      "customer_type": [
+        "子女已成年"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "周年保單回顧",
+      "prior_coverage": "有部分保障",
+      "product_types": [
+        "医疗"
+      ],
+      "annual_premium": "3-5万",
+      "deal_timeline": "1-3个月",
+      "has_objection": "有",
+      "objections": [
+        "覺得自己唔需要"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "其實呢嗰個總結就係啦如果唔係即係好咗呢個客係歐洲passport呀咁樣嗰啲呢其實佢雖然住喺中國咁但係其實佢哋呢都有好多restriction嘅例如佢哋有一啲嘅醫療呢佢啲係買唔到囉又例如佢哋買危疾要加25% loading啦咁有時back office呢搭得都麻麻地清楚咁你要cross check返check清楚先因為我第一單同佢簽危疾嘅時候都係簽嘅時候明明呢話居住地喺大陸係冇問題嘅咁跟住後尾簽咗喇跟住出pending話加25% loading咁咪要再簽proposal咁樣咁呢樣嘢呢都係有啲麻煩咁需要check清楚咁同埋呢就係佢嗰個居住地呢有好多時候呢買medical單呢都係計去居住地嘅但係嗰個passport呢係絕對影響到佢嗰啲加價同loading因為啱啱我幫另外一個外國係check都係佢係canadian佢住喺美國同埋bangkok兩個地方週圍走嘅咁公司banking呢就加75% loading轉美國呢就加50% loading code咁呢啲都要check清楚囉咁同埋要問多幾次公司囉",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "咁呢個客係個外國人嚟嘅咁佢歐洲人囉咁佢喺呢十幾廿年都喺國內同澳門工作而家喺澳門工作嘅咁太太就係國內人咁之前呢咁佢就同我買咗醫療啦因為佢搬咗去澳門嗰邊做嘢嘛咁佢就冇公司冇medical畀佢嘅咁所以佢就要有需要埋個medical啦即係住院嘅醫療囉咁後尾同佢做review嘅時候呢因為佢medical其實呢鬼佬嘅性格囉即係其實有時呢就淨係睇咗少少嘢呢就唔會攞嚟claim呀咁亦都唔係好勤力咁每年去做body check呀咁只不過真係好有需要呀跌斷手呀嗰啲先會去睇下醫生咁樣嘅平時我照睇醫生嘅咁嗰次咁就同佢搞呢咁然之後就同佢順便review保單咁其實因為佢除咗份醫療呢咁佢就乜都冇㗎喇咁所以呢我就建議佢買危疾啦咁但係其實呢佢危疾呢個費用係高嘅個槓桿都比較低嘅因為年紀大吖嘛咁五十幾歲咁佢就覺得冇乜需要咁同埋都係一般男人心態覺得自己好健康farmacistry都好健康咁跟住然之後就唔想買危疾嘅咁跟住後面我就繼續同佢review返佢嘅existing嗰個medical啦係點樣賠呢因為佢本身呢係一個歐洲嘅passport咁所以呢佢係唔可以買ceo系列嘅醫療呀佢只係可以買到supervis talf呀咁樣嗰種又上限嘅醫藥咁我都同佢解釋返佢個醫療呢其實係有限制嘅有上限嘅咁所以呢嗰個coverage drag其實唔夠咁佢仲有少少危疾啦就唔係好多咁樣咁結果咁後尾同佢傾呢佢係因為其實我哋嗰啲嘅危疾如果唔冇病嘅話佢覺得自己唔會有病呀個return又唔高咁但係除咗冇冇病嘅話呢如果唔攞嚟賠償嘅話呢咁佢就覺得折咗咁因為我話咗畀佢聽過其實其實如果你冇陪過到第時都會變一個人壽嘅咁但係問題就係佢而家嘅兩個仔女都唔係佢自己生嘅係佢嗰個老婆同佢嘅前夫生嘅咁然下先聽下聽下你就會知道佢覺得個工危疾買完如果自己冇賠嘅話攞返嘅錢又唔多但係就反而係第時會變咗人手陪畀佢哋嘅話咁佢就覺得冇呢個需要喇咁所以跟住呢我就將佢轉咗去sell cancel guardian因為cancel guardian呢一來保費又平嗎個保障有大啦咁我都係sell佢買最大嗰隻嘅即係三百萬一次嘅賠償額嘅咁佢因為個保障槓桿好大囉咁二來呢就係佢嗰個係冇乜人受成就喺裏面呀就算佢死咗呢都冇乜錢賠出嚟咁佢聽咗落去呢就舒服啲又覺得嗰個又覺得嗰個保障夠喇佢就覺得我咁好囉我最驚都係cancer cancer係最最用嗰啲錢多嘅咁然之後又唔會有新顧賠償咁佢就",
+      "during-need": "",
+      "during-objection": "",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795158428399",
+        "duration": 216
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "216",
+        "group_id": "rec_1795158569830_le587",
+        "key": "recordings/rec_1795158569830_le587/file_0_fc55c953.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795158569830_le587%2Ffile_0_fc55c953.webm"
+      }
+    ],
+    "submitted_at": 1795158570766,
+    "key": "insurance-cases/case_1795158570766_bkekz_c54ba19e.json"
+  },
+  {
+    "id": "case_1795158091597_f07uf",
+    "created_at": 1795158091597,
+    "agent_name": "Helen Lui",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "46-55",
+      "customer_type": [
+        "家庭支柱（有年幼子女）"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "周年保單回顧",
+      "prior_coverage": "有部分保障",
+      "product_types": [
+        "储蓄/年金"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "1个月内",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "同前一部分",
+      "advice_for_newcomers": "咁我覺得係得你名下嘅客呢你都要得閒要下佢review囉咁因為其實你要同嗰個客有嗰個基本嘅信任咁佢起碼要識得你先幫你你幫佢跟住啲嘢先等佢知道我哋都會同佢經理跟得幾好呀個責任心呀咁個樣嘢畀佢睇到佢先會繼續會further同你去傾下一步啲嘢囉因為如果你唔跟進去existing保單嘅話呢今日個客唔會有機會去認識你係點樣嘅人嚟嘅咁所以都唔會有機會同你去買任何結單囉"
+    },
+    "editable_transcription": {
+      "before": "daddy畀我認識嘅咁佢daddy出咗就想買嘢畀個孫啦daddy咁然之後呢就開始捉佢daddy嚟即係我而家個客佢同佢做review咁其實呢見咗幾次呢都build咗一啲嘅chestra同埋熟咗啦咁跟住佢就自己都有問我嘅係話其實而家阿女嘅保障佢危疾有買咗讀書又買咗其實總揸啲乜咁我就同佢講其實爭你哋兩夫妻嘅一啲嘅自己嘅退休保障因為佢哋自己本身都有啲醫療咁呀爸爸daddy自己同埋幫我買咗危疾喇媽咪買咗危疾啦咁所以跟住呢就同佢脫嘅呢就係佢嘅退休保障",
+      "during-need": "係喇咁其實呢個客呢都真係因為自己屋企本身有錢啦咁嗰個生意都幾大啦咁佢真係其實就唔係好擔心嘅咁繼續轉落去都冇咩意思呀同佢咁我咪就再同佢傾下第啲嘢啦傾下而家佢個生意喺大陸㗎嘛咁傾下而家大陸嘅生意點樣呀貿易戰嘅影響呀因為佢有好多嘢都係出口去美國㗎佢自己公司啲嘢咁對佢嘅影響呀而家嗰個大環境又點樣呀呢個生意嘅係唔係可以好sustainable呀咁樣咁繼續傾下傾下呢啲之後呢咁都係再轉返落去同返去講囉其實即係其實你嗰幾廿萬美金做一個退休計劃而家呢係用時間去幫你去滾存一嚿錢囉你當一個你當一個put assign嘅investment囉而唔係一個真係霍你所有退休金或者好似你生意ran度咁大嘅一個錢呀呢個字都係一個擺埋一邊嘅投資用時間去增值咁你就可以多做一個到時一個ground咁樣去for你嗰個basic嘅expenses咁樣講下傾下傾下之後呢咁佢就自己都覺得我呢個concept係ok嘅咁所以就跟住就買咗十萬美金一年咁樣囉",
+      "during-objection": "",
+      "during-signing": "其實一般呢我見下嘅時候呢我係唔會畀計劃書去睇嘅我通常會做咗個excel嘅chart嘅係做summary畀佢睇嘅咁所以佢簽單嘅時候呢就好簡單我開返我嗰個summary嘅ppt畀佢因為我裏面有啲數字㗎嘛雖然我唔會每年寫落去啦咁但我都會起碼60歲呀70歲呀80歲嗰啲嘅退保價值呀咁我都會寫落去㗎嘛咁我就會同佢對返呢個proposal就供五年每年就十萬美金咁你會見到啦60歲呢啲station呢嗰個cash value係幾多咁同你個表係對嘅咁咁對多幾個號碼呢咁個客呢就覺得呀係呀之前我傾嘅就係呢樣呀咁就簽囉咁就會好順利㗎喇",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795157785602",
+        "duration": 116
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795157914555",
+        "duration": 84
+      },
+      {
+        "section": "during-signing",
+        "recordingId": "rec_during-signing_1795157995518",
+        "duration": 44
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "116",
+        "group_id": "rec_1795158089677_qouz2",
+        "key": "recordings/rec_1795158089677_qouz2/file_0_ea29e04d.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795158089677_qouz2%2Ffile_0_ea29e04d.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "84",
+        "group_id": "rec_1795158089677_qouz2",
+        "key": "recordings/rec_1795158089677_qouz2/file_1_f5735536.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795158089677_qouz2%2Ffile_1_f5735536.webm"
+      },
+      {
+        "section": "during-signing",
+        "duration": "44",
+        "group_id": "rec_1795158089677_qouz2",
+        "key": "recordings/rec_1795158089677_qouz2/file_2_d5ea19db.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795158089677_qouz2%2Ffile_2_d5ea19db.webm"
+      }
+    ],
+    "submitted_at": 1795158091597,
+    "key": "insurance-cases/case_1795158091597_f07uf_541b0931.json"
+  },
+  {
+    "id": "case_1795157509500_cd5ku",
+    "created_at": 1795157509500,
+    "agent_name": "Helen Lui",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "56以上",
+      "customer_type": [
+        "高净值客",
+        "内地客户"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "周年保單回顧",
+      "prior_coverage": "有部分保障",
+      "product_types": [
+        "储蓄/年金",
+        "寿险"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "3个月以上",
+      "has_objection": "有",
+      "objections": [
+        "覺得自己唔需要"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "未簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "因為其實呢有時客戶呢對保險嘅概念呢唔係十分清晰嘅一定冇我哋咁清晰㗎咁可能呢佢哋有啲錯國際聽到屁好似我呢個客咁佢淨係想為個仔去畀一啲嘅實際嘅錢啦或者係一啲嘅保障個仔咁所以呢佢一聽到係用阿太太個名埋呢咁佢已經係閂咗度門入就覺得我唔想乜唔想流嘢畀個老婆可能會係咁諗嘅咁但係你就要清晰返畀佢聽嗰個解釋返清楚畀佢聽嗰個保障嘅受保人呢即係唔係受畀人受益人呢始終都係個小朋友即係有嗰個攞咗個benefit佢個仔囉其實就唔關佢個太太事囉如果係借佢太太個名去做呢一樣嘢留低個保障鞏固佢個仔將來嘅生活咁樣咁其實係個客解釋清楚畀佢聽呢佢會明嘅只不過可能呢你會講第一次嘅時候佢未咁快會get到你嘅意思咁你咪用第二個方法慢慢去解釋囉咁因為始終客人唔係做我哋呢一行唔係做保險呢佢對於一啲我邊個受保呀邊個申請攞利益呀呢啲呢會好模糊嘅咁所以可能要慢慢解釋多啲同埋有時呢你見到個客解釋完畀佢聽佢唔理你呢唔代表呢佢覺得呢樣嘢唔需要係佢聽唔明就費事再問你咁樣咁你就唔好要煩囉要再解釋要再講多幾次畀佢聽或者當地個方法講畀佢聽囉",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "",
+      "during-need": "因為呢佢嗰個佢係second marriage嚟嘅而家咁所以呢佢個仔呢就好細個都係得11歲但佢自己本人呢就已經70零歲咁呀太太就52歲所以出咗嘅時候呢佢呢就一味淨係想留啲錢畀個仔全部嘢都係諗個仔咁所以淨係講個仔嘅理財咁同佢傾完個仔嘅理財之後呢咁我話其實呢可以呢就都用其他嘅方法去預留多啲錢畀個仔嘅將來嘅咁咁我話可以買個壽險因為我哋而家嘅人壽保險嘅return啦或者係增值嘅能力都好高㗎嘛咁其實呢咁佢就因為自己七十幾歲啦佢話佢買唔到我其實可以買喺太太嘅名下因為將來都係太太個名去即係要睇睇嚟照顧阿仔㗎嘛跟住佢聽到佢買畀太太呢咁佢就其實係reject嘅佢唔想擺落呀太太個名度嘅咁但係跟住係咪再解釋返畀佢聽其實呢將來呢照顧阿仔嗰個人呢都係媽咪啦而家阿仔都仲係11歲咁另外呢就係太太呢只不過遲有呢個嘅人壽保險啫但係就益人呢係你個仔嚟嘅另外而我哋而家新嘅人壽保單呢其實唔需要一定要等太太真係身故嘅時候先可以留到錢畀個仔嘅我哋有啲再生權益就係可以呢指定一啲嘅畀定一啲指示公司啦咁就喺阿媽未去世嘅時候呢阿仔呢都可以按住份保單裏面分配啲錢嘅咁佢就覺得呢個呢個提議就好好喇咁即係萬一死嘅話就有得賠夠大啲嘅咁呀好長命嘅話咁阿仔都可以繼續享用呢個保單咁佢就舒服啲囉呢個位",
+      "during-objection": "",
+      "during-signing": "",
+      "after": "",
+      "sign-result": "未定时间来港"
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795157143287",
+        "duration": 15
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795157264406",
+        "duration": 111
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1795155640862",
+        "duration": 0
+      },
+      {
+        "section": "sign-result",
+        "recordingId": "rec_sign-result_1795157331171",
+        "duration": 3
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "15",
+        "group_id": "rec_1795157508240_pmk73",
+        "key": "recordings/rec_1795157508240_pmk73/file_0_6294d41d.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795157508240_pmk73%2Ffile_0_6294d41d.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "111",
+        "group_id": "rec_1795157508240_pmk73",
+        "key": "recordings/rec_1795157508240_pmk73/file_1_c93fb5b8.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795157508240_pmk73%2Ffile_1_c93fb5b8.webm"
+      },
+      {
+        "section": "after",
+        "duration": "0",
+        "group_id": "rec_1795157508240_pmk73",
+        "key": "recordings/rec_1795157508240_pmk73/file_2_9bd95ffa.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795157508240_pmk73%2Ffile_2_9bd95ffa.webm"
+      },
+      {
+        "section": "sign-result",
+        "duration": "3",
+        "group_id": "rec_1795157508240_pmk73",
+        "key": "recordings/rec_1795157508240_pmk73/file_3_1f894eb4.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795157508240_pmk73%2Ffile_3_1f894eb4.webm"
+      }
+    ],
+    "submitted_at": 1795157509500,
+    "key": "insurance-cases/case_1795157509500_cd5ku_dde34451.json"
+  },
+  {
+    "id": "case_1795055836485_q70rc",
+    "created_at": 1795055836485,
+    "agent_name": "Hermas",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "56以上",
+      "customer_type": [
+        "退休/理财规划"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "自行認識",
+      "old_customer_scene": "",
+      "prior_coverage": "有其他公司保單",
+      "product_types": [
+        "储蓄/年金"
+      ],
+      "annual_premium": "3-5万",
+      "deal_timeline": "2周内",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [
+        "儲蓄/年金"
+      ],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "咁我覺得就係其實啲客人呢佢係做開儲蓄嘅話呢佢就係唔介意繼續做嘅咁當佢哋一份完咗佢哋會再儲另外一份咁疑似不過就我哋每一次見面見到所有人都係要講餵儲錢囉即係要提佢要儲錢啦咁當佢儲完之後佢同埋客人對我哋一定嘅信心嘅時候佢一定會同你講餵我呢份完咗啦咁呢個就係我哋嘅機會囉我哋係要把握住每一次見客嘅同佢哋傾計嘅時候要關心佢餵你嗰份可能佢而家做緊嗰份嘅儲蓄唔係喺我哋度做㗎喎但係我哋要記住佢大約幾時完就再約佢再同佢講囉咁呢個機會就會有喇",
+      "advice_for_newcomers": "同上"
+    },
+    "editable_transcription": {
+      "before": "呢一個單開始就係因為呢個同事同我傾開計就係話我瞓銀行嗰份儲錢已經完咗喇咁跟住我就立刻同佢講話做完呀啱喇咁喺我度再做一份啦我話你都要退休㗎嘛係咪",
+      "during-need": "我哋從fma個過程裏面呢我都係了解下佢將來退休嘅生活係需要點樣啦咁佢話佢會係喺國內生活咁喺國內退休咁所以呢我亦都了解咗佢之前有幾多份儲蓄保單啦咁我就幫佢安排乜嘢時候就用邊一份保單啦幫佢安排每一個時段用嘅錢囉咁而我呢份就叫佢最後先至用囉因為要畀時間佢滾傳咁佢聽完之後都覺得好唔之後就達成咗約咗下一次見面簽單fma好未簡單咁講即係我問問題呀即係深入去了解佢囉",
+      "during-objection": "佢嘅顧慮就係因為佢之前每一次都喺銀行度購買呢啲產品逗號咁佢覺得去到銀行嘅時候佢就可以由銀行職員幫佢如果有一日我唔做嘅話我點樣去攞錢呢我同佢解釋返就係嚇你我可以同你如果我都退咗休嘅時候我可以同佢客戶服務部嗰度申請囉我退咗休但係我都可以繼續做朋友嘅嘢囉完喇",
+      "during-signing": "",
+      "after": "早兩個星期呢位客人同我講話銀行職員打電話畀佢邀請佢做儲蓄計劃佢回覆銀行話已經幫友幫做咗銀行職員要求佢把我哋嘅保單畀佢睇咁銀行職員睇咗之後就話點解你個保費交少咗錢嘅客人回覆佢話唔知呀agent叫我交咁多就係咁多囉咁我又解釋返畀個客人聽我哋公司有現金coupon逗號我週圍搵現金券畀佢係扣保費所以佢不用交捉所有保費呢個係銀行冇嘅優惠",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1795055357173",
+        "duration": 29
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1795055452660",
+        "duration": 64
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1795055578842",
+        "duration": 44
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1795055731463",
+        "duration": 62
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "29",
+        "group_id": "rec_1795055834807_gjc7j",
+        "key": "recordings/rec_1795055834807_gjc7j/file_0_e4d0f113.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795055834807_gjc7j%2Ffile_0_e4d0f113.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "64",
+        "group_id": "rec_1795055834807_gjc7j",
+        "key": "recordings/rec_1795055834807_gjc7j/file_1_412ec4f7.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795055834807_gjc7j%2Ffile_1_412ec4f7.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "44",
+        "group_id": "rec_1795055834807_gjc7j",
+        "key": "recordings/rec_1795055834807_gjc7j/file_2_4756277a.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795055834807_gjc7j%2Ffile_2_4756277a.webm"
+      },
+      {
+        "section": "after",
+        "duration": "62",
+        "group_id": "rec_1795055834807_gjc7j",
+        "key": "recordings/rec_1795055834807_gjc7j/file_3_dd973ad7.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1795055834807_gjc7j%2Ffile_3_dd973ad7.webm"
+      }
+    ],
+    "submitted_at": 1795055836485,
+    "key": "insurance-cases/case_1795055836485_q70rc_88af90db.json"
+  },
+  {
+    "id": "case_1794893164653_npiln",
+    "created_at": 1794893164653,
+    "agent_name": "D Choix",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "36-45",
+      "customer_type": [
+        "家庭支柱（有年幼子女）",
+        "退休/理财规划",
+        "内地客户"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "有其他公司保單",
+      "product_types": [
+        "危疾",
+        "储蓄/年金"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "1个月内",
+      "has_objection": "有",
+      "objections": [
+        "擔心理賠/唔信任"
+      ],
+      "other_insurance_types": [
+        "危疾",
+        "儲蓄/年金"
+      ],
+      "sign_success": "",
+      "sign_success_text": "成功簽單"
+    },
+    "input_mode": "text",
+    "summary": {
+      "case_summary": "主要他都認同危疾保障的重要性，亦是最應該先安排好。",
+      "advice_for_newcomers": "都係先了解客人擔憂及需要。\n"
+    },
+    "text_segments": {
+      "before": "經國內朋友介紹。 年輕夫婦，有一個初中的兒子。\n在國內有買危疾保障，但覺得金額不夠；希望增加保障。",
+      "during": "",
+      "after": "",
+      "sign_result": "成功簽單。因為解決到他們是對擔憂的事情，還有早買保費平啲。",
+      "during_need": "首先了解去點解覺得目前危疾保障金額唔夠？另外詢問佢目前在國內，除咗社保；有冇其他醫療保障？\n生病擔心醫療費用？還是其他生活開支？",
+      "during_objection": "主要係問清楚：保障疾病、危疾定義、理賠程序、多次賠償條款。 \n主要都係詳細講解計劃內容，清楚解釋理賠流程；亦有顯示保單來的危疾定義。",
+      "during_signing": "中間有討論他們增加危疾保障比較重要，還是人壽比較更重要？ 再詳細分析危疾計劃是解決患危疾後的醫療費用、生活開支（如果需要休息一段時間）、需要休息一段時間解決即時債務（例如樓按）。因為目前有其他資產可以留比兒子，所以人壽可以之後再加額。"
+    },
+    "submitted_at": 1794893164653,
+    "key": "insurance-cases/case_1794893164653_npiln_be296d11.json"
+  },
+  {
+    "id": "case_1795054011842_98l8d",
+    "created_at": 1794882326743,
+    "agent_name": "Joan",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "46-55",
+      "customer_type": [
+        "退休/理财规划"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "周年保單回顧",
+      "prior_coverage": "較全面，今次加保",
+      "product_types": [
+        "储蓄/年金"
+      ],
+      "annual_premium": "5-10万",
+      "deal_timeline": "2周内",
+      "has_objection": "有",
+      "objections": [
+        "保費貴/超出預算",
+        "擔心理賠/唔信任"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "",
+      "sign_success_text": "成功簽單"
+    },
+    "input_mode": "text",
+    "summary": {
+      "case_summary": "之前所说。",
+      "advice_for_newcomers": "当客户在犹豫不决的时候，坚定的立场是很重要的，不要随着客户的摇摆而变得被动"
+    },
+    "text_segments": {
+      "before": "客户是我刚入行的第一批客户，一家四口都在我这里购买了重疾+医疗+意外，投保一年后，先生因为癌症过世，经过大半年的索赔，公司赔付了一大笔钱，这么多年一直都有往来，信任在，现在太太50岁，退休了，要为未来退休生活做一些准备",
+      "during": "",
+      "after": "有通知客户确认保单回迄",
+      "sign_result": "我觉得最重要的是根据客户的需求，理清她的问题，然后针对客户的担忧，给出一些实际性的数据案例，解决客户的担忧。",
+      "during_need": "其实是客户自动联络我，咨询关于退休的产品，而且她邻居也购买了我们公司的产品",
+      "during_objection": "客户担心实现率的问题",
+      "during_signing": "客户原本计划签5000美金，后来经过深入的沟通，增加到1万美金，而且客户在签单过程中还是有点犹豫的，我在这里的角色就是坚定立场，增加客户自信心。"
+    },
+    "submitted_at": 1794882326743,
+    "key": "insurance-cases/case_1795054011842_98l8d_8cc779ef.json"
+  },
+  {
+    "id": "case_1794820641054_ut83n",
+    "created_at": 1794820641054,
+    "agent_name": "ivy",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "26-35",
+      "customer_type": [
+        "年轻单身/新婚"
+      ],
+      "customer_source_type": "舊客",
+      "new_customer_source": "",
+      "old_customer_scene": "生日邀約聚餐",
+      "prior_coverage": "只有公司團體醫療",
+      "product_types": [
+        "医疗",
+        "储蓄/年金"
+      ],
+      "annual_premium": "1万以下",
+      "deal_timeline": "1个月内",
+      "has_objection": "有",
+      "objections": [
+        "想比較其他公司"
+      ],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "其實特別係香港嘅客人其實佢哋嘅想法都比較多佢哋可能都會會去唔同嘅保險公司去格價或者去諗我哋提供嘅服務啦咁亦都因為其實佢投保嘅過程當中都未必即時去用到我哋嘅服務或者從而好快速去得到唔同嘅信任咁但係我哋就要提供到相對樣嘅信心畀到佢去希望成交",
+      "advice_for_newcomers": "我覺得若然遇到今日情況下呢其實最緊要就係佢先聆聽客人嘅真正嘅需要從而去幫助到佢哋去解決唔同嘅宜蘭啦因為如果下下子就淨係企喺我哋自己agent嘅角度咁就比較未必可以即時去解答咗佢嘅問題係喇咁所以我哋必須要解答到佢嘅問題就從而可以幫助到佢"
+    },
+    "editable_transcription": {
+      "before": "",
+      "during-need": "最主要係佢都有擔心到其實會唔會",
+      "during-objection": "起初佢嘅顧慮比較多就係保費嘅相關啦咁所以都會牽連到佢選擇嘅墊底費係幾多已都會牽連到佢嘅保費嘅影響性啦咁亦都會有考慮到年紀越嚟越大其實佢嘅保費都會越嚟越貴啦咁但係呢一個最主要都係佢保障佢嘅醫療方面嘅開始呀咁所以喺呢一個部分解釋清楚其實亦都去洞悉到其實邊一個嘅部分嘅墊底費對於佢嚟講係比較適合咁佢自己最後都係選擇一個比較自己適合嘅咁而另外都解除咗一啲費用嘅開支就係同埋都有搭配一啲唔儲蓄嘅成分落去可以幫助佢將來可以可以利用儲蓄嘅部分可以幫佢繳交一啲醫療嘅保費嘅費用",
+      "during-signing": "喺見面嘅當中其實最後都會有係一個月內都有三次或者大概四次嘅時候嘅見面啦因為當當去同佢傾完之後其實佢自己都需要考慮一下同埋佢自己都有佢比較唔同嘅保險公司咁隨時之後佢都會有想了解關於我作為代理人嘅服務啦咁所以除之之外佢都會透過唔同嘅見面去增加咗佢對我嘅信心呀咁所以直至到最後先去幫佢做一啲健康申報話而健康申報之後其實都會有一啲不保事項咁從而點樣去幫佢解除呢一啲嘅時候咁呢一座部分都係畀咗相對應嘅信心佢",
+      "after": "咁我呢一個係一個香港嘅客人啦咁所以喺我唔簽嘅途中其實佢當中其實都會有少少不報事項咁我哋之後都會又去幫佢去申請喺香港做嗰啲相對樣嘅檢查亦都令到佢咁就到我哋嘅服務嘅需要啦咁所以從而可以令佢增強咗信任",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1794820172674",
+        "duration": 36
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1794820228771",
+        "duration": 33
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1794820307539",
+        "duration": 67
+      },
+      {
+        "section": "during-signing",
+        "recordingId": "rec_during-signing_1794820380143",
+        "duration": 57
+      },
+      {
+        "section": "after",
+        "recordingId": "rec_after_1794820457917",
+        "duration": 33
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "36",
+        "group_id": "rec_1794820638789_qeke0",
+        "key": "recordings/rec_1794820638789_qeke0/file_0_e2f189e6.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1794820638789_qeke0%2Ffile_0_e2f189e6.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "33",
+        "group_id": "rec_1794820638789_qeke0",
+        "key": "recordings/rec_1794820638789_qeke0/file_1_be53bb5d.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1794820638789_qeke0%2Ffile_1_be53bb5d.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "67",
+        "group_id": "rec_1794820638789_qeke0",
+        "key": "recordings/rec_1794820638789_qeke0/file_2_de505bd0.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1794820638789_qeke0%2Ffile_2_de505bd0.webm"
+      },
+      {
+        "section": "during-signing",
+        "duration": "57",
+        "group_id": "rec_1794820638789_qeke0",
+        "key": "recordings/rec_1794820638789_qeke0/file_3_5d1e49e2.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1794820638789_qeke0%2Ffile_3_5d1e49e2.webm"
+      },
+      {
+        "section": "after",
+        "duration": "33",
+        "group_id": "rec_1794820638789_qeke0",
+        "key": "recordings/rec_1794820638789_qeke0/file_4_dc972635.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1794820638789_qeke0%2Ffile_4_dc972635.webm"
+      }
+    ],
+    "submitted_at": 1794820641054,
+    "key": "insurance-cases/case_1794820641054_ut83n_6122ad9d.json"
+  },
+  {
+    "id": "case_1794456762238_6qxgp",
+    "created_at": 1794456762238,
+    "agent_name": "gary",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "26-35",
+      "customer_type": [
+        "年轻单身/新婚"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "完全冇保障",
+      "product_types": [
+        "危疾"
+      ],
+      "annual_premium": "1-3万",
+      "deal_timeline": "2周内",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "无",
+      "advice_for_newcomers": "无"
+    },
+    "editable_transcription": {
+      "before": "張單就係親戚介紹個主張單張親戚個朋友",
+      "during-need": "我其實佢真正需要佢自己已經同我講咗佢想買危疾㗎喎我只不過係攞住個計劃書同佢計同佢講返個計劃內容呀同埋解釋清楚就ok",
+      "during-objection": "",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1794456517582",
+        "duration": 7
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1794456578713",
+        "duration": 15
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "7",
+        "group_id": "rec_1794456761523_mb2x8",
+        "key": "recordings/rec_1794456761523_mb2x8/file_0_be0e9fdb.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1794456761523_mb2x8%2Ffile_0_be0e9fdb.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "15",
+        "group_id": "rec_1794456761523_mb2x8",
+        "key": "recordings/rec_1794456761523_mb2x8/file_1_c70731db.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1794456761523_mb2x8%2Ffile_1_c70731db.webm"
+      }
+    ],
+    "submitted_at": 1794456762238,
+    "key": "insurance-cases/case_1794456762238_6qxgp_77b08bde.json"
+  },
+  {
+    "id": "case_1794456417798_o14t1",
+    "created_at": 1794456417798,
+    "agent_name": "gary",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "46-55",
+      "customer_type": [
+        "家庭支柱（有年幼子女）"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "有其他公司保單",
+      "product_types": [
+        "储蓄/年金"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "1-3个月",
+      "has_objection": "有",
+      "objections": [
+        "想比較其他公司"
+      ],
+      "other_insurance_types": [
+        "儲蓄/年金"
+      ],
+      "sign_success": "未簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "呢張單嘅總結就係佢開始一開始已經拋過方案畀返我哋㗎喇但係我接受唔到個方案所以唔簽張單囉",
+      "advice_for_newcomers": "我如果我建議就係要問返佢個直屬上司有咩嘢更加好嘅做法或者意見囉"
+    },
+    "editable_transcription": {
+      "before": "張單都係朋友介紹囉都係朋友個介紹嘅",
+      "during-need": "其實佢見我哋之前佢已經了解過我哋公司計劃㗎喇跟住亦都比較緊booker同我哋嘅分別",
+      "during-objection": "其實佢都好清楚我計劃㗎其實冇冇嘢顧慮唯一顧慮就係幫邊間買呀",
+      "during-signing": "",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1794456220065",
+        "duration": 7
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1794456260079",
+        "duration": 13
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1794456319177",
+        "duration": 12
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "7",
+        "group_id": "rec_1794456416711_k0qzh",
+        "key": "recordings/rec_1794456416711_k0qzh/file_0_4cddeadc.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1794456416711_k0qzh%2Ffile_0_4cddeadc.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "13",
+        "group_id": "rec_1794456416711_k0qzh",
+        "key": "recordings/rec_1794456416711_k0qzh/file_1_080565d2.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1794456416711_k0qzh%2Ffile_1_080565d2.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "12",
+        "group_id": "rec_1794456416711_k0qzh",
+        "key": "recordings/rec_1794456416711_k0qzh/file_2_0a1065fa.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1794456416711_k0qzh%2Ffile_2_0a1065fa.webm"
+      }
+    ],
+    "submitted_at": 1794456417798,
+    "key": "insurance-cases/case_1794456417798_o14t1_eb52edb8.json"
+  },
+  {
+    "id": "case_1794455994075_332hp",
+    "created_at": 1794455994075,
+    "agent_name": "gary",
+    "is_proxy": false,
+    "tags": {
+      "customer_age": "46-55",
+      "customer_type": [
+        "内地客户"
+      ],
+      "customer_source_type": "新客",
+      "new_customer_source": "朋友介紹",
+      "old_customer_scene": "",
+      "prior_coverage": "有其他公司保單",
+      "product_types": [
+        "储蓄/年金"
+      ],
+      "annual_premium": "10万以上",
+      "deal_timeline": "1-3个月",
+      "has_objection": "冇",
+      "objections": [],
+      "other_insurance_types": [
+        "儲蓄/年金"
+      ],
+      "sign_success": "成功簽單",
+      "sign_success_text": ""
+    },
+    "input_mode": "voice",
+    "summary": {
+      "case_summary": "无",
+      "advice_for_newcomers": "咪喺其他公司搶過嚟嗰單咪要知道其他公司嘅弱點囉或者係講返自己公司嘅優點公司嘅產品agent嗰個嗰個經驗同埋嗰個presentation畀個客知道"
+    },
+    "editable_transcription": {
+      "before": "客戶背景就係長沙長沙一間大學嘅老師咁人哋介紹嘅咁佢喺其他公司已經了解過其他公司嘅產品跟住我就再去長沙見佢一件跟住講返我哋公司嘅產品嘅優勢同埋我個人優勢啦",
+      "during-need": "因為係個介紹人介紹我知道佢嘅背景嘅所以我就直接跟他去個背景去去講返佢個需求囉咁其實佢都係想畀小朋友做做呢個讀書咋嘛咁咪畀返佢而家去用返呢個用返呢個點去接呀同我講一講呀",
+      "during-objection": "個姑娘就係驚我做做下唔做囉跟住冇人跟佢張冇單啦",
+      "during-signing": "即係簽呢張單嗰陣時佢係講緊香港係暴亂嗰陣時嘅咁佢簽單嗰陣時就我全程要用車接待咁樣點對點咁樣囉跟住就保密咁樣帶佢行",
+      "after": "",
+      "sign-result": ""
+    },
+    "recording_refs": [
+      {
+        "section": "before",
+        "recordingId": "rec_before_1794455760019",
+        "duration": 51
+      },
+      {
+        "section": "during-need",
+        "recordingId": "rec_during-need_1794455816365",
+        "duration": 27
+      },
+      {
+        "section": "during-objection",
+        "recordingId": "rec_during-objection_1794455859966",
+        "duration": 24
+      },
+      {
+        "section": "during-signing",
+        "recordingId": "rec_during-signing_1794455907082",
+        "duration": 25
+      }
+    ],
+    "recordings": [
+      {
+        "section": "before",
+        "duration": "51",
+        "group_id": "rec_1794455992122_73jk0",
+        "key": "recordings/rec_1794455992122_73jk0/file_0_5c5f3e8f.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1794455992122_73jk0%2Ffile_0_5c5f3e8f.webm"
+      },
+      {
+        "section": "during-need",
+        "duration": "27",
+        "group_id": "rec_1794455992122_73jk0",
+        "key": "recordings/rec_1794455992122_73jk0/file_1_cfdf627b.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1794455992122_73jk0%2Ffile_1_cfdf627b.webm"
+      },
+      {
+        "section": "during-objection",
+        "duration": "24",
+        "group_id": "rec_1794455992122_73jk0",
+        "key": "recordings/rec_1794455992122_73jk0/file_2_ceb7b8c1.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1794455992122_73jk0%2Ffile_2_ceb7b8c1.webm"
+      },
+      {
+        "section": "during-signing",
+        "duration": "25",
+        "group_id": "rec_1794455992122_73jk0",
+        "key": "recordings/rec_1794455992122_73jk0/file_3_7f3c8d8f.webm",
+        "url": "/api/recordings?key=recordings%2Frec_1794455992122_73jk0%2Ffile_3_7f3c8d8f.webm"
+      }
+    ],
+    "submitted_at": 1794455994075,
+    "key": "insurance-cases/case_1794455994075_332hp_5aed621c.json"
+  }
+]
